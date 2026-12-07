@@ -118,7 +118,7 @@
        "options": {
         "A": "Some utensils have been discarded in a bin.",
         "B": "Some bottles are being emptied into a sink.",
-        "C": "A rolling chair has been placed next to a counter counter.",
+        "C": "A rolling chair has been placed next to a counter.",
         "D": "Some drawers have been left open."
        },
        "answer": "C",
@@ -6614,11 +6614,17 @@
         "D": "limit"
        },
        "answer": "C",
-       "explanation": "Đáp án là 'receipt' vì đây là từ phù hợp với ngữ cảnh về việc ký biên nhận cho một giao hàng.\nDịch: Trước khi ký biên nhận giao hàng, hãy chắc chắn rằng tất cả các mặt hàng đã được đặt có trong kiện hàng.n\\A: decision (danh từ) - quyết định,\nB: announcement (danh từ) - thông báo,\nC: receipt (danh từ) - biên nhận,\nD: limit (danh từ) - giới hạn.",
+       "explanation": "Đáp án là 'receipt' vì đây là từ phù hợp với ngữ cảnh về việc ký biên nhận cho một giao hàng.\nDịch: Trước khi ký biên nhận giao hàng, hãy chắc chắn rằng tất cả các mặt hàng đã được đặt có trong kiện hàng.\nA: decision (danh từ) - quyết định,\nB: announcement (danh từ) - thông báo,\nC: receipt (danh từ) - biên nhận,\nD: limit (danh từ) - giới hạn.",
        "tags": [
         "vocabulary"
        ],
        "optionNotes": {
+        "A": {
+         "pos": [
+          "n"
+         ],
+         "meaning": "quyết định"
+        },
         "B": {
          "pos": [
           "n"
@@ -6770,7 +6776,7 @@
         "D": "hopefully"
        },
        "answer": "C",
-       "explanation": "Đáp án là 'hopeful' vì đây là tính từ phù hợp với ngữ cảnh về việc hy vọng điều gì đó xảy ra.\nDịch: Ông Moscowitz hy vọng rằng Dr. Tanaka sẽ đồng ý phát biểu chính tại hội nghị năm nay.\nA: hopes (động từ) - hy vọng,\nB: hoped (động từ) - đã hy vọng,n\\C: hopeful (tính từ) - hy vọng,\nD: hopefully (trạng từ) - một cách hy vọng.",
+       "explanation": "Đáp án là 'hopeful' vì đây là tính từ phù hợp với ngữ cảnh về việc hy vọng điều gì đó xảy ra.\nDịch: Ông Moscowitz hy vọng rằng Dr. Tanaka sẽ đồng ý phát biểu chính tại hội nghị năm nay.\nA: hopes (động từ) - hy vọng,\nB: hoped (động từ) - đã hy vọng,\nC: hopeful (tính từ) - hy vọng,\nD: hopefully (trạng từ) - một cách hy vọng.",
        "tags": [
         "word-form"
        ],
@@ -6785,7 +6791,13 @@
          "pos": [
           "v"
          ],
-         "meaning": "đã hy vọng,n\\C: hopeful"
+         "meaning": "đã hy vọng"
+        },
+        "C": {
+         "pos": [
+          "adj"
+         ],
+         "meaning": "hy vọng"
         },
         "D": {
          "pos": [
@@ -7593,7 +7605,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Dine Out Darville Is Back!\nDine Out Darville, which runs this year from June 22 to 28, is the perfect chance to try a restaurant in Darville for the first time or revisit one of your favorite restaurants in town. Twelve popular restaurants will offer special four-course dinners, all for a reduced price of $30. Reservations are highly recommended. Dine Out Darville welcomes hundreds of locals and tourists each year. Don't miss your chance to enjoy a great meal at a great price.",
+       "en": "Dine Out Darville Is Back!\nDine Out Darville, which runs this year from June 22 to 28, is the perfect chance to try a restaurant in Darville for the first time or revisit one of your favorite restaurants in town. You might even visit multiple restaurants during the weeklong event! Twelve popular restaurants will offer special four-course dinners—including a cup of soup, a salad, a main course, and a dessert—all for a reduced price of $30. Reservations are highly recommended. Dine Out Darville welcomes hundreds of locals and tourists each year, and you do not want to miss your opportunity to get a great meal at a great price.\n\nVisit www.darvillebusinesscouncil.org/dineout for a list of participating restaurants.",
        "vi": "Dine Out Darville đã trở lại!\nDine Out Darville, năm nay diễn ra từ ngày 22 đến ngày 28 tháng 6, là cơ hội hoàn hảo để thử một nhà hàng ở Darville lần đầu tiên hoặc ghé thăm lại một trong những nhà hàng yêu thích của bạn trong thị trấn. Mười hai nhà hàng nổi tiếng sẽ cung cấp bữa tối bốn món đặc biệt, tất cả đều giảm giá 30 đô la. Đặt chỗ rất được khuyến khích. Dine Out Darville chào đón hàng trăm người dân địa phương và khách du lịch mỗi năm. Đừng bỏ lỡ cơ hội thưởng thức một bữa ăn tuyệt vời với mức giá tuyệt vời."
       }
      ],
@@ -7663,7 +7675,10 @@
          "pos": [],
          "meaning": "một thức uống"
         }
-       }
+       },
+       "evidence": [
+        "a cup of soup"
+       ]
       }
      ],
      "directions": "announcement",
@@ -7879,7 +7894,7 @@
      "images": [],
      "passages": [
       {
-       "en": "20 May\nNeil Croft, Director\nQueensland Libraries\n13 Hummocky Road\nBrisbane QLD 4003\nDear Mr. Croft,\n[1] I have read your inquiry about offering financial management courses at libraries across Queensland. The Society for Financial Management Advisors (SFMA) welcomes the opportunity to partner with the libraries to make basic financial management information more widely available.\nYou proposed that SFMA members could lead introductory courses at several library branches. [2] SFMA members have offered similar courses to recent graduates, people changing careers, and first-time investors in the past. [3] If you have a list of library branches that would host the first series of events, I can suggest facilitators who work near those libraries or would be willing to travel to them. Do you have a general profile of the expected attendees? [4] That information would help us tailor the courses to audience needs and interests.\nI look forward to meeting with you to develop a plan.",
+       "en": "20 May\nNeil Croft, Director\nQueensland Libraries\n13 Hummocky Road\nBrisbane QLD 4003\nDear Mr. Croft,\n[1] I have read your inquiry about offering financial management courses at libraries across Queensland. The Society for Financial Management Advisors (SFMA) welcomes the opportunity to partner with the libraries to make basic financial management information more widely available.\nYou proposed that SFMA members could lead introductory courses at several library branches. [2] SFMA members have offered similar courses to recent graduates, people changing careers, and first-time investors in the past. [3] If you have a list of library branches that would host the first series of events, I can suggest facilitators who work near those libraries or would be willing to travel to them. Do you have a general profile of the expected attendees? [4] That information would help us tailor the courses to audience needs and interests.\n\nPlease contact me by telephone at 07 5550 1344 to set up a time to discuss the courses.\n\nSincerely,\nRoberta Otney\nChairperson, Society for Financial Management Advisors\nI look forward to meeting with you to develop a plan.",
        "vi": "Ngày 20 tháng 5\nNeil Croft, Giám đốc\nThư viện Queensland\n13 Đường Hummocky\nBrisbane QLD 4003\nKính gửi ông Croft,\n[1] Tôi đã đọc câu hỏi của bạn về việc cung cấp các khóa học quản lý tài chính tại các thư viện trên khắp Queensland. Hiệp hội Cố vấn Quản lý Tài chính (SFMA) hoan nghênh cơ hội hợp tác với các thư viện để cung cấp thông tin quản lý tài chính cơ bản rộng rãi hơn.\nBạn đề xuất rằng các thành viên SFMA có thể dẫn dắt các khóa học giới thiệu tại một số chi nhánh thư viện. [2] Các thành viên SFMA đã cung cấp các khóa học tương tự cho những sinh viên mới tốt nghiệp, những người thay đổi nghề nghiệp và các nhà đầu tư lần đầu trong quá khứ. [3] Nếu bạn có danh sách các chi nhánh thư viện sẽ tổ chức chuỗi sự kiện đầu tiên, tôi có thể đề xuất những người hướng dẫn làm việc gần các thư viện đó hoặc sẵn sàng đến đó. Bạn có hồ sơ chung về những người tham dự dự kiến không? [4] Thông tin đó sẽ giúp chúng tôi điều chỉnh các khóa học theo nhu cầu và sở thích của khán giả.\nTôi mong được gặp bạn để phát triển một kế hoạch."
       }
      ],
@@ -8118,7 +8133,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Rossery Building Corporation 2710 South Exmouth Drive Singapore 188509\n1April\nElizabeth Balakrishnan Bala Home Furnishings\n416 Holliton Drive C2 Singapore 793801\nDear Ms. Balakrishnan,\nThis is a reminder that the one-year lease for your space will end on 30 April. Please contact my office at 1555 0124 to make an appointment to renew your lease. There will be as mall increase ni rent and fees because of rising operating costs.\nUpdated charges upon lease renewal:\nMonthly rental                            S$1,800.00\nParking space fee                      S$50.00\nCleaning service                         S$10.00\nSecurity fee.                                S$35.00\nTotal monthly charge                S$1,895.00.\nIf you are not renewing your lease, please notify our office by 15 April. Plan to vacate the property by 5 P.M. on 30 April. There will be an inspection of the property, and there may be charges for repairs or damages beyond normal usage.\nKind regards,\nAlexis Tan\nAlexis Tan",
+       "en": "Rossery Building Corporation 2710 South Exmouth Drive Singapore 188509\n1 April\nElizabeth Balakrishnan Bala Home Furnishings\n416 Holliton Drive C2 Singapore 793801\nDear Ms. Balakrishnan,\nThis is a reminder that the one-year lease for your space will end on 30 April. Please contact my office at 1555 0124 to make an appointment to renew your lease. There will be a small increase in rent and fees because of rising operating costs.\nUpdated charges upon lease renewal:\nMonthly rental                            S$1,800.00\nParking space fee                      S$50.00\nCleaning service                         S$10.00\nSecurity fee.                                S$35.00\nTotal monthly charge                S$1,895.00.\nIf you are not renewing your lease, please notify our office by 15 April. Plan to vacate the property by 5 P.M. on 30 April. There will be an inspection of the property, and there may be charges for repairs or damages beyond normal usage.\nKind regards,\nAlexis Tan\nAlexis Tan",
        "vi": "Rossery Building Corporation 2710 South Exmouth Drive Singapore 188509\n1 tháng 4\nElizabeth Balakrishnan Bala Home Furnishings\n416 Holliton Drive C2 Singapore 793801\nKính gửi cô Balakrishnan,\nĐây là lời nhắc nhở rằng hợp đồng thuê một năm cho không gian của bạn sẽ kết thúc vào ngày 30 tháng 4. Vui lòng liên hệ với văn phòng của tôi theo số 1555 0124 để đặt lịch hẹn gia hạn hợp đồng thuê của bạn. Sẽ có sự gia tăng giá thuê và phí của trung tâm mua sắm do chi phí vận hành tăng.\nPhí cập nhật khi gia hạn hợp đồng thuê:\nCho thuê hàng tháng S$1,800.00\nPhí chỗ đậu xe S$50.00\nDịch vụ dọn dẹp S$10.00\nPhí bảo mật. S$35.00\nTổng phí hàng tháng S$1,895.00.\nNếu bạn không gia hạn hợp đồng thuê, vui lòng thông báo cho văn phòng của chúng tôi trước ngày 15 tháng 4. Lên kế hoạch bỏ trống tài sản trước 5 giờ chiều. . vào ngày 30 tháng Tư. Sẽ có một cuộc kiểm tra tài sản và có thể có phí sửa chữa hoặc hư hỏng ngoài việc sử dụng bình thường.\nTrân trọng\nAlexis Tan\nAlexis Tan"
       }
      ],
@@ -8453,12 +8468,16 @@
         "D": "Communication between affected groups"
        },
        "answer": "D",
-       "explanation": "Câu hỏi 169: 'What does Mr. Lam say is needed to resolve the situation?' dịch là 'Ông Lam nói cần điều gì để giải quyết tình hình?’.\nD. 'Communication between affected groups.' (Sự giao tiếp giữa các nhóm bị ảnh hưởng): Đúng, vì ông ấy nói 'It's going to take total cooperation of all stakeholders to find a solution', nghĩa là cần sự hợp tác giữa tất cả các bên liên quan.n\\A. 'A sharp increase in the number of customers.' (Tăng mạnh số lượng khách hàng): Không được đề cập.\nB. 'A relaxation of government restrictions.' (Nới lỏng các hạn chế của chính phủ): Không đúng.\nC. 'The development of new technologies.' (Phát triển các công nghệ mới): Không được đề cập.",
+       "explanation": "Câu hỏi 169: 'What does Mr. Lam say is needed to resolve the situation?' dịch là 'Ông Lam nói cần điều gì để giải quyết tình hình?’.\nD. 'Communication between affected groups.' (Sự giao tiếp giữa các nhóm bị ảnh hưởng): Đúng, vì ông ấy nói 'It's going to take total cooperation of all stakeholders to find a solution', nghĩa là cần sự hợp tác giữa tất cả các bên liên quan.\nA. 'A sharp increase in the number of customers.' (Tăng mạnh số lượng khách hàng): Không được đề cập.\nB. 'A relaxation of government restrictions.' (Nới lỏng các hạn chế của chính phủ): Không đúng.\nC. 'The development of new technologies.' (Phát triển các công nghệ mới): Không được đề cập.",
        "tags": [],
        "optionNotes": {
         "D": {
          "pos": [],
          "meaning": "Sự giao tiếp giữa các nhóm bị ảnh hưởng"
+        },
+        "A": {
+         "pos": [],
+         "meaning": "Tăng mạnh số lượng khách hàng"
         },
         "B": {
          "pos": [],
@@ -8481,7 +8500,7 @@
         "D": "Work uniforms"
        },
        "answer": "B",
-       "explanation": "Câu hỏi 170: 'What type of clothing does Fezker produce?' dịch là 'Fezker sản xuất loại quần áo nào?’.\nB. 'Sportswear.' (Đồ thể thao): Đúng, vì đoạn văn nói rằng Fezker sản xuất 'athletic apparel and footwear'.\nA. 'Rain jackets.' (Áo mưa): Không chính xác.n\\C. 'Business suits.' (Bộ đồ công sở): Không được đề cập.\nD. 'Work uniforms.' (Đồng phục công sở): Sai.",
+       "explanation": "Câu hỏi 170: 'What type of clothing does Fezker produce?' dịch là 'Fezker sản xuất loại quần áo nào?’.\nB. 'Sportswear.' (Đồ thể thao): Đúng, vì đoạn văn nói rằng Fezker sản xuất 'athletic apparel and footwear'.\nA. 'Rain jackets.' (Áo mưa): Không chính xác.\nC. 'Business suits.' (Bộ đồ công sở): Không được đề cập.\nD. 'Work uniforms.' (Đồng phục công sở): Sai.",
        "tags": [],
        "optionNotes": {
         "B": {
@@ -8491,6 +8510,10 @@
         "A": {
          "pos": [],
          "meaning": "Áo mưa"
+        },
+        "C": {
+         "pos": [],
+         "meaning": "Bộ đồ công sở"
         },
         "D": {
          "pos": [],
@@ -8586,9 +8609,13 @@
         "D": "To change the start date of an event"
        },
        "answer": "C",
-       "explanation": "Câu hỏi 173: 'Why did Mr. Wendel begin the discussion?' dịch là 'Tại sao ông Wendel bắt đầu cuộc thảo luận?’.n\\C. 'To obtain an update on some work.' (Để cập nhật về công việc): Đúng, vì ngay câu đầu tiên ông ấy đã yêu cầu nhóm cập nhật về các dự án, 'Can you share the current status of your projects, please?’.\nA. 'To plan a client meeting.' (Để lên kế hoạch cuộc họp với khách hàng): Không phải mục tiêu chính.\nB. 'To discuss a weather forecast.' (Để thảo luận về dự báo thời tiết): Không chính xác.\nD. 'To change the start date of an event.' (Để thay đổi ngày bắt đầu sự kiện): Sai, ông không thay đổi ngày bắt đầu.",
+       "explanation": "Câu hỏi 173: 'Why did Mr. Wendel begin the discussion?' dịch là 'Tại sao ông Wendel bắt đầu cuộc thảo luận?’.\nC. 'To obtain an update on some work.' (Để cập nhật về công việc): Đúng, vì ngay câu đầu tiên ông ấy đã yêu cầu nhóm cập nhật về các dự án, 'Can you share the current status of your projects, please?’.\nA. 'To plan a client meeting.' (Để lên kế hoạch cuộc họp với khách hàng): Không phải mục tiêu chính.\nB. 'To discuss a weather forecast.' (Để thảo luận về dự báo thời tiết): Không chính xác.\nD. 'To change the start date of an event.' (Để thay đổi ngày bắt đầu sự kiện): Sai, ông không thay đổi ngày bắt đầu.",
        "tags": [],
        "optionNotes": {
+        "C": {
+         "pos": [],
+         "meaning": "Để cập nhật về công việc"
+        },
         "A": {
          "pos": [],
          "meaning": "Để lên kế hoạch cuộc họp với khách hàng"
@@ -8745,12 +8772,16 @@
         "D": "Write new survey questions"
        },
        "answer": "B",
-       "explanation": "Câu hỏi 177: 'What does Ms. Kerluke state that she wants to do?' dịch là 'Bà Kerluke cho biết bà muốn làm gì?’.\nB. 'Hold a team meeting.' (Tổ chức một cuộc họp nhóm): Đúng, bà ấy muốn tổ chức cuộc họp vào ngày 6 tháng 2, 'I would like to meet at 9 A.M. on Monday (6 February)’.n\\A. 'Visit a laboratory.' (Thăm phòng thí nghiệm): Không đề cập.\nC. 'Contact a grocery store.' (Liên hệ với cửa hàng tạp hóa): Không chính xác.\nD. 'Write new survey questions.' (Viết câu hỏi khảo sát mới): Không đúng.",
+       "explanation": "Câu hỏi 177: 'What does Ms. Kerluke state that she wants to do?' dịch là 'Bà Kerluke cho biết bà muốn làm gì?’.\nB. 'Hold a team meeting.' (Tổ chức một cuộc họp nhóm): Đúng, bà ấy muốn tổ chức cuộc họp vào ngày 6 tháng 2, 'I would like to meet at 9 A.M. on Monday (6 February)’.\nA. 'Visit a laboratory.' (Thăm phòng thí nghiệm): Không đề cập.\nC. 'Contact a grocery store.' (Liên hệ với cửa hàng tạp hóa): Không chính xác.\nD. 'Write new survey questions.' (Viết câu hỏi khảo sát mới): Không đúng.",
        "tags": [],
        "optionNotes": {
         "B": {
          "pos": [],
          "meaning": "Tổ chức một cuộc họp nhóm"
+        },
+        "A": {
+         "pos": [],
+         "meaning": "Thăm phòng thí nghiệm"
         },
         "C": {
          "pos": [],
@@ -8931,9 +8962,13 @@
         "D": "satisfy"
        },
        "answer": "D",
-       "explanation": "Câu hỏi 182: 'On the Web page, the word 'suit' in paragraph 2, line 4, is closest in meaning to?' dịch là 'Từ 'suit' trên trang web có nghĩa gần nhất với từ nào?’.n\\D. 'Satisfy.' (Thỏa mãn): Đúng, vì ngữ cảnh nói về việc phát triển chiến lược thương hiệu phù hợp với nhu cầu khách hàng, 'develop brand strategies that suit customer needs'.\nA. 'Adapt.' (Thích nghi): Không chính xác.\nB. 'Determine.' (Xác định): Sai.\nC. 'Invest.' (Đầu tư): Không đúng.",
+       "explanation": "Câu hỏi 182: 'On the Web page, the word 'suit' in paragraph 2, line 4, is closest in meaning to?' dịch là 'Từ 'suit' trên trang web có nghĩa gần nhất với từ nào?’.\nD. 'Satisfy.' (Thỏa mãn): Đúng, vì ngữ cảnh nói về việc phát triển chiến lược thương hiệu phù hợp với nhu cầu khách hàng, 'develop brand strategies that suit customer needs'.\nA. 'Adapt.' (Thích nghi): Không chính xác.\nB. 'Determine.' (Xác định): Sai.\nC. 'Invest.' (Đầu tư): Không đúng.",
        "tags": [],
        "optionNotes": {
+        "D": {
+         "pos": [],
+         "meaning": "Thỏa mãn"
+        },
         "A": {
          "pos": [],
          "meaning": "Thích nghi"
@@ -9125,7 +9160,7 @@
         "D": "A price discount"
        },
        "answer": "D",
-       "explanation": "Câu hỏi 187: 'According to the second e-mail, what will Mr. Nakashima receive with his next order?' dịch là 'Theo email thứ hai, ông Nakashima sẽ nhận được gì với đơn hàng tiếp theo?'.\nD. 'A price discount.' (Một chiết khấu giá): Đúng, vì email trả lời nói rằng ông ấy sẽ được giảm giá 10% cho đơn hàng tiếp theo, 'we will provide you with 10 percent off the total price of your next order'.\nA. 'A catalog.' (Một cuốn danh mục): Không được đề cập.n\\B. 'A free pen.' (Một cây bút miễn phí): Không chính xác.\nC. 'A printed receipt.' (Một biên lai in): Không đúng.",
+       "explanation": "Câu hỏi 187: 'According to the second e-mail, what will Mr. Nakashima receive with his next order?' dịch là 'Theo email thứ hai, ông Nakashima sẽ nhận được gì với đơn hàng tiếp theo?'.\nD. 'A price discount.' (Một chiết khấu giá): Đúng, vì email trả lời nói rằng ông ấy sẽ được giảm giá 10% cho đơn hàng tiếp theo, 'we will provide you with 10 percent off the total price of your next order'.\nA. 'A catalog.' (Một cuốn danh mục): Không được đề cập.\nB. 'A free pen.' (Một cây bút miễn phí): Không chính xác.\nC. 'A printed receipt.' (Một biên lai in): Không đúng.",
        "tags": [],
        "optionNotes": {
         "D": {
@@ -9135,6 +9170,10 @@
         "A": {
          "pos": [],
          "meaning": "Một cuốn danh mục"
+        },
+        "B": {
+         "pos": [],
+         "meaning": "Một cây bút miễn phí"
         },
         "C": {
          "pos": [],
@@ -9278,7 +9317,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Crawford and Duval Opens Brick-and-Mortar Stores\nHONG KONG (18 February)-Crawford and Duval, the online retailer known for its handcrafted blankets, decorative pillows, and other household goods, has established four brick-and-mortar stores in Hong Kong.\nLast Monday, the company celebrated the grand opening of boutique stores in Causeway Bay, Discovery Bay, and Sheung Wan in addition to a large department store in Central District. While the boutique stores carry the most popular of the small household goods for which Crawford and Duval is famous, the Central District location also boasts an indoor plant department and an on-site café that features specialty coftees, teas, and light snacks.\nMoreover, it has a much more extensive selection of the merchandise than what is available through the company's Web site.\n==========\nhttps://www.crawfordandduval.com.hk\nHome. Best Sellers.  Full Catalogue. Shopping Cart\nCrawford and Duval comes to our loyal shoppers in Hong Kong!\nCrawford and Duval is pleased to announce the opening of its first brick-and-mortar stores in the following locations: Causeway Bay, Discovery Bay, Sheung Wan, and Central District.\nSince the launch of our online store five years ago, we have helped you to create the living space of your dreams. Now we make it even easier to decorate your home. Each location has an interior designer on staff, so you can consult with an expert in person while you browse our popular items.\nAll locations are convenient to public transportation. Our Central District location offers free parking in its attached car park.\nAs part of our grand-opening celebration, shoppers who visit one of our stores before 1 March will receive a gift card for HK$70 to use during their visit.\nMembers of our online Frequent Purchase Club will receive the same benefits in our stores, including a 10 percent discount on purchases of HK$500 or more.\n==========\nCrawford and Duval\nCustomer Receipt\nDate: 23 February\nItem.                                                             Price\nBamboo table lamp.                          HK$1,450.00\nDecorative cushions, set of two.     HK$750.00\nAloe plant in a 7.5-litre planter.        HK$300.00\nMachine-washable wool blanket.    HK$2,000.00\nSub Total.                                          HK$4,500.00\nLess 10%                                           HK$450.00\nTOTAL.                                               HK$4,050.00\nCash\nGift card number:\n*Credit card number: ************5598\nName on the credit card: Mei-Lin Fong\nStop at our in-store café for a treat!",
+       "en": "Crawford and Duval Opens Brick-and-Mortar Stores\nHONG KONG (18 February)-Crawford and Duval, the online retailer known for its handcrafted blankets, decorative pillows, and other household goods, has established four brick-and-mortar stores in Hong Kong.\nLast Monday, the company celebrated the grand opening of boutique stores in Causeway Bay, Discovery Bay, and Sheung Wan in addition to a large department store in Central District. While the boutique stores carry the most popular of the small household goods for which Crawford and Duval is famous, the Central District location also boasts an indoor plant department and an on-site café that features specialty coffees, teas, and light snacks.\nMoreover, it has a much more extensive selection of the merchandise than what is available through the company's Web site.\n==========\nhttps://www.crawfordandduval.com.hk\nHome. Best Sellers.  Full Catalogue. Shopping Cart\nCrawford and Duval comes to our loyal shoppers in Hong Kong!\nCrawford and Duval is pleased to announce the opening of its first brick-and-mortar stores in the following locations: Causeway Bay, Discovery Bay, Sheung Wan, and Central District.\nSince the launch of our online store five years ago, we have helped you to create the living space of your dreams. Now we make it even easier to decorate your home. Each location has an interior designer on staff, so you can consult with an expert in person while you browse our popular items.\nAll locations are convenient to public transportation. Our Central District location offers free parking in its attached car park.\nAs part of our grand-opening celebration, shoppers who visit one of our stores before 1 March will receive a gift card for HK$70 to use during their visit.\nMembers of our online Frequent Purchase Club will receive the same benefits in our stores, including a 10 percent discount on purchases of HK$500 or more.\n==========\nCrawford and Duval\nCustomer Receipt\nDate: 23 February\nItem.                                                             Price\nBamboo table lamp.                          HK$1,450.00\nDecorative cushions, set of two.     HK$750.00\nAloe plant in a 7.5-litre planter.        HK$300.00\nMachine-washable wool blanket.    HK$2,000.00\nSub Total.                                          HK$4,500.00\nLess 10%                                           HK$450.00\nTOTAL.                                               HK$4,050.00\nCash\nGift card number:\n*Credit card number: ************5598\nName on the credit card: Mei-Lin Fong\nStop at our in-store café for a treat!",
        "vi": "Crawford và Duval mở cửa hàng truyền thống\nHỒNG KÔNG (18 tháng 2)-Crawford và Duval, nhà bán lẻ trực tuyến nổi tiếng với chăn thủ công, gối trang trí và các mặt hàng gia dụng khác, đã thành lập bốn cửa hàng truyền thống ở Hồng Kông.\nThứ Hai tuần trước, công ty đã tổ chức lễ khai trương các cửa hàng boutique ở Causeway Bay, Discovery Bay và Sheung Wan cùng với một cửa hàng bách hóa lớn ở Quận Trung tâm. Trong khi các cửa hàng boutique bán các mặt hàng gia dụng nhỏ phổ biến nhất mà Crawford và Duval nổi tiếng, vị trí Quận Trung tâm cũng tự hào có bộ phận thực vật trong nhà và quán cà phê trong khuôn viên có các loại cà phê đặc sản, trà và đồ ăn nhẹ.\nHơn nữa, nó có nhiều lựa chọn hàng hóa phong phú hơn so với những gì có sẵn thông qua trang web của công ty.\n==========\nhttps://www.crawfordandduval.com.hk\nTrang chủ. Bán chạy nhất. Danh mục đầy đủ. Giỏ hàng\nCrawford và Duval đến với những người mua sắm trung thành của chúng tôi ở Hồng Kông!\nCrawford và Duval vui mừng thông báo về việc khai trương các cửa hàng truyền thống đầu tiên tại các địa điểm sau: Causeway Bay, Discovery Bay, Sheung Wan và Central District.\nKể từ khi ra mắt cửa hàng trực tuyến của chúng tôi cách đây 5 năm, chúng tôi đã giúp bạn tạo ra không gian sống trong mơ của mình. Bây giờ chúng tôi giúp việc trang trí nhà của bạn trở nên dễ dàng hơn. Mỗi địa điểm đều có một nhà thiết kế nội thất trong đội ngũ nhân viên, vì vậy bạn có thể tham khảo ý kiến trực tiếp với chuyên gia trong khi duyệt qua các mặt hàng phổ biến của chúng tôi.\nTất cả các địa điểm đều thuận tiện cho giao thông công cộng. Vị trí Quận Trung tâm của chúng tôi cung cấp bãi đậu xe miễn phí trong bãi đậu xe gắn liền.\nLà một phần của lễ kỷ niệm khai trương của chúng tôi, những người mua sắm ghé thăm một trong các cửa hàng của chúng tôi trước ngày 1 tháng 3 sẽ nhận được thẻ quà tặng trị giá 70 đô la Hồng Kông để sử dụng trong chuyến thăm của họ.\nCác thành viên của Câu lạc bộ Mua hàng Thường xuyên trực tuyến của chúng tôi sẽ nhận được những lợi ích tương tự tại các cửa hàng của chúng tôi, bao gồm giảm giá 10% khi mua hàng từ 500 đô la Hồng Kông trở lên.\n==========\nCrawford và Duval\nBiên lai khách hàng\nNgày: 23 tháng 2\nSản phẩm.  Giá\nĐèn bàn tre. HK$1,450.00\nĐệm trang trí, bộ hai cái. HK$750.00\nCây lô hội trong chậu trồng cây 7,5 lít. HK$300.00\nChăn len có thể giặt bằng máy. HK$2,000.00\nTổng phụ. HK$4500.00\nÍt hơn 10% HK$450.00\nTỔNG. HK$4,050.00\nTiền mặt\nSố thẻ quà tặng:\n*Số thẻ tín dụng: ************5598\nTên trên thẻ tín dụng: Mei-Lin Fong\nHãy ghé qua quán cà phê trong cửa hàng của chúng tôi để thưởng thức!"
       }
      ],
@@ -9535,7 +9574,7 @@
         "D": "All Chocolate"
        },
        "answer": "A",
-       "explanation": "Câu hỏi 197: 'What event is best for a group of more than 200 people?' dịch là 'Sự kiện nào phù hợp nhất cho nhóm hơn 200 người?’.\nA. 'Game Day.' (Ngày chơi trò chơi): Đúng, vì Game Day được thiết kế cho các nhóm từ 20 đến 500 người, 'Group size: 20-500 people'.\nB. 'Team Painting.' (Vẽ nhóm): Sai, vì sự kiện này chỉ dành cho nhóm từ 6-30 người.\nC. 'Robot Building.' (Xây dựng robot): Không phù hợp với nhóm lớn.n\\D. 'All Chocolate.' (Tất cả là sô cô la): Cũng không phù hợp cho nhóm trên 200 người.",
+       "explanation": "Câu hỏi 197: 'What event is best for a group of more than 200 people?' dịch là 'Sự kiện nào phù hợp nhất cho nhóm hơn 200 người?’.\nA. 'Game Day.' (Ngày chơi trò chơi): Đúng, vì Game Day được thiết kế cho các nhóm từ 20 đến 500 người, 'Group size: 20-500 people'.\nB. 'Team Painting.' (Vẽ nhóm): Sai, vì sự kiện này chỉ dành cho nhóm từ 6-30 người.\nC. 'Robot Building.' (Xây dựng robot): Không phù hợp với nhóm lớn.\nD. 'All Chocolate.' (Tất cả là sô cô la): Cũng không phù hợp cho nhóm trên 200 người.",
        "tags": [],
        "optionNotes": {
         "A": {
@@ -9549,6 +9588,10 @@
         "C": {
          "pos": [],
          "meaning": "Xây dựng robot"
+        },
+        "D": {
+         "pos": [],
+         "meaning": "Tất cả là sô cô la"
         }
        },
        "evidence": [
@@ -9630,12 +9673,16 @@
         "D": "The uninteresting facilitator"
        },
        "answer": "B",
-       "explanation": "Câu hỏi 200: 'According to the review, what was disappointing about the event?' dịch là 'Theo bài đánh giá, điều gì khiến sự kiện gây thất vọng?’.\nB. 'The lack of information about walking distances.' (Thiếu thông tin về quãng đường đi bộ): Đúng, vì bài đánh giá nói rằng 'It would have been helpful to have an idea of the walking distances so we could have been fully prepared’.n\\A. 'The focus on local history.' (Tập trung vào lịch sử địa phương): Không chính xác.\nC. 'The difficulty in keeping the group together.' (Khó khăn trong việc giữ nhóm lại với nhau): Không đề cập.\nD. 'The uninteresting facilitator.' (Người hướng dẫn không thú vị): Sai.",
+       "explanation": "Câu hỏi 200: 'According to the review, what was disappointing about the event?' dịch là 'Theo bài đánh giá, điều gì khiến sự kiện gây thất vọng?’.\nB. 'The lack of information about walking distances.' (Thiếu thông tin về quãng đường đi bộ): Đúng, vì bài đánh giá nói rằng 'It would have been helpful to have an idea of the walking distances so we could have been fully prepared’.\nA. 'The focus on local history.' (Tập trung vào lịch sử địa phương): Không chính xác.\nC. 'The difficulty in keeping the group together.' (Khó khăn trong việc giữ nhóm lại với nhau): Không đề cập.\nD. 'The uninteresting facilitator.' (Người hướng dẫn không thú vị): Sai.",
        "tags": [],
        "optionNotes": {
         "B": {
          "pos": [],
          "meaning": "Thiếu thông tin về quãng đường đi bộ"
+        },
+        "A": {
+         "pos": [],
+         "meaning": "Tập trung vào lịch sử địa phương"
         },
         "C": {
          "pos": [],

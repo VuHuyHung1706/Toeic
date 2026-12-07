@@ -1889,7 +1889,7 @@
      "images": [],
      "passages": [
       {
-       "en": "w-Br Hi. I'm flying to Munich. The name's Goldenberg. I have one suitcase.\nM-Cn I see your reservation, Ms. Goldenberg. I'll print your boarding pass.\nW-Br Actually, l was wondering if you could change my seat. I'd rather have an aisle one. It's easier if I have to move around.\nM-Cn Unfortunately, this flight is full. In fact, it's overbooked. So, toif you're interested, I can offer you an aisle seat on tomorrow's flight and upgrade you to business class.\nW-Br Tomorrow? I'm the guest speaker at a conference.\nM-Cn OK. We'll ask some other passengers. Here's your boarding pass. Have a good trip!",
+       "en": "w-Br Hi. I'm flying to Munich. The name's Goldenberg. I have one suitcase.\nM-Cn I see your reservation, Ms. Goldenberg. I'll print your boarding pass.\nW-Br Actually, l was wondering if you could change my seat. I'd rather have an aisle one. It's easier if I have to move around.\nM-Cn Unfortunately, this flight is full. In fact, it's overbooked. So, if you're interested, I can offer you an aisle seat on tomorrow's flight and upgrade you to business class.\nW-Br Tomorrow? I'm the guest speaker at a conference.\nM-Cn OK. We'll ask some other passengers. Here's your boarding pass. Have a good trip!",
        "vi": "w-Br Xin chào. Tôi đang bay đến Munich. Tên tôi là Goldenberg. Tôi có một va li.\nM-Cn Tôi thấy đặt chỗ của bà, bà Goldenberg. Tôi sẽ in vé lên máy bay cho bà.\nW-Br Thực ra, tôi đang tự hỏi liệu anh có thể thay đổi chỗ ngồi của tôi không. Tôi thích có một ghế ở lối đi hơn. Nó dễ dàng hơn nếu tôi cần di chuyển xung quanh.\nM-Cn Rất tiếc, chuyến bay này đã đầy. Thực tế, nó đã được đặt quá số lượng. Vì vậy, nếu bà quan tâm, tôi có thể đề nghị cho bà một ghế ở lối đi trên chuyến bay ngày mai và nâng cấp bà lên hạng thương gia.\nW-Br Ngày mai ư? Tôi là diễn giả khách mời tại một hội nghị.\nM-Cn Được rồi. Chúng tôi sẽ hỏi một số hành khách khác. Đây là vé lên máy bay của bà. Chúc bà có một chuyến đi tốt đẹp!"
       }
      ],
@@ -2720,7 +2720,7 @@
       {
        "number": 58,
        "part": 3,
-       "question": "Why does the woman say, \"So, let's not rush this decision?",
+       "question": "Why does the woman say, \"So, let's not rush this decision\"?",
        "options": {
         "A": "To request more funding from the division leaders",
         "B": "To reject the man's suggestion",
@@ -3200,7 +3200,7 @@
      ],
      "passages": [
       {
-       "en": "W-Am l hear that we've received complaints about the display panel on the Handimax coffee maker we just introduced. Have you looked into it?\nM-Au lt's the warning light that lets people know that more water needs to be added. On the Handimax, it's right next to the Keep Warm light and some customers become confused when using the machine.\nW-Am The warning light was much bigger on previous models, which made it easier to see. Should we enlarge it? Would that solve the problem?\nM-Au I think we should move the warning light to the right of the words Add Water. That could avoid the issue.",
+       "en": "W-Am l hear that we've received complaints about the display panel on the Handimax coffee maker we just introduced. Have you looked into it?\nM-Au It's the warning light that lets people know that more water needs to be added. On the Handimax, it's right next to the Keep Warm light and some customers become confused when using the machine.\nW-Am The warning light was much bigger on previous models, which made it easier to see. Should we enlarge it? Would that solve the problem?\nM-Au I think we should move the warning light to the right of the words Add Water. That could avoid the issue.",
        "vi": "W-Am tôi nghe nói rằng chúng tôi đã nhận được khiếu nại về bảng hiển thị trên máy pha cà phê Handimax mà chúng tôi vừa giới thiệu. Bạn đã xem xét nó chưa?\nM-Au là đèn cảnh báo cho mọi người biết rằng cần thêm nước. Trên Handimax, nó nằm ngay bên cạnh đèn Giữ ấm và một số khách hàng cảm thấy bối rối khi sử dụng máy.\nW-Am Đèn cảnh báo lớn hơn nhiều trên các mẫu trước đó, giúp dễ nhìn thấy hơn. Chúng ta có nên phóng to nó không? Liệu điều đó có giải quyết được vấn đề không?\nM-Au Tôi nghĩ chúng ta nên di chuyển đèn cảnh báo sang bên phải dòng chữ Thêm nước. Điều đó có thể tránh được vấn đề."
       }
      ],
@@ -3814,7 +3814,7 @@
       {
        "number": 75,
        "part": 4,
-       "question": "What does the speaker imply when she says, \"| always double-check that the steam is working OK\"?",
+       "question": "What does the speaker imply when she says, \"I always double-check that the steam is working OK\"?",
        "options": {
         "A": "She deserves a promotion.",
         "B": "She does not enjoy doing extra work.",
@@ -4233,31 +4233,31 @@
        "part": 4,
        "question": "What type of business do the listeners work for?",
        "options": {
-        "A": "A technology company",
-        "B": "A law firm",
-        "C": "A supermarket",
-        "D": "An architect"
+        "A": "A catering service",
+        "B": "A technology company",
+        "C": "A law firm",
+        "D": "A supermarket"
        },
-       "answer": "A",
-       "explanation": "Đáp án đúng là A. Người nghe làm việc cho một công ty công nghệ. Điều này được suy ra từ việc họ đang thảo luận về việc phát triển một ứng dụng mới và cạnh tranh với các công ty công nghệ khác.",
+       "answer": "B",
+       "explanation": "Đáp án đúng là B. Người nghe làm việc cho một công ty công nghệ. Điều này được suy ra từ việc họ đang thảo luận về việc phát triển một ứng dụng mới và cạnh tranh với các công ty công nghệ khác.",
        "tags": [],
        "questionVi": "Người nghe làm việc cho loại doanh nghiệp nào?",
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "một công ty công nghệ"
+         "meaning": "một dịch vụ cung cấp đồ ăn"
         },
         "B": {
          "pos": [],
-         "meaning": "một công ty luật"
+         "meaning": "một công ty công nghệ"
         },
         "C": {
          "pos": [],
-         "meaning": "một siêu thị"
+         "meaning": "một công ty luật"
         },
         "D": {
          "pos": [],
-         "meaning": "một kiến trúc sư"
+         "meaning": "một siêu thị"
         }
        }
       },
@@ -5147,7 +5147,7 @@
      ],
      "passages": [
       {
-       "en": "M-Au Good morning. I hope you are settling in to your new offices here at Golden Glove Insurance Company. Let's plan something fun to get to know each other. On the wall, there's a list of team-building activities. After this meeting, put a check mark next to the activity you want to do together next Friday afternoon. lt would be energizing and fun to use our volleyball court, but I shouldn't influence you! Please make your own choice, and we'll do the one with the most votes.",
+       "en": "M-Au Good morning. I hope you are settling in to your new offices here at Golden Glove Insurance Company. Let's plan something fun to get to know each other. On the wall, there's a list of team-building activities. After this meeting, put a check mark next to the activity you want to do together next Friday afternoon. It would be energizing and fun to use our volleyball court, but I shouldn't influence you! Please make your own choice, and we'll do the one with the most votes.",
        "vi": "M-Au Chào buổi sáng. Tôi hy vọng các bạn đang ổn định với văn phòng mới của mình ở đây tại Công ty Bảo hiểm Golden Glove. Hãy lên kế hoạch cho một hoạt động vui vẻ để làm quen với nhau. Trên tường có một danh sách các hoạt động xây dựng đội nhóm. Sau cuộc họp này, hãy đánh dấu vào hoạt động mà bạn muốn làm cùng nhau vào chiều thứ Sáu tuần sau. Sẽ rất năng động và vui vẻ khi sử dụng sân bóng chuyền của chúng ta, nhưng tôi không nên ảnh hưởng đến các bạn! Hãy tự lựa chọn, và chúng ta sẽ thực hiện hoạt động có nhiều phiếu bầu nhất."
       }
      ],
@@ -7457,7 +7457,7 @@
      "images": [],
      "passages": [
       {
-       "en": "To: All Personnel\nFrom: Harkfield Capital\nSubject: Half day\nDate: November 10\nOn Friday, November 19, beginning at 2:00 P.M., the parking garage will be power washed and the lines will be repainted. Before the workers can 143..... , the garage needs to be empty.\nTherefore, all employees will receive a paid half day off from work. 144...... Those who begin at 9:00 A.M. Will finish at 1:00 P.M. No lunch hours will be taken. Employees must 145...... the garage immediately after completing their shifts.\nThe garage Will remain 146..... all weekend. Emplovees who work on the weekend must park on the street or in a paid lot.\nWe hope you will enjoy this extra time off.",
+       "en": "To: All Personnel\nFrom: Harkfield Capital\nSubject: Half day\nDate: November 10\nOn Friday, November 19, beginning at 2:00 P.M., the parking garage will be power washed and the lines will be repainted. Before the workers can 143..... , the garage needs to be empty.\nTherefore, all employees will receive a paid half day off from work. 144...... Those who begin at 9:00 A.M. Will finish at 1:00 P.M. No lunch hours will be taken. Employees must 145...... the garage immediately after completing their shifts.\nThe garage Will remain 146..... all weekend. Employees who work on the weekend must park on the street or in a paid lot.\nWe hope you will enjoy this extra time off.",
        "vi": "Gửi: Tất cả Nhân viên\nTừ: Harkfield Capital\nChủ đề: Nửa ngày nghỉ\nNgày: 10 tháng 11\nVào thứ Sáu, ngày 19 tháng 11, bắt đầu từ 2:00 chiều, bãi đậu xe sẽ được rửa bằng máy phun áp lực và các vạch kẻ sẽ được sơn lại. Trước khi công nhân có thể 143..... , bãi đậu xe cần phải trống.\nDo đó, tất cả nhân viên sẽ được nghỉ nửa ngày có lương. 144...... Những người bắt đầu làm việc lúc 9:00 sáng sẽ kết thúc lúc 1:00 chiều. Sẽ không có giờ ăn trưa. Nhân viên phải 145...... bãi đậu xe ngay sau khi kết thúc ca làm việc của mình.\nBãi đậu xe sẽ 146..... trong suốt cuối tuần. Nhân viên làm việc vào cuối tuần phải đậu xe trên đường phố hoặc trong bãi đậu xe có thu phí.\nChúng tôi hy vọng bạn sẽ tận hưởng thời gian nghỉ thêm này."
       }
      ],

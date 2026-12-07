@@ -412,7 +412,7 @@
        "part": 2,
        "question": "When will the design team meet?",
        "options": {
-        "A": "No I ordered five.",
+        "A": "No, I ordered five.",
         "B": "Sometime next month.",
         "C": "On top of the cabinet."
        },
@@ -458,7 +458,7 @@
        "part": 2,
        "question": "Should we consider Anita for the accountant position?",
        "options": {
-        "A": "Yes we're reviewing her application now.",
+        "A": "Yes, we're reviewing her application now.",
         "B": "Down the hall to the right.",
         "C": "The box is open."
        },
@@ -596,7 +596,7 @@
        "part": 2,
        "question": "Why did the manager email you?",
        "options": {
-        "A": "Yes I'm sure.",
+        "A": "Yes, I'm sure.",
         "B": "Because she wants me to work late.",
         "C": "Do you have any stamps?"
        },
@@ -643,7 +643,7 @@
        "question": "Will the prototype be ready in time for the trade show?",
        "options": {
         "A": "That's a wonderful TV show.",
-        "B": "Yes it'll be finished.",
+        "B": "Yes, it'll be finished.",
         "C": "It's in Chicago this year."
        },
        "answer": "B",
@@ -781,7 +781,7 @@
        "question": "Do you want to purchase a laptop or desktop computer?",
        "options": {
         "A": "I have the model number here.",
-        "B": "Yes in the top drawer.",
+        "B": "Yes, in the top drawer.",
         "C": "At the new furniture store."
        },
        "answer": "A",
@@ -1010,7 +1010,7 @@
        "part": 2,
        "question": "Weren't those lightbulbs replaced recently?",
        "options": {
-        "A": "Yes we just changed them.",
+        "A": "Yes, we just changed them.",
         "B": "Actually this isn't very heavy.",
         "C": "It's on fourth Street."
        },
@@ -1058,7 +1058,7 @@
        "options": {
         "A": "Alyssa can do it.",
         "B": "The conference registration fee.",
-        "C": "Yes we've got them all."
+        "C": "Yes, we've got them all."
        },
        "answer": "A",
        "explanation": "Ai biết cách bắt đầu cuộc gọi hội nghị?",
@@ -1103,7 +1103,7 @@
        "question": "What should I do with the extra training materials?",
        "options": {
         "A": "Leave them on my desk.",
-        "B": "No they shouldn't.",
+        "B": "No, they shouldn't.",
         "C": "Around four thirty."
        },
        "answer": "A",
@@ -1150,7 +1150,7 @@
        "options": {
         "A": "With an umbrella.",
         "B": "I can drive you to the store.",
-        "C": "Yes that was difficult."
+        "C": "Yes, that was difficult."
        },
        "answer": "B",
        "explanation": "Trời đang mưa khá to bên ngoài.",
@@ -1194,7 +1194,7 @@
        "part": 2,
        "question": "How many servers do we need waiting tables on Saturday?",
        "options": {
-        "A": "Yes you can leave it on the floor.",
+        "A": "Yes, you can leave it on the floor.",
         "B": "At eleven o'clock.",
         "C": "We have a party of 25 coming in."
        },
@@ -1238,10 +1238,10 @@
       {
        "number": 26,
        "part": 2,
-       "question": "George will you call our clients back?",
+       "question": "George, will you call our clients back?",
        "options": {
         "A": "The information pack.",
-        "B": "Yes she'll be back soon.",
+        "B": "Yes, she'll be back soon.",
         "C": "Anna left them a message."
        },
        "answer": "C",
@@ -1333,7 +1333,7 @@
        "question": "When do you want to work on this new project?",
        "options": {
         "A": "I haven't been trained yet.",
-        "B": "Yes he got a full-time job.",
+        "B": "Yes, he got a full-time job.",
         "C": "I completely agree with you."
        },
        "answer": "A",
@@ -1379,7 +1379,7 @@
        "question": "I'll be happy to take pictures at the company retreat.",
        "options": {
         "A": "Some coffee and desserts.",
-        "B": "Yes a digital camera.",
+        "B": "Yes, a digital camera.",
         "C": "They hired a photographer."
        },
        "answer": "C",
@@ -1471,7 +1471,7 @@
        "question": "Why aren't the trainees in the computer lab now?",
        "options": {
         "A": "Didn't you get a copy of the updated schedule?",
-        "B": "Yes at the next station.",
+        "B": "Yes, at the next station.",
         "C": "There's a repair shop on Lancaster Avenue."
        },
        "answer": "A",
@@ -4543,7 +4543,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Hello, this is Adrean, set designer from the summer theatre. We met last week. Since you are directing the new play we're featuring, I'd like to get together to discuss some ideas I have. I've read the script and started sketching possible backgrounds we could use. You mentioned being concerned about the short amount of time we have for creating a set. Well, we have a large team and there are a lot of props in storage. I am going out of time time to see some relatives tomorrow, but if you're free to meet this weekend, my schedule's flexible then.",
+       "en": "Hello, this is Adrean, set designer from the summer theatre. We met last week. Since you are directing the new play we're featuring, I'd like to get together to discuss some ideas I have. I've read the script and started sketching possible backgrounds we could use. You mentioned being concerned about the short amount of time we have for creating a set. Well, we have a large team and there are a lot of props in storage. I am going out of town to see some relatives tomorrow, but if you're free to meet this weekend, my schedule's flexible then.",
        "vi": "Xin chào, đây là Adrean, nhà thiết kế bối cảnh từ nhà hát mùa hè. Chúng tôi đã gặp nhau vào tuần trước. Vì bạn đang chỉ đạo vở kịch mới mà chúng tôi đang giới thiệu, tôi muốn cùng nhau thảo luận về một số ý tưởng mà tôi có. Tôi đã đọc kịch bản và bắt đầu phác thảo các hình nền có thể mà chúng ta có thể sử dụng. Bạn đã đề cập đến việc lo ngại về khoảng thời gian ngắn mà chúng tôi có để tạo ra một bộ. Chà, chúng tôi có một đội ngũ lớn và có rất nhiều đạo cụ trong kho. Tôi sẽ hết thời gian để gặp một số người thân vào ngày mai, nhưng nếu bạn rảnh để gặp vào cuối tuần này, lịch trình của tôi rất linh hoạt."
       }
      ],
@@ -7841,7 +7841,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Morion Home Goods Set to Open\nTISDALE (2 April)-Morion Home Goods will open this Friday in a 130 square meter space on Waverly Road that was formerly 143---, by Binkley's Market. The store features home décor items, such as lamps, wall art, and small furniture from around the globe, all at affordable prices. \"Morion has a great variety of attractive items for the modern home. Our inventory changes 144---. Patrons like to stop in often to see what is new,\" said Naoko Sasaki, the chain's marketing director. This is the first Morlon in the local area. 145---. A grand opening 146--- featuring free food, giveaways, and discount coupons will be held on Saturday, 13 April from 10:00 A.M. to 6:00 P.M.",
+       "en": "Morlon Home Goods Set to Open\nTISDALE (2 April)-Morlon Home Goods will open this Friday in a 130 square meter space on Waverly Road that was formerly 143---, by Binkley's Market. The store features home décor items, such as lamps, wall art, and small furniture from around the globe, all at affordable prices. \"Morlon has a great variety of attractive items for the modern home. Our inventory changes 144---. Patrons like to stop in often to see what is new,\" said Naoko Sasaki, the chain's marketing director. This is the first Morlon in the local area. 145---. A grand opening 146--- featuring free food, giveaways, and discount coupons will be held on Saturday, 13 April from 10:00 A.M. to 6:00 P.M.",
        "vi": "Morion Home Goods chuẩn bị mở cửa\nTISDALE (ngày 2 tháng 4)-Morion Home Goods sẽ mở cửa vào thứ Sáu tuần này trong một không gian rộng 130 mét vuông trên đường Waverly mà trước đây là 143---, bởi Binkley's Market. Cửa hàng có các mặt hàng trang trí nhà cửa, chẳng hạn như đèn, nghệ thuật treo tường và đồ nội thất nhỏ từ khắp nơi trên thế giới, tất cả đều có giá cả phải chăng. \"Morion có rất nhiều mặt hàng hấp dẫn cho ngôi nhà hiện đại. Hàng tồn kho của chúng tôi thay đổi 144---. Khách hàng quen thích ghé qua thường xuyên để xem có gì mới,\" Naoko Sasaki, giám đốc tiếp thị của chuỗi cho biết. Đây là Morlon đầu tiên trong khu vực địa phương. 145---. Lễ khai trương 146--- với đồ ăn miễn phí, quà tặng và phiếu giảm giá sẽ được tổ chức vào thứ Bảy, ngày 13 tháng 4 từ 10:00 sáng đến 6:00 chiều."
       }
      ],
@@ -7933,7 +7933,7 @@
        "options": {
         "A": "The company has fourteen other stores around the country.",
         "B": "Profits increased 25 percent since last quarter.",
-        "C": "Morion's biggest competitor is Country Home.",
+        "C": "Morlon's biggest competitor is Country Home.",
         "D": "Binkley's Market went out of business earlier this year."
        },
        "answer": "A",

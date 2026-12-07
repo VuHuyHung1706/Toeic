@@ -2940,7 +2940,7 @@
       {
        "number": 57,
        "part": 3,
-       "question": "What does the man imply when he says, \"1 want it to be less than an hour\"?",
+       "question": "What does the man imply when he says, \"I want it to be less than an hour\"?",
        "options": {
         "A": "He is very busy.",
         "B": "He approves an itinerary.",
@@ -5761,7 +5761,7 @@
         "D": "greatest"
        },
        "answer": "B",
-       "explanation": "Đáp án đúng: (B) greatly\nGiải thích: 'greatly improved' là cụm từ hợp lý để chỉ sự cải thiện lớn.\nDịch: Bằng cách chuyển sang phần mềm quản lý dự án mới, nhóm biên tập đã cải thiện đáng kể quy trình xuất bản của hơn\\Các đáp án khác:\n(A) great - tuyệt vời (tính từ),\n(C) greater - lớn hơn (tính từ so sánh hơn),",
+       "explanation": "Đáp án đúng: (B) greatly\nGiải thích: 'greatly improved' là cụm từ hợp lý để chỉ sự cải thiện lớn.\nDịch: Bằng cách chuyển sang phần mềm quản lý dự án mới, nhóm biên tập đã cải thiện đáng kể quy trình xuất bản của hơn\nCác đáp án khác:\n(A) great - tuyệt vời (tính từ),\n(C) greater - lớn hơn (tính từ so sánh hơn),",
        "tags": [
         "comparison"
        ],
@@ -7619,7 +7619,7 @@
         "D": "To inform a user about new company policies"
        },
        "answer": "C",
-       "explanation": "Đáp án: C.n\\Mục đích của email là xác nhận rằng đã có sự thay đổi đối với tài khoản của người dùng.\nDẫn chứng: \"Your secret-question option for password recovery was updated at 3:16 P.M. today.”\nDịch nghĩa:\nC. Xác nhận rằng đã có sự thay đổi đối với tài khoản của người dùng.",
+       "explanation": "Đáp án: C.\nMục đích của email là xác nhận rằng đã có sự thay đổi đối với tài khoản của người dùng.\nDẫn chứng: \"Your secret-question option for password recovery was updated at 3:16 P.M. today.”\nDịch nghĩa:\nC. Xác nhận rằng đã có sự thay đổi đối với tài khoản của người dùng.",
        "tags": [],
        "optionNotes": {
         "A": {
@@ -7710,12 +7710,16 @@
         "D": "Internet access"
        },
        "answer": "D",
-       "explanation": "Đáp án: D.\nMs. Duberville có khả năng đã đăng ký dịch vụ truy cập Internet.n\\Dẫn chứng: \"one of our representatives to install a Global Tech modem at your home\" cho thấy dịch vụ này liên quan đến việc lắp đặt modem Internet.\nDịch nghĩa:",
+       "explanation": "Đáp án: D.\nMs. Duberville có khả năng đã đăng ký dịch vụ truy cập Internet.\nDẫn chứng: \"one of our representatives to install a Global Tech modem at your home\" cho thấy dịch vụ này liên quan đến việc lắp đặt modem Internet.\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "lắp đặt cửa Sơn\\B"
+         "meaning": "lắp đặt cửa Sơn"
+        },
+        "B": {
+         "pos": [],
+         "meaning": "dọn dẹp nhà cửa"
         },
         "C": {
          "pos": [],
@@ -7741,16 +7745,24 @@
         "D": "She will be e-mailed a customer satisfaction survey."
        },
        "answer": "C",
-       "explanation": "Đáp án: C.n\\Đại diện của Global Tech sẽ đến thăm bà Duberville vào thời gian bà đã chọn.\nDẫn chứng: \"one of our representatives to install a Global Tech modem at your home\" cho thấy đại diện sẽ đến để lắp đặt modem.\nDịch nghĩa:n\\A. Bà ấy sẽ nhận thiết bị tại văn phòng.",
+       "explanation": "Đáp án: C.\nĐại diện của Global Tech sẽ đến thăm bà Duberville vào thời gian bà đã chọn.\nDẫn chứng: \"one of our representatives to install a Global Tech modem at your home\" cho thấy đại diện sẽ đến để lắp đặt modem.\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
+        "A": {
+         "pos": [],
+         "meaning": "Bà ấy sẽ nhận thiết bị tại văn phòng."
+        },
         "B": {
          "pos": [],
          "meaning": "Bà ấy sẽ nhận được một điện thoại di động mới từ Global Tech."
         },
         "C": {
          "pos": [],
-         "meaning": "Bà ấy sẽ được đại diện của Global Tech đến thăm.n\\D. Bà ấy sẽ nhận được một khảo sát về sự hài lòng của khách hàng qua email."
+         "meaning": "Bà ấy sẽ được đại diện của Global Tech đến thăm."
+        },
+        "D": {
+         "pos": [],
+         "meaning": "Bà ấy sẽ nhận được một khảo sát về sự hài lòng của khách hàng qua email."
         }
        },
        "evidence": [
@@ -7798,7 +7810,11 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Bà ấy đã ký hợp đồng thuê nhân\\B. Bà ấy đã nộp bằng chứng về thu nhập."
+         "meaning": "Bà ấy đã ký hợp đồng thuê nhân"
+        },
+        "B": {
+         "pos": [],
+         "meaning": "Bà ấy đã nộp bằng chứng về thu nhập."
         },
         "C": {
          "pos": [],
@@ -7825,16 +7841,24 @@
         "D": "Web designer"
        },
        "answer": "D",
-       "explanation": "Đáp án:n\\D. Bà Finton có khả năng là một nhà thiết kế trang web.\nDẫn chứng: \"You already have all your designs for their Web site ready, right?\" cho thấy bà ấy đang làm việc với thiết kế trang web.\nDịch nghĩa:n\\A. Quản lý căn hơn\\B. Quản trị viên văn phòng.",
+       "explanation": "Đáp án:\nDẫn chứng: \"You already have all your designs for their Web site ready, right?\" cho thấy bà ấy đang làm việc với thiết kế trang web.\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
+        "D": {
+         "pos": [],
+         "meaning": "bà Finton có khả năng là một nhà thiết kế trang web"
+        },
+        "A": {
+         "pos": [],
+         "meaning": "quản lý căn hơn"
+        },
+        "B": {
+         "pos": [],
+         "meaning": "quản trị viên văn phòng"
+        },
         "C": {
          "pos": [],
          "meaning": "giám đốc nhân sự"
-        },
-        "D": {
-         "pos": [],
-         "meaning": "nhà thiết kế trang web"
         }
        },
        "evidence": [
@@ -7878,12 +7902,24 @@
         "D": "To describe rewarding careers in Web design and creation"
        },
        "answer": "A",
-       "explanation": "Đáp án: A.\nMục đích của trang web là quảng bá các dịch vụ hỗ trợ nghề nghiệp.n\\Dẫn chứng: Các sự kiện được tổ chức nhằm giúp mọi người tìm kiếm công việc, quảng bá bản thân và chuẩn bị cho phỏng vấn.\nDịch nghĩa:n\\A. Quảng bá các dịch vụ hỗ trợ nghề nghiệp.n\\B. Thông báo về hội chợ việc làm địa phương cho sinh viên tốt nghiệp gần đây.",
+       "explanation": "Đáp án: A.\nMục đích của trang web là quảng bá các dịch vụ hỗ trợ nghề nghiệp.\nDẫn chứng: Các sự kiện được tổ chức nhằm giúp mọi người tìm kiếm công việc, quảng bá bản thân và chuẩn bị cho phỏng vấn.\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
+        "A": {
+         "pos": [],
+         "meaning": "Quảng bá các dịch vụ hỗ trợ nghề nghiệp."
+        },
+        "B": {
+         "pos": [],
+         "meaning": "Thông báo về hội chợ việc làm địa phương cho sinh viên tốt nghiệp gần đây."
+        },
         "C": {
          "pos": [],
-         "meaning": "Quảng cáo các vị trí tuyển dụng tại các công ty truyền thông xã hội.n\\D. Mô tả các ngành nghề hấp dẫn trong thiết kế và tạo dựng web."
+         "meaning": "Quảng cáo các vị trí tuyển dụng tại các công ty truyền thông xã hội."
+        },
+        "D": {
+         "pos": [],
+         "meaning": "Mô tả các ngành nghề hấp dẫn trong thiết kế và tạo dựng web."
         }
        }
       },
@@ -7898,9 +7934,13 @@
         "D": "Participants will practice responding to interviewers."
        },
        "answer": "D",
-       "explanation": "Đáp án: D.n\\Vào ngày 17 tháng 1, những người tham gia sẽ thực hành trả lời phỏng vấn.\nDẫn chứng: \"This session will be interactive, featuring mock interviews with attendees.”\nDịch nghĩa:n\\A. Các công ty sẽ đăng các cơ hội việc làm.",
+       "explanation": "Đáp án: D.\nVào ngày 17 tháng 1, những người tham gia sẽ thực hành trả lời phỏng vấn.\nDẫn chứng: \"This session will be interactive, featuring mock interviews with attendees.”\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
+        "A": {
+         "pos": [],
+         "meaning": "Các công ty sẽ đăng các cơ hội việc làm."
+        },
         "B": {
          "pos": [],
          "meaning": "Các nhà tuyển dụng sẽ đưa ra quyết định tuyển dụng."
@@ -7929,7 +7969,7 @@
         "D": "They are free of charge."
        },
        "answer": "B",
-       "explanation": "Đáp án: B.\nCác sự kiện được tổ chức trực tuyến.\nDẫn chứng: \"Note that all January events are virtual.”n\\Dịch nghĩa:",
+       "explanation": "Đáp án: B.\nCác sự kiện được tổ chức trực tuyến.\nDẫn chứng: \"Note that all January events are virtual.”\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
         "A": {
@@ -7990,9 +8030,13 @@
         "D": "It is located in the central square."
        },
        "answer": "A",
-       "explanation": "Đáp án: A.\nKhu phức hợp hoạt động có nhiều tính năng mong muốn.n\\Dẫn chứng: \"an activity complex that includes a gym, theater, and swimming pool.”\nDịch nghĩa:n\\A. Nó có nhiều tính năng mong muốn.",
+       "explanation": "Đáp án: A.\nKhu phức hợp hoạt động có nhiều tính năng mong muốn.\nDẫn chứng: \"an activity complex that includes a gym, theater, and swimming pool.”\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
+        "A": {
+         "pos": [],
+         "meaning": "Nó có nhiều tính năng mong muốn."
+        },
         "B": {
          "pos": [],
          "meaning": "Nó đang được xây dựng."
@@ -8325,12 +8369,20 @@
         "D": "To promote a new service"
        },
        "answer": "D",
-       "explanation": "Đáp án: D\n\\Mục đích của email là quảng bá một dịch vụ mới.\nDẫn chứng: Email giới thiệu hệ thống nhận diện giọng nói mới của ngân hàng.\nDịch nghĩa:n\\A. Để chào đón một khách hàng mới.",
+       "explanation": "Đáp án: D\n\nMục đích của email là quảng bá một dịch vụ mới.\nDẫn chứng: Email giới thiệu hệ thống nhận diện giọng nói mới của ngân hàng.\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
+        "A": {
+         "pos": [],
+         "meaning": "Để chào đón một khách hàng mới."
+        },
         "B": {
          "pos": [],
-         "meaning": "Để báo cáo lỗi tài khoản.n\\C. Để xác nhận phê duyệt khoản vay."
+         "meaning": "Để báo cáo lỗi tài khoản."
+        },
+        "C": {
+         "pos": [],
+         "meaning": "Để xác nhận phê duyệt khoản vay."
         },
         "D": {
          "pos": [],
@@ -8461,7 +8513,7 @@
         "D": "A free copy of the publisher's catalog"
        },
        "answer": "B",
-       "explanation": "Đáp án: B.n\\Công ty cung cấp chiết khấu khi mua hai cuốn sách trực tuyến.\nDẫn chứng: \"Buy one, get one 50 percent off when you purchase from our Web site.”\nDịch nghĩa:",
+       "explanation": "Đáp án: B.\nCông ty cung cấp chiết khấu khi mua hai cuốn sách trực tuyến.\nDẫn chứng: \"Buy one, get one 50 percent off when you purchase from our Web site.”\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
         "A": {
@@ -8501,7 +8553,11 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "một đặc vụ chính phùn\\B"
+         "meaning": "một đặc vụ chính phù"
+        },
+        "B": {
+         "pos": [],
+         "meaning": "một cố vấn nghề nghiệp"
         },
         "C": {
          "pos": [],
@@ -8901,7 +8957,7 @@
         "D": "An article about horse care"
        },
        "answer": "B",
-       "explanation": "Đáp án: B.\nÔng Ota rất có thể đã đính kèm bản sơ yếu lý lịch của mình vào email.\nDẫn chứng: Quảng cáo công việc yêu cầu \"attach your résumé.”n\\Dịch nghĩa:",
+       "explanation": "Đáp án: B.\nÔng Ota rất có thể đã đính kèm bản sơ yếu lý lịch của mình vào email.\nDẫn chứng: Quảng cáo công việc yêu cầu \"attach your résumé.”\nDịch nghĩa:",
        "tags": [],
        "optionNotes": {
         "A": {
@@ -9157,7 +9213,7 @@
      "images": [],
      "passages": [
       {
-       "en": "https://www.elektroproofrepair.com/about\nTrust Elektroproof Repair to get your computer running right again!\nElektroproof Repair's no-surprises policy offers flat fees for labor at three price points: $145, $200, and $350. These fees do not include the cost of software or replacement parts. The majority of our repairs incur the $200 fee.\nNOTE: Because of a dramatic increase in demand, we now require appointments for all services. For an initial consultation with one of our highly qualified technicians, simply select from the available time slots on our schedule page.\nWhen you schedule your appointment, we require a $60 nonrefundable deposit which will be credited toward the cost of services rendered.\nIf you have any questions, please e-mail us at inquiries@elektroproofrepair.com.\nWhenever possible, we will contact you the same day or on the following business day. Most repairs are completed within three to five business days.\n==========\nTo: Jessica Nelson <jnelson17@saffronmail.com>\nFrom: Arthur Jacquet <ajacquet@elektroproofrepair.com>\nDate: January 14\nSubject: Re: Tea spill, please help!\nDear Ms. Nelson,\nThank you for contacting Elektroproof Repair. You asked if you could bring in your Saptop for ins action more east available forte stol is we are cron day oy 1).\nPlease let me know if you would like to book that slot or if you have any questions\nSincerely,\nArthur Jacquet, Elektroproof Repair.\n==========\nhttps://www.buyertobuyerintel.com/repair_services/electronics/computer_devices\n*****\n Elektroproof Repair I spilled tea on the keyboard of my trusty old laptop and while I quickly wiped the outside dry, I feared that the internal components might have been damaged. Luckily, Elektroproof Repair came to the rescue! After scheduling a consultation on the website, I eagerly awaited a response. Within an hour, I received an email directly from the owner: Although the time slot I requested was not available, when I replied to his email to express how urgently I needed the laptop, the owner said that they had an unexpected cancellation and asked if I could bring it in that morning, which I did.\nSince my computer was not turned on at the time of the accident, an Elektroproof Repair technician was able to dry clean the inside of the computer and prevent damage to the hard drive or internal circuitry. Other than a new battery, no other parts were needed and Elektroproof Repair had my laptop fully functional and back to me within 24 hours.\n-Jessica Nelson",
+       "en": "https://www.elektroproofrepair.com/about\nTrust Elektroproof Repair to get your computer running right again!\nElektroproof Repair's no-surprises policy offers flat fees for labor at three price points: $145, $200, and $350. These fees do not include the cost of software or replacement parts. The majority of our repairs incur the $200 fee.\nNOTE: Because of a dramatic increase in demand, we now require appointments for all services. For an initial consultation with one of our highly qualified technicians, simply select from the available time slots on our schedule page.\nWhen you schedule your appointment, we require a $60 nonrefundable deposit which will be credited toward the cost of services rendered.\nIf you have any questions, please e-mail us at inquiries@elektroproofrepair.com.\nWhenever possible, we will contact you the same day or on the following business day. Most repairs are completed within three to five business days.\n==========\nTo: Jessica Nelson <jnelson17@saffronmail.com>\nFrom: Arthur Jacquet <ajacquet@elektroproofrepair.com>\nDate: January 14\nSubject: Re: Tea spill, please help!\nDear Ms. Nelson,\nThank you for contacting Elektroproof Repair. You asked if you could bring in your laptop for inspection tomorrow, January 15. Unfortunately, we are currently booked solid through January 18. The earliest available time slot is 8:00 A.M. on January 19.\nPlease let me know if you would like to book that slot or if you have any questions\nSincerely,\nArthur Jacquet, Elektroproof Repair.\n==========\nhttps://www.buyertobuyerintel.com/repair_services/electronics/computer_devices\n*****\n Elektroproof Repair I spilled tea on the keyboard of my trusty old laptop and while I quickly wiped the outside dry, I feared that the internal components might have been damaged. Luckily, Elektroproof Repair came to the rescue! After scheduling a consultation on the website, I eagerly awaited a response. Within an hour, I received an email directly from the owner: Although the time slot I requested was not available, when I replied to his email to express how urgently I needed the laptop, the owner said that they had an unexpected cancellation and asked if I could bring it in that morning, which I did.\nSince my computer was not turned on at the time of the accident, an Elektroproof Repair technician was able to dry the computer's insides and prevent damage to the hard drive or internal circuits. Other than a new battery, no other parts were needed and Elektroproof Repair had my laptop fully functional and back to me within 24 hours.\n-Jessica Nelson",
        "vi": "https://www.elektroproofrepair.com/about\nTrust Elektroproof Repair to get your computer running right again!\nElektroproof Repair's no-surprises policy offers flat fees for labor at three price points: $145, $200, and $350. These fees do not include the cost of software or replacement parts. The majority of our repairs incur the $200 fee.\nNOTE: Because of a dramatic increase in demand, we now require appointments for all services. For an initial consultation with one of our highly qualified technicians, simply select from the available time slots on our schedule page.\nWhen you schedule your appointment, we require a $60 nonrefundable deposit which will be credited toward the cost of services rendered.\nIf you have any questions, please e-mail us at inquiries@elektroproofrepair.com.\nWhenever possible, we will contact you the same day or on the following business day. Most repairs are completed within three to five business days.\n==========\nTo: Jessica Nelson <jnelson17@saffronmail.com>\nFrom: Arthur Jacquet <ajacquet@elektroproofrepair.com>\nDate: January 14\nSubject: Re: Tea spill, please help!\nDear Ms. Nelson,\nThank you for contacting Blektroproof Repair. You asked if you could bring in your Saptop for ins action more east available forte stol is we are cron day oy 1).\nPlease let me know if you would like to book that slot or if you have any questions\nSincerely,\nArthur Jacquet, Elektroproof Repair.\n==========\nhttps://www.buyertobuyerintel.com/repair_services/electronics/computer_devices\n*****\n Elektroproof Repair I spilled tea on the keyboard of my trusty old laptop and while I quickly wiped the outside dry, I feared that the internal components might have been damaged. Luckily, Elektroproof Repair came to the rescue! After scheduling a consultation on the website, I eagerly waited for a response. Within an hour, I received an email directly from the owner: Although the time slot I requested was not available, when I replied to his email to express how urgently I needed the laptop, the owner said that they had an unexpected cancellation and asked if I could bring it in that morning, which I did.\nSince my computer was not turned on at the time of the accident, an Elektroproof Repair technician was able to dry clean the inside of the computer and prevent damage to the hard drive or internal circuitry. Other than a new battery, no other parts were needed and Elektroproof Repair had my laptop fully functional and back to me within 24 hours.\n-Jessica Nelson"
       }
      ],
@@ -9227,7 +9283,10 @@
          "pos": [],
          "meaning": "vào ngày 19 tháng 1"
         }
-       }
+       },
+       "evidence": [
+        "The earliest available time slot is 8:00 A.M. on January 19"
+       ]
       },
       {
        "number": 188,
@@ -9280,7 +9339,11 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Các bộ phận bên trong có thể bị hỏng.n\\B. Nó quá cũ để sửa chữa."
+         "meaning": "Các bộ phận bên trong có thể bị hỏng."
+        },
+        "B": {
+         "pos": [],
+         "meaning": "Nó quá cũ để sửa chữa."
         },
         "C": {
          "pos": [],
@@ -9414,7 +9477,11 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Nó đã được cải tạo.n\\B. Nó đang tuyển dụng thêm nhân viên."
+         "meaning": "Nó đã được cải tạo."
+        },
+        "B": {
+         "pos": [],
+         "meaning": "Nó đang tuyển dụng thêm nhân viên."
         },
         "C": {
          "pos": [],
@@ -9725,7 +9792,11 @@
         },
         "C": {
          "pos": [],
-         "meaning": "Bà ấy gặp các giáo viên một lần mỗi tháng.n\\D. Bà ấy đã từ chối hóa đơn tháng 10 của ông Merriweather."
+         "meaning": "Bà ấy gặp các giáo viên một lần mỗi tháng."
+        },
+        "D": {
+         "pos": [],
+         "meaning": "Bà ấy đã từ chối hóa đơn tháng 10 của ông Merriweather."
         }
        }
       }

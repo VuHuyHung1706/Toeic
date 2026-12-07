@@ -1748,7 +1748,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Hi, everybody. Are we ready for the sales meeting this morning?\nYes, I've finished putting together my presentation.\nThe meeting's in the conference room, right?\nNo-there's been a last-minute change. The conference room is being used by the IT department all day to interview job candidates.\nOh no! My presentation reguires the use of a television.\n40 Don't worry. We're meeting in the boardroom. There's a smart TV there.\nIs that room large enough for our team?",
+       "en": "Hi, everybody. Are we ready for the sales meeting this morning?\nYes, I've finished putting together my presentation.\nThe meeting's in the conference room, right?\nNo-there's been a last-minute change. The conference room is being used by the IT department all day to interview job candidates.\nOh no! My presentation requires the use of a television.\n40 Don't worry. We're meeting in the boardroom. There's a smart TV there.\nIs that room large enough for our team?",
        "vi": "Chào mọi người. Chúng ta đã sẵn sàng cho cuộc họp bán hàng sáng nay chưa?\nVâng, tôi đã hoàn thành việc chuẩn bị bài thuyết trình của mình.\nCuộc họp diễn ra ở phòng hội nghị, phải không?\nKhông - có một thay đổi vào phút chót. Phòng hội nghị đang được bộ phận IT sử dụng cả ngày để phỏng vấn ứng viên.\nÔi không! Bài thuyết trình của tôi yêu cầu sử dụng một chiếc tivi.\nĐừng lo. Chúng ta sẽ họp ở phòng họp ban giám đốc. Ở đó có một chiếc smart TV.\nPhòng đó có đủ lớn cho đội của chúng ta không?"
       }
      ],
@@ -1897,6 +1897,13 @@
         "n"
        ],
        "meaning": "ứng viên"
+      },
+      {
+       "term": "require",
+       "pos": [
+        "v"
+       ],
+       "meaning": "yêu cầu; bắt buộc, cần thiết"
       },
       {
        "term": "smart",
@@ -2435,7 +2442,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Kota, I want you to meet Claudia. Claudia is starting work today. Could you show her around and explain some of our processes?\n50 Of course, Ms. Park. Welcome to the team, Claudia!\nThank you. * I'm coming from the Silver Ridge Inn, where I also worked at the front desk.\nSo you already have experience with taking reservations and checking in guests?\nYes, but,we used a different software system than the one I see you have here.\nIt's easy to use. Let me show you how.",
+       "en": "Kota, I want you to meet Claudia. Claudia is starting work today. Could you show her around and explain some of our processes?\n50 Of course, Ms. Park. Welcome to the team, Claudia!\nThank you. * I'm coming from the Silver Ridge Inn, where I also worked at the front desk.\nSo you already have experience with taking reservations and checking in guests?\nYes, but we used a different software system than the one I see you have here.\nIt's easy to use. Let me show you how.",
        "vi": "Kota, tôi muốn anh gặp Claudia. Claudia bắt đầu làm việc hôm nay. Anh có thể đưa cô ấy đi tham quan và giải thích một số quy trình của chúng ta được không?\nTất nhiên, cô Park. Chào mừng đến với đội ngũ, Claudia!\nCảm ơn. Tôi đến từ Silver Ridge Inn, nơi tôi cũng làm việc tại quầy lễ tân.\nVậy cô đã có kinh nghiệm với việc đặt phòng và đăng ký cho khách?\nVâng, nhưng chúng tôi sử dụng một hệ thống phần mềm khác với cái mà tôi thấy ở đây.\nNó rất dễ sử dụng. Để tôi chỉ cho cô cách dùng."
       }
      ],
@@ -3855,7 +3862,7 @@
       {
        "number": 74,
        "part": 4,
-       "question": "What is scheduled for April 16 ?",
+       "question": "What is scheduled for April 16?",
        "options": {
         "A": "An awards banquet",
         "B": "A software demonstration",
@@ -8029,7 +8036,7 @@
      "images": [],
      "passages": [
       {
-       "en": "To: Bindu Gil <bgil @opalmail.com>\nFrom: Neela Balay <n_balay@celebrate.com>\nDate: June 18\nSubject: Follow-up\nDear Ms. Gil,\nRegarding our telephone conversation earlier today, here in writing is the change I would like to make to Saturday's delivery.\nHow requesting the sail handel eat olege foistas bining Swith the Kallan banquet hall manager contacted me just last night to inform me about an electrical system malfunction that will require a weekend repair. Since the office party I am planning cannot be postponed, I have had to reserve this other venue.\nI would appreciate receiving the delivery by 4:00 P.M.\nBest regards,\nNeela Balay",
+       "en": "To: Bindu Gil <bgil@opalmail.com>\nFrom: Neela Balay <n_balay@celebrate.com>\nDate: June 18\nSubject: Follow-up\nDear Ms. Gil,\nRegarding our telephone conversation earlier today, here in writing is the change I would like to make to Saturday's delivery.\nI am requesting that you now deliver the flowers to the Grand Dining Room at the Kaltan Hotel instead of the Saji Banquet Hall. I apologize for this last-minute switch, but the banquet hall manager contacted me just last night to inform me about an electrical system malfunction that will require a weekend repair. Since the office party I am planning cannot be postponed, I have had to reserve this other venue.\nI would appreciate receiving the delivery by 4:00 P.M.\nBest regards,\nNeela Balay",
        "vi": "Gửi: Bindu Gil <bgil @opalmail.com>\nTừ: Neela Balay sn_balay@celebrate.com>\nNgày: 18 tháng 6\nChủ đề: Theo dõi\nKính gửi cô Gil,\nLiên quan đến cuộc điện thoại của chúng ta hôm nay, đây là thay đổi tôi muốn thực hiện đối với việc giao hàng vào thứ Bảy.\nLàm thế nào yêu cầu cánh buồm xử lý ăn olege foistas bining Swith người quản lý phòng tiệc Kallan đã liên hệ với tôi vào đêm qua để thông báo về sự cố hệ thống điện cần phải sửa chữa vào cuối tuần. Vì buổi tiệc văn phòng tôi đang lên kế hoạch không thể hoãn lại, tôi đã phải đặt địa điểm khác này.\nTôi sẽ rất cảm kích nếu nhận được hàng giao trước 4:00 chiều.\nTrân trọng,\nNeela Balay"
       }
      ],

@@ -501,8 +501,8 @@
        "question": "What time is our flight to Hamburg?",
        "options": {
         "A": "Business class.",
-        "B": "Np, I've never been there.",
-        "C": "Ther travel agent sent an itinerary."
+        "B": "No, I've never been there.",
+        "C": "The travel agent sent an itinerary."
        },
        "answer": "C",
        "explanation": "Chuyến bay của chúng ta đến Hamburg vào lúc mấy giờ?",
@@ -1054,7 +1054,7 @@
        "options": {
         "A": "Our agenda is very short.",
         "B": "We could open the window.",
-        "C": "No I haven't had a chance."
+        "C": "No, I haven't had a chance."
        },
        "answer": "A",
        "explanation": "Tôi nên đặt phòng họp trong một giờ hay hai giờ?",
@@ -1100,7 +1100,7 @@
        "options": {
         "A": "Not yet, but it's on our plans",
         "B": "Please put on this protective hat.",
-        "C": "They re highly skilled workers."
+        "C": "They're highly skilled workers."
        },
        "answer": "A",
        "explanation": "Nhà máy này có sử dụng bất kỳ vật liệu tái chế nào không?",
@@ -4384,7 +4384,7 @@
      "images": [],
      "passages": [
       {
-       "en": "M: I'm Thomas Ortiz, head of Human Resources here at Hamilton Power. On behalf of the company, I want to welcome you all to your new jobs. As you know, this is our most advanced power plant, and we provide electricity to over a half-million homes. I'm sure you're all eager to go to your workstations. But there is a lot of paperwork to fill out. I'll be going over it with you in a moment. But first, az I'd like to take your pictures for your ID badges. They'll be ready for you after lunch.",
+       "en": "M: I'm Thomas Ortiz, head of Human Resources here at Hamilton Power. On behalf of the company, I want to welcome you all to your new jobs. As you know, this is our most advanced power plant, and we provide electricity to over a half-million homes. I'm sure you're all eager to go to your workstations. But there is a lot of paperwork to fill out. I'll be going over it with you in a moment. But first, I'd like to take your pictures for your ID badges. They'll be ready for you after lunch.",
        "vi": "M: Tôi là Thomas Ortiz, trưởng phòng Nhân sự tại Hamilton Power. Thay mặt công ty, tôi muốn chào đón tất cả các bạn đến với công việc mới của mình. Như bạn đã biết, đây là nhà máy điện tiên tiến nhất của chúng tôi và chúng tôi cung cấp điện cho hơn nửa triệu hộ gia đình. Tôi chắc rằng tất cả các bạn đều háo hức muốn đến các trạm làm việc của mình. Nhưng có rất nhiều giấy tờ cần điền. Tôi sẽ xem xét nó với bạn trong giây lát. Nhưng trước tiên, az tôi muốn chụp ảnh của bạn cho huy hiệu ID của bạn. Chúng sẽ sẵn sàng cho bạn sau bữa trưa."
       }
      ],
@@ -9607,7 +9607,7 @@
      "images": [],
      "passages": [
       {
-       "en": "To: Jane McNally <jmcnally@aap.org.ie>\nFrom: Yoko Nara <ynara@insleyhotel.com.ie>\nDate: 3 February\nSubject: Vouchers\nHi, Ms. McNally.\nThe water heater servicing the kitchen at the hotel is broken. We cannot serve meals because there is no hot water for washing pots and dishes. Technicians are diligently working on this issue.\nI am offering vouchers to all guests that can be used for breakfast or lunch at Sarah's Café next door. If there is no resolution by tomorrow, the evening's dinner will be moved to Maury's Restaurant. I have already discussed this with owner Maury Roebling, and he is preparing to welcome your professional group. Please accept my apologies for any inconvenience.\nThank you,\nYoko Nara\n==========\n4 Stars\n\"The place was charming.\"\nI enjoyed a soup and sandwich special at Sarah's Café this afternoon because I received a voucher from my hotel. I arrived just at noon and had to wait almost 25 minutes for a table. I would recommend visiting at a less busy time because the café is relatively small. Other than that, even if my meal had not been free, I would still recommend the café. The atmosphere is warm and inviting and their homemade soup is delicious.\n-Stefan Nichols, 3 February\n==========\nhttps://www.app.org.ie/annualmeeting/schedule\nAssociation of Accounting Professionals\nAnnual meeting-Scheduled events\nFriday, 4 February\nGuest speaker (5:30 P.M., Room 213, Insley Hotel): Mr. lan Bagley, chief financial officer at Colford International, will discuss \"Old Concerns and Current Trends in the Accounting Profession.\"\nNetworking dinner (7:00 P.M. Maury's Restaurant):  Enjoy a gourmer dinner and relax with your colleagues at this popular eatery.\nSaturday, 5 February\nJob Fair (11:00 A.M. to 5:00 P.M.): Looking for a new opportunity? The job fair is for you. Meet with representatives from companies around the region. Bring copies of your résumé.\nTour of Dublin (1:00 P.M. to 4:00 P.M.): Visit some interesting sites in our host city. Wear comfortable shoes, as tour participants will cover approximately two miles.",
+       "en": "To: Jane McNally <jmcnally@aap.org.ie>\nFrom: Yoko Nara <ynara@insleyhotel.com.ie>\nDate: 3 February\nSubject: Vouchers\nHi, Ms. McNally.\nThe water heater servicing the kitchen at the hotel is broken. We cannot serve meals because there is no hot water for washing pots and dishes. Technicians are diligently working on this issue.\nI am offering vouchers to all guests that can be used for breakfast or lunch at Sarah's Café next door. If there is no resolution by tomorrow, the evening's dinner will be moved to Maury's Restaurant. I have already discussed this with owner Maury Roebling, and he is preparing to welcome your professional group. Please accept my apologies for any inconvenience.\nThank you,\nYoko Nara\n==========\n4 Stars\n\"The place was charming.\"\nI enjoyed a soup and sandwich special at Sarah's Café this afternoon because I received a voucher from my hotel. I arrived just at noon and had to wait almost 25 minutes for a table. I would recommend visiting at a less busy time because the café is relatively small. Other than that, even if my meal had not been free, I would still recommend the café. The atmosphere is warm and inviting and their homemade soup is delicious.\n-Stefan Nichols, 3 February\n==========\nhttps://www.app.org.ie/annualmeeting/schedule\nAssociation of Accounting Professionals\nAnnual meeting-Scheduled events\nFriday, 4 February\nGuest speaker (5:30 P.M., Room 213, Insley Hotel): Mr. lan Bagley, chief financial officer at Colford International, will discuss \"Old Concerns and Current Trends in the Accounting Profession.\"\nNetworking dinner (7:00 P.M. Maury's Restaurant):  Enjoy a gourmet dinner and relax with your colleagues at this popular eatery.\nSaturday, 5 February\nJob Fair (11:00 A.M. to 5:00 P.M.): Looking for a new opportunity? The job fair is for you. Meet with representatives from companies around the region. Bring copies of your résumé.\nTour of Dublin (1:00 P.M. to 4:00 P.M.): Visit some interesting sites in our host city. Wear comfortable shoes, as tour participants will cover approximately two miles.",
        "vi": "Từ: Yoko Nara synara@insleyhotel.com.ie>\nNgày: 3 tháng 2\nChủ đề: Phiếu mua hàng\nXin chào, cô McNally.\nMáy nước nóng phục vụ nhà bếp tại khách sạn bị hỏng. Chúng tôi không thể phục vụ bữa ăn vì không có nước nóng để rửa nồi và bát đĩa. Các kỹ thuật viên đang siêng năng giải quyết vấn đề này.\nTôi đang cung cấp phiếu mua hàng cho tất cả khách có thể sử dụng cho bữa sáng hoặc bữa trưa tại Sarah's Café bên cạnh. Nếu không có giải pháp nào vào ngày mai, bữa tối buổi tối sẽ được chuyển đến Nhà hàng Maury. Tôi đã thảo luận điều này với chủ sở hữu Maury Roebling, và anh ấy đang chuẩn bị chào đón nhóm chuyên nghiệp của bạn. Xin hãy chấp nhận lời xin lỗi của tôi vì bất kỳ sự bất tiện nào.\nCảm ơn bạn,\nYoko Nara\n==========\n4 Sao\n\"Nơi này thật quyến rũ.\"\nTôi đã thưởng thức món súp và bánh mì kẹp đặc biệt tại Sarah's Café chiều nay vì tôi đã nhận được phiếu mua hàng từ khách sạn của mình. Tôi đến vào buổi trưa và phải đợi gần 25 phút để có bàn. Tôi khuyên bạn nên ghé thăm vào thời điểm ít bận rộn hơn vì quán cà phê tương đối nhỏ. Ngoài ra, ngay cả khi bữa ăn của tôi không miễn phí, tôi vẫn sẽ giới thiệu quán cà phê. Bầu không khí ấm áp và hấp dẫn và món súp tự làm của họ rất ngon.\n-Stefan Nichols, ngày 3 tháng 2\n==========\nhttps://www.app.org.ie/annualmeeting/schedule\nHiệp hội các chuyên gia kế toán\nCuộc họp thường niên-Sự kiện theo lịch trình\nThứ Sáu, ngày 4 tháng 2\nDiễn giả khách mời (5:30 chiều, Phòng 213, Khách sạn Insley): Ông lan Bagley, giám đốc tài chính tại Colford International, sẽ thảo luận về \"Những mối quan tâm cũ và xu hướng hiện tại trong nghề kế toán.\"\nBữa tối kết nối mạng (7:00 tối. Nhà hàng Maury's): Thưởng thức bữa tối dành cho người sành ăn và thư giãn với đồng nghiệp của bạn tại quán ăn nổi tiếng này.\nThứ Bảy, ngày 5 tháng 2\nHội chợ việc làm (11:00 sáng đến 5:00 chiều): Tìm kiếm cơ hội mới? Hội chợ việc làm là dành cho bạn. Gặp gỡ đại diện từ các công ty trong khu vực. Mang theo bản sao sơ yếu lý lịch của bạn.\nTham quan Dublin (1:00 P.M. đến 4:00 P.M.): Ghé thăm một số địa điểm thú vị ở thành phố chủ nhà của chúng tôi. Mang giày thoải mái, vì những người tham gia tour sẽ đi được khoảng hai dặm."
       }
      ],

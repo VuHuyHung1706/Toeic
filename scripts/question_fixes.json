@@ -6,7 +6,52 @@
    "to": "An upgrade in software would ---- increase the productivity of our administrative staff."
   }
  },
- "2022-test2": {},
+ "2022-test2": {
+  "3": {
+   "options": {
+    "B": {
+     "from": "She is pilling up some boxes.",
+     "to": "She is piling up some boxes."
+    }
+   }
+  },
+  "4": {
+   "options": {
+    "C": {
+     "from": "A garden has been planted outside the building-",
+     "to": "A garden has been planted outside the building."
+    }
+   }
+  },
+  "5": {
+   "options": {
+    "B": {
+     "from": "Some light fixturer are mounted on the walls",
+     "to": "Some light fixtures are mounted on the walls."
+    },
+    "D": {
+     "from": "Some furnitures is on display in a window.",
+     "to": "Some furniture is on display in a window."
+    }
+   }
+  },
+  "6": {
+   "options": {
+    "C": {
+     "from": "One of the employees is carring a pair of scissors.",
+     "to": "One of the employees is carrying a pair of scissors."
+    }
+   }
+  },
+  "16": {
+   "options": {
+    "B": {
+     "from": "Bo. I haven't gone yet.",
+     "to": "No, I haven't gone yet."
+    }
+   }
+  }
+ },
  "2022-test3": {
   "115": {
    "from": "The city council will discuss certain policies, parinitray those made ---- the previous administration.",
@@ -39,12 +84,52 @@
      "to": "It departs from Los Angeles."
     }
    }
+  },
+  "200": {
+   "options": {
+    "C": {
+     "from": "He will be called by a Zeli representative.",
+     "to": "He will be called by a Zell representative."
+    },
+    "D": {
+     "from": "He ordered the Wrong materials in the past.",
+     "to": "He ordered the wrong materials in the past."
+    }
+   }
   }
  },
  "2022-test4": {
   "105": {
    "from": "Ardentine Realty is ----- seeking newrental properties for its portfolio.",
    "to": "Ardentine Realty is ----- seeking new rental properties for its portfolio."
+  },
+  "10": {
+   "options": {
+    "B": {
+     "from": "Np, I've never been there.",
+     "to": "No, I've never been there."
+    },
+    "C": {
+     "from": "Ther travel agent sent an itinerary.",
+     "to": "The travel agent sent an itinerary."
+    }
+   }
+  },
+  "22": {
+   "options": {
+    "C": {
+     "from": "No I haven't had a chance.",
+     "to": "No, I haven't had a chance."
+    }
+   }
+  },
+  "23": {
+   "options": {
+    "C": {
+     "from": "They re highly skilled workers.",
+     "to": "They're highly skilled workers."
+    }
+   }
   }
  },
  "2022-test5": {
@@ -81,12 +166,150 @@
     "from": "In the e-mail, the word \"it\" in paragraph 1, line 2, is closest in meaning to",
     "to": "In the e-mail, the word \"fit\" in paragraph 1, line 2, is closest in meaning to"
    }
+  },
+  "145": {
+   "options": {
+    "C": {
+     "from": "Morion's biggest competitor is Country Home.",
+     "to": "Morlon's biggest competitor is Country Home."
+    }
+   }
+  },
+  "8": {
+   "options": {
+    "A": {
+     "from": "No I ordered five.",
+     "to": "No, I ordered five."
+    }
+   }
+  },
+  "9": {
+   "options": {
+    "A": {
+     "from": "Yes we're reviewing her application now.",
+     "to": "Yes, we're reviewing her application now."
+    }
+   }
+  },
+  "12": {
+   "options": {
+    "A": {
+     "from": "Yes I'm sure.",
+     "to": "Yes, I'm sure."
+    }
+   }
+  },
+  "13": {
+   "options": {
+    "B": {
+     "from": "Yes it'll be finished.",
+     "to": "Yes, it'll be finished."
+    }
+   }
+  },
+  "16": {
+   "options": {
+    "B": {
+     "from": "Yes in the top drawer.",
+     "to": "Yes, in the top drawer."
+    }
+   }
+  },
+  "21": {
+   "options": {
+    "A": {
+     "from": "Yes we just changed them.",
+     "to": "Yes, we just changed them."
+    }
+   }
+  },
+  "22": {
+   "options": {
+    "C": {
+     "from": "Yes we've got them all.",
+     "to": "Yes, we've got them all."
+    }
+   }
+  },
+  "23": {
+   "options": {
+    "B": {
+     "from": "No they shouldn't.",
+     "to": "No, they shouldn't."
+    }
+   }
+  },
+  "24": {
+   "options": {
+    "C": {
+     "from": "Yes that was difficult.",
+     "to": "Yes, that was difficult."
+    }
+   }
+  },
+  "25": {
+   "options": {
+    "A": {
+     "from": "Yes you can leave it on the floor.",
+     "to": "Yes, you can leave it on the floor."
+    }
+   }
+  },
+  "26": {
+   "question": {
+    "from": "George will you call our clients back?",
+    "to": "George, will you call our clients back?"
+   },
+   "options": {
+    "B": {
+     "from": "Yes she'll be back soon.",
+     "to": "Yes, she'll be back soon."
+    }
+   }
+  },
+  "28": {
+   "options": {
+    "B": {
+     "from": "Yes he got a full-time job.",
+     "to": "Yes, he got a full-time job."
+    }
+   }
+  },
+  "29": {
+   "options": {
+    "B": {
+     "from": "Yes a digital camera.",
+     "to": "Yes, a digital camera."
+    }
+   }
+  },
+  "31": {
+   "options": {
+    "B": {
+     "from": "Yes at the next station.",
+     "to": "Yes, at the next station."
+    }
+   }
   }
  },
  "2023-test4": {
   "124": {
    "from": "Though Ms. Daiyu — -- handles customer inquiries, Mr. Mei takes over when she gets a special assignment from her manager.",
    "to": "Though Ms. Daiyu ------- handles customer inquiries, Mr. Mei takes over when she gets a special assignment from her manager."
+  },
+  "60": {
+   "question": {
+    "from": "What does the woman tell Felix' supervisor?",
+    "to": "What does the woman tell Felix's supervisor?"
+   }
+  },
+  "9": {
+   "options": {
+    "A": {
+     "from": "No, Thave a meeting that's about to start.",
+     "to": "No, I have a meeting that's about to start."
+    }
+   }
   }
  },
  "2023-test6": {
@@ -107,6 +330,24 @@
     "from": "B",
     "to": "A"
    }
+  },
+  "79": {
+   "question": {
+    "from": "What will the listeners receive on June 3 ?",
+    "to": "What will the listeners receive on June 3?"
+   }
+  },
+  "85": {
+   "question": {
+    "from": "What does the speaker imply when she says, We guarantee a turnaround time of ten days\"?",
+    "to": "What does the speaker imply when she says, \"We guarantee a turnaround time of ten days\"?"
+   }
+  },
+  "91": {
+   "question": {
+    "from": "Why does the speaker say, \"the path is too wet from last night's rain?",
+    "to": "Why does the speaker say, \"the path is too wet from last night's rain\"?"
+   }
   }
  },
  "2023-test8": {
@@ -119,9 +360,24 @@
   "101": {
    "from": "Edison Delivery's trucks leave the warehouse promptly ----- 6:00 A.M each morning.",
    "to": "Edison Delivery's trucks leave the warehouse promptly ----- 6:00 A.M. each morning."
+  },
+  "70": {
+   "options": {
+    "A": {
+     "from": "Roses on a Hill\"",
+     "to": "Roses on a Hill"
+    }
+   }
   }
  },
- "2024-test7": {},
+ "2024-test7": {
+  "74": {
+   "question": {
+    "from": "What is scheduled for April 16 ?",
+    "to": "What is scheduled for April 16?"
+   }
+  }
+ },
  "2024-test8": {
   "106": {
    "from": "Cashiers should call for an ---- Cashier when more than three customers are in line.",
@@ -136,6 +392,12 @@
   "125": {
    "from": "--- poems written by Mike Hanover are included in the new edition of Mewyn's Anthology.",
    "to": "--- poems written by Mike Hanover are included in the new edition of Merwyn's Anthology."
+  },
+  "151": {
+   "question": {
+    "from": "Who most likely is Mr. Khemradi?",
+    "to": "Who most likely is Mr. Khemradj?"
+   }
   }
  },
  "2026-test1": {
@@ -188,6 +450,12 @@
      "to": "có dấu phẩy phía sau"
     }
    ]
+  },
+  "93": {
+   "question": {
+    "from": "According to the speaker what is the customers' main complaint?",
+    "to": "According to the speaker, what is the customers' main complaint?"
+   }
   }
  },
  "2026-test2": {
@@ -235,6 +503,12 @@
      "from": "Our day will start at 8:00 A.M. as usual.",
      "to": "Our day will start at 8:00 A.M., as usual."
     }
+   }
+  },
+  "49": {
+   "question": {
+    "from": "What does the woman imply when she says \"Let me find the manager?\"",
+    "to": "What does the woman imply when she says, \"Let me find the manager\"?"
    }
   }
  },
@@ -284,6 +558,20 @@
   "128": {
    "from": "Belker Auto offers a ten-year warranty for ----- Who want greater peace of mind.",
    "to": "Belker Auto offers a ten-year warranty for ----- who want greater peace of mind."
+  },
+  "158": {
+   "question": {
+    "from": "Why is the Zipid app no longer being used?",
+    "to": "Why is the Zipvid app no longer being used?"
+   }
+  },
+  "174": {
+   "options": {
+    "B": {
+     "from": "They are repairing Mr. Gollancz' office.",
+     "to": "They are repairing Mr. Gollancz's office."
+    }
+   }
   }
  },
  "2026-test6": {
@@ -320,6 +608,20 @@
      "to": "For those who need to create an account, simply visit our Web site."
     }
    }
+  },
+  "13": {
+   "options": {
+    "C": {
+     "from": "",
+     "to": "No, he was late."
+    }
+   },
+   "explanation": [
+    {
+     "from": "B: Tôi sẽ gửi bạn mật khẩu tạm\nChọn B vì hướng dẫn cách đăng nhập",
+     "to": "B: Tôi sẽ gửi bạn mật khẩu tạm\nC: Không, anh ấy đến muộn\nChọn B vì hướng dẫn cách đăng nhập"
+    }
+   ]
   }
  },
  "2026-test8": {
@@ -440,6 +742,14 @@
      "to": "It did not agree to Ms. Martin's request."
     }
    }
+  },
+  "16": {
+   "options": {
+    "A": {
+     "from": "in the rehearsal hall, I think.",
+     "to": "In the rehearsal hall, I think."
+    }
+   }
   }
  },
  "2023-test2": {
@@ -469,6 +779,52 @@
      "from": "Dirt and debris were removed from a",
      "to": "Dirt and debris were removed from a yard."
     }
+   }
+  },
+  "75": {
+   "question": {
+    "from": "What does the speaker imply when she says, \"| always double-check that the steam is working OK\"?",
+    "to": "What does the speaker imply when she says, \"I always double-check that the steam is working OK\"?"
+   }
+  },
+  "84": {
+   "options": {
+    "A": {
+     "from": "A technology company",
+     "to": "A catering service"
+    },
+    "B": {
+     "from": "A law firm",
+     "to": "A technology company"
+    },
+    "C": {
+     "from": "A supermarket",
+     "to": "A law firm"
+    },
+    "D": {
+     "from": "An architect",
+     "to": "A supermarket"
+    }
+   },
+   "answer": {
+    "from": "A",
+    "to": "B"
+   },
+   "explanation": [
+    {
+     "from": "Đáp án đúng là A.",
+     "to": "Đáp án đúng là B."
+    },
+    {
+     "from": "A. Một công ty công nghệ\nB. Một công ty luật\nC. Một siêu thị\nD. Một kiến trúc sư",
+     "to": "A. Một dịch vụ cung cấp đồ ăn\nB. Một công ty công nghệ\nC. Một công ty luật\nD. Một siêu thị"
+    }
+   ]
+  },
+  "58": {
+   "question": {
+    "from": "Why does the woman say, \"So, let's not rush this decision?",
+    "to": "Why does the woman say, \"So, let's not rush this decision\"?"
    }
   }
  },
@@ -508,7 +864,7 @@
   "160": {
    "question": {
     "from": "In which of the positions marked [1], [2], [3]. and [4] does the folowing sentence best belong?\n”Please refrain from making phone cals or texting at al times.\"",
-    "to": "In which of the positions marked [1], [2], [3]. and [4] does the following sentence best belong?\n”Please refrain from making phone calls or texting at all times.\""
+    "to": "In which of the positions marked [1], [2], [3]. and [4] does the following sentence best belong?\n\"Please refrain from making phone calls or texting at all times.\""
    }
   },
   "163": {
@@ -560,6 +916,64 @@
     "from": "Our openings cover a broad range of skill sets.",
     "to": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Our openings cover a broad range of skill sets.\""
    }
+  },
+  "82": {
+   "question": {
+    "from": "What does the speaker encourage?",
+    "to": "What does the speaker encourage the listeners to do?"
+   }
+  },
+  "199": {
+   "question": {
+    "from": "What is suggested about Mr.Tesoriero?",
+    "to": "What is suggested about Mr. Tesoriero?"
+   }
+  },
+  "200": {
+   "question": {
+    "from": "What does Mr.Singh ask Ms. Peterson to do?",
+    "to": "What does Mr. Singh ask Ms. Peterson to do?"
+   }
+  },
+  "84": {
+   "question": {
+    "from": "What does the speaker imply when he says, 'Erina’s at the back of the room'?",
+    "to": "What does the speaker imply when he says, \"Erina's at the back of the room\"?"
+   }
+  },
+  "90": {
+   "question": {
+    "from": "What does the speaker imply when he says, 'This is a priority'?",
+    "to": "What does the speaker imply when he says, \"This is a priority\"?"
+   }
+  },
+  "94": {
+   "question": {
+    "from": "What does the speaker imply when she says, 'That will require management approval'?",
+    "to": "What does the speaker imply when she says, \"That will require management approval\"?"
+   }
+  },
+  "173": {
+   "question": {
+    "from": "At 9:22 A.M., what does Ms. Lorenz imply when she writes, “let's not overlook that\"?",
+    "to": "At 9:22 A.M., what does Ms. Lorenz imply when she writes, \"let's not overlook that\"?"
+   }
+  },
+  "195": {
+   "options": {
+    "B": {
+     "from": "Mr.Deslandes",
+     "to": "Mr. Deslandes"
+    },
+    "C": {
+     "from": "Mr.Brown",
+     "to": "Mr. Brown"
+    },
+    "D": {
+     "from": "Ms.Smith",
+     "to": "Ms. Smith"
+    }
+   }
   }
  },
  "2024-test2": {
@@ -567,6 +981,14 @@
    "question": {
     "from": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?",
     "to": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"These markets are supplied using more readily available truck and train transportation.\""
+   }
+  },
+  "3": {
+   "options": {
+    "C": {
+     "from": "A rolling chair has been placed next to a counter counter.",
+     "to": "A rolling chair has been placed next to a counter."
+    }
    }
   }
  },
@@ -592,6 +1014,142 @@
      "to": "Đáp án đúng là C (They)"
     }
    ]
+  },
+  "99": {
+   "explanation": [
+    {
+     "from": "Đáp án A là chính xác.",
+     "to": "Đáp án B là chính xác."
+    }
+   ]
+  },
+  "166": {
+   "question": {
+    "from": "What does Tredale Supply make?",
+    "to": "What does Trexdale Supply make?"
+   }
+  },
+  "167": {
+   "question": {
+    "from": "What did Trexale Supply do in a recent project?",
+    "to": "What did Trexdale Supply do in a recent project?"
+   }
+  },
+  "168": {
+   "question": {
+    "from": "What method of communicating with Tredale Supply is mentioned?",
+    "to": "What method of communicating with Trexdale Supply is mentioned?"
+   }
+  },
+  "11": {
+   "question": {
+    "from": "Can you cover by ship that work tomorrow?",
+    "to": "Can you cover my shift at work tomorrow?"
+   },
+   "options": {
+    "A": {
+     "from": "No, I’m taking the day off.",
+     "to": "No, I'm taking the day off."
+    },
+    "B": {
+     "from": "Before he updated the website",
+     "to": "Before he updated the Web site."
+    },
+    "C": {
+     "from": "It’s only agenda for Tuesday",
+     "to": "It's on the agenda for Tuesday."
+    }
+   }
+  }
+ },
+ "2024-test4": {
+  "199": {
+   "options": {
+    "B": {
+     "from": "Students in Cosmetology Il",
+     "to": "Students in Cosmetology II"
+    }
+   }
+  }
+ },
+ "2024-test5": {
+  "96": {
+   "explanation": [
+    {
+     "from": "Đáp án đúng là C.",
+     "to": "Đáp án đúng là D."
+    }
+   ]
+  },
+  "189": {
+   "answer": {
+    "from": "D",
+    "to": "B"
+   }
+  },
+  "196": {
+   "explanation": [
+    {
+     "from": "Đáp án: C.\nGendalla chủ yếu sản xuất quần áo.",
+     "to": "Đáp án: A.\nGendalla chủ yếu sản xuất đồng hồ."
+    },
+    {
+     "from": "A. Đồng hơ",
+     "to": "A. Đồng hồ."
+    }
+   ]
+  }
+ },
+ "2024-test6": {
+  "57": {
+   "question": {
+    "from": "What does the man imply when he says, \"1 want it to be less than an hour\"?",
+    "to": "What does the man imply when he says, \"I want it to be less than an hour\"?"
+   }
+  }
+ },
+ "2023-test3": {
+  "22": {
+   "options": {
+    "A": {
+     "from": "love to travel.",
+     "to": "I love to travel."
+    }
+   }
+  },
+  "94": {
+   "question": {
+    "from": "Why does the speaker say, \"our office is open until seven tonight?",
+    "to": "Why does the speaker say, \"our office is open until seven tonight\"?"
+   }
+  }
+ },
+ "2023-test7": {
+  "85": {
+   "question": {
+    "from": "Why does the speaker say, \"that's less than taking the ferry'?",
+    "to": "Why does the speaker say, \"that's less than taking the ferry\"?"
+   }
+  }
+ },
+ "2023-test10": {
+  "18": {
+   "options": {
+    "A": {
+     "from": "Pil be at corporate headquarters next week.",
+     "to": "I'll be at corporate headquarters next week."
+    }
+   }
+  }
+ },
+ "2024-test9": {
+  "137": {
+   "options": {
+    "C": {
+     "from": "Ms. Dees was born and raised in cedarburg.",
+     "to": "Ms. Dees was born and raised in Cedarburg."
+    }
+   }
   }
  }
 }

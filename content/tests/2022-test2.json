@@ -151,7 +151,7 @@
        "question": "",
        "options": {
         "A": "She is attaching price tags to some merchandise.",
-        "B": "She is pilling up some boxes.",
+        "B": "She is piling up some boxes.",
         "C": "She is holding up some fruits",
         "D": "She is throwing away a plastic bag"
        },
@@ -206,7 +206,7 @@
        "options": {
         "A": "A jacket has been placed on the ground",
         "B": "A man is watering some flowers.",
-        "C": "A garden has been planted outside the building-",
+        "C": "A garden has been planted outside the building.",
         "D": "A man is putting some tools in a toolbox."
        },
        "answer": "C",
@@ -259,9 +259,9 @@
        "question": "",
        "options": {
         "A": "Some chairs are stacked in the corner.",
-        "B": "Some light fixturer are mounted on the walls",
+        "B": "Some light fixtures are mounted on the walls.",
         "C": "Some tables are covered with tablecloths.",
-        "D": "Some furnitures is on display in a window."
+        "D": "Some furniture is on display in a window."
        },
        "answer": "B",
        "explanation": "",
@@ -314,7 +314,7 @@
        "options": {
         "A": "One of the employees is working with an empty tray.",
         "B": "One of the employees is taping signs to a board.",
-        "C": "One of the employees is carring a pair of scissors.",
+        "C": "One of the employees is carrying a pair of scissors.",
         "D": "One of the employees is hanging an apron on a hook."
        },
        "answer": "A",
@@ -790,7 +790,7 @@
        "question": "Who's going to stock these shelves?",
        "options": {
         "A": "The overnight workers will do it.",
-        "B": "Bo. I haven't gone yet.",
+        "B": "No, I haven't gone yet.",
         "C": "To make room for more items."
        },
        "answer": "A",
@@ -4729,7 +4729,7 @@
      "images": [],
      "passages": [
       {
-       "en": "W: The final item on our agenda is the annual community health fair. As in previous years, our clinic will have a booth at the fair, where one of nurses will be available to answer questions and give presentations about maintaining a heathy lifestyle. In the past, Mary Jenkins has alwways managered our booth, but, as you may know, Ms. Jekins has retired. I want to tell you that working at the fair to great way to give back to the community, so feel free to get in touch with me. OK, let's end there. As promised, I brought in soup and sanwiches for everyone – the food's in the break room.",
+       "en": "W: The final item on our agenda is the annual community health fair. As in previous years, our clinic will have a booth at the fair, where one of nurses will be available to answer questions and give presentations about maintaining a heathy lifestyle. In the past, Mary Jenkins has always managed our booth, but, as you may know, Ms. Jekins has retired. I want to tell you that working at the fair to great way to give back to the community, so feel free to get in touch with me. OK, let's end there. As promised, I brought in soup and sandwiches for everyone – the food's in the break room.",
        "vi": "W: Mục cuối cùng trong chương trình nghị sự của chúng tôi là hội chợ sức khỏe cộng đồng hàng năm. Như những năm trước, phòng khám của chúng tôi sẽ có một gian hàng tại hội chợ, nơi một trong những y tá sẽ sẵn sàng trả lời các câu hỏi và thuyết trình về việc duy trì lối sống lành mạnh. Trong quá khứ, Mary Jenkins luôn quản lý gian hàng của chúng tôi, nhưng, như bạn có thể biết, cô Jekins đã nghỉ hưu. Tôi muốn nói với bạn rằng làm việc tại hội chợ là một cách tuyệt vời để trả lại cho cộng đồng, vì vậy hãy thoải mái liên hệ với tôi. OK, hãy kết thúc ở đó. Như đã hứa, tôi đã mang súp và bánh mì kẹp cho mọi người - thức ăn ở trong phòng nghỉ."
       }
      ],
@@ -4883,6 +4883,13 @@
         "v"
        ],
        "meaning": "duy trì"
+      },
+      {
+       "term": "manage",
+       "pos": [
+        "v"
+       ],
+       "meaning": "quản lý"
       },
       {
        "term": "touch",

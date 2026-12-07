@@ -1462,7 +1462,7 @@
        "part": 2,
        "question": "What type of job are you looking for?",
        "options": {
-        "A": "No, at 10 a.m.",
+        "A": "No, at 10 A.M.",
         "B": "I really like working with computers.",
         "C": "Just a resume is needed."
        },
@@ -2045,7 +2045,7 @@
      "images": [],
      "passages": [
       {
-       "en": "W-Br Hi. I’ve made a reservation to meet with some clients for lunch today. It's under Cohen.\nM-Au Oh, yes. I see your reservation. Welcome, Ms. Cohen.\nW-Br I know l asked to be seated on your beautiful terrace, but its' very hot today.\nMA-u Hmm. I can seat you at table four inside. Do you mind waiting a few minutes?\nWB-r Not at all. By the way, your parking area's nearly full. Where can I tell my clients to park?\nMA-u Our customers can park for free inthe garage across the street. Our cashier will stamp their parking tickets.\nW-Br Oh, great. Thanks. I’ll call them and let them know.",
+       "en": "W-Br Hi. I’ve made a reservation to meet with some clients for lunch today. It's under Cohen.\nM-Au Oh, yes. I see your reservation. Welcome, Ms. Cohen.\nW-Br I know l asked to be seated on your beautiful terrace, but its' very hot today.\nMA-u Hmm. I can seat you at table four inside. Do you mind waiting a few minutes?\nWB-r Not at all. By the way, your parking area's nearly full. Where can I tell my clients to park?\nMA-u Our customers can park for free in the garage across the street. Our cashier will stamp their parking tickets.\nW-Br Oh, great. Thanks. I’ll call them and let them know.",
        "vi": "W-Br Xin chào. Tôi đã đặt chỗ để gặp một số khách hàng ăn trưa hôm nay. Nó nằm dưới Cohen.\nM-Au Ồ, vâng. Tôi thấy sự đặt trước của bạn. Chào mừng, cô Cohen.\nW-Br Tôi biết tôi đã yêu cầu được ngồi trên sân thượng xinh đẹp của cô, nhưng hôm nay trời rất nóng.\nMA-u Hmm. Tôi có thể cho bạn ngồi ở bàn bốn bên trong. Bạn có phiền đợi vài phút không?\nWB-r Không hoàn toàn. Nhân tiện, khu vực đỗ xe của bạn gần như đã đầy. Tôi có thể bảo khách hàng của mình đỗ xe ở đâu?\nMA-u Khách hàng của chúng tôi có thể đỗ xe miễn phí trong nhà để xe bên kia đường. Nhân viên thu ngân của chúng tôi sẽ đóng dấu vé đậu xe của họ.\nW-Br Ồ, tuyệt vời. Cảm ơn. Tôi sẽ gọi cho họ và cho họ biết."
       }
      ],
@@ -2555,7 +2555,7 @@
      "images": [],
      "passages": [
       {
-       "en": "M-Au Hi, Bianca. I’m calling to see if you’d have time to work on a project for my marketing firm. We've expanded a lot ni the past year, and we need some help.\nW-Am Thanks for thinking of me. What type of work would I be doing?\nM-Au Well, we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.\nW-Am Oh, I have experience with that.  Why don't you send me a detailed description of the work? That'l give me an idea of how much time this project will take.",
+       "en": "M-Au Hi, Bianca. I’m calling to see if you’d have time to work on a project for my marketing firm. We've expanded a lot in the past year, and we need some help.\nW-Am Thanks for thinking of me. What type of work would I be doing?\nM-Au Well, we have a new client in Brazil who's interested in creating a marketing campaign for social media sites. You'd be overseeing the campaign.\nW-Am Oh, I have experience with that.  Why don't you send me a detailed description of the work? That'l give me an idea of how much time this project will take.",
        "vi": "M-Au Xin chào, Bianca. Tôi đang gọi để xem liệu bạn có thời gian để làm việc trong một dự án cho công ty tiếp thị của tôi không. Chúng tôi đã mở rộng rất nhiều trong năm qua, và chúng tôi cần một số trợ giúp.\nW-Am Cảm ơn vì đã nghĩ đến tôi. Tôi sẽ làm loại công việc nào?\nM-Au Chà, chúng tôi có một khách hàng mới ở Brazil quan tâm đến việc tạo chiến dịch tiếp thị cho các trang mạng xã hội. Bạn sẽ giám sát chiến dịch.\nW-Am Ồ, tôi có kinh nghiệm về điều đó. Tại sao bạn không gửi cho tôi một mô tả chi tiết về công việc? Điều đó sẽ cho tôi ý tưởng về việc dự án này sẽ mất bao nhiêu thời gian."
       }
      ],
@@ -2733,7 +2733,7 @@
      "images": [],
      "passages": [
       {
-       "en": "W-Br Hey, Koji? We were about to pack van number five for the music festival when we noticed it's got a flat tire.\nMA-u Oh. That's not good.\\W-Br We're supposed to get there by eleven to set up lunch for the performers. sI there another van we can take?\nMA-u Let me see what's available . We’ve got a lot of catering jobs today. Ah, yes-we can use van number three. Do you need help loading?\nW-Br Yes, thanks. The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.\nMA-u All right, I can help with that.",
+       "en": "W-Br Hey, Koji? We were about to pack van number five for the music festival when we noticed it's got a flat tire.\nMA-u Oh. That's not good.\\W-Br We're supposed to get there by eleven to set up lunch for the performers. Is there another van we can take?\nMA-u Let me see what's available . We’ve got a lot of catering jobs today. Ah, yes-we can use van number three. Do you need help loading?\nW-Br Yes, thanks. The food's already in coolers, but everything's in the kitchen with the serving utensils and napkins. It all needs to be brought to the parking area.\nMA-u All right, I can help with that.",
        "vi": "W-Br Này, Koji? Chúng tôi chuẩn bị đóng gói chiếc xe tải số năm cho lễ hội âm nhạc thì chúng tôi nhận thấy nó bị xẹp lốp.\nMA-u Ồ. Điều đó không tốt. \\W-Br Chúng tôi phải đến đó trước mười một giờ để chuẩn bị bữa trưa cho những người biểu diễn. Tôi có thể lấy một chiếc xe tải khác không?\nMA-u Hãy để tôi xem những gì có sẵn . Hôm nay chúng tôi có rất nhiều công việc phục vụ ăn uống. À, vâng-chúng ta có thể sử dụng xe tải số ba. Bạn có cần trợ giúp tải không?\nW-Br Vâng, cảm ơn. Thức ăn đã ở trong tủ lạnh, nhưng mọi thứ đều ở trong bếp với các dụng cụ phục vụ và khăn ăn. Tất cả cần được mang đến khu vực đỗ xe.\nMA-u Được rồi, tôi có thể giúp việc đó."
       }
      ],
@@ -3399,7 +3399,7 @@
      ],
      "passages": [
       {
-       "en": "W-Br Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\nM-Cn That's great. But, unfortunately, we have to make one change. The drawing by Claudia Hoffman will no longer be ni the exhibit. There was a scheduling mix-up, and ti was promised to another museum starting next week.\nW-Br Oh, that's too bad. That was one of my favorite pieces. Will you put anything ni its place?\nM-Cn No. We'll just remove it.\nW-Er OK, then I'll make that change to the audio-guide recording. I'l do that right away.",
+       "en": "W-Br Yun, I just finished recording the audio guide for the pencil drawings that'll be included in our modern art exhibit next week. The files'll be loaded onto the audio devices tomorrow.\nM-Cn That's great. But, unfortunately, we have to make one change. The drawing by Claudia Hoffman will no longer be in the exhibit. There was a scheduling mix-up, and ti was promised to another museum starting next week.\nW-Br Oh, that's too bad. That was one of my favorite pieces. Will you put anything in its place?\nM-Cn No. We'll just remove it.\nW-Er OK, then I'll make that change to the audio-guide recording. I'l do that right away.",
        "vi": "W-Br Yun, tôi vừa hoàn thành việc ghi âm hướng dẫn âm thanh cho các bản vẽ bằng bút chì sẽ được đưa vào triển lãm nghệ thuật hiện đại của chúng tôi vào tuần tới. Các tệp sẽ được tải lên các thiết bị âm thanh vào ngày mai.\nM-Cn Thật tuyệt. Nhưng, thật không may, chúng ta phải thực hiện một thay đổi. Bức vẽ của Claudia Hoffman sẽ không còn là triển lãm nữa. Có một sự nhầm lẫn về lịch trình, và ti đã được hứa sẽ đến một bảo tàng khác bắt đầu từ tuần tới.\nW-Br Ồ, thật tệ. Đó là một trong những tác phẩm yêu thích của tôi. Bạn sẽ đặt bất cứ thứ gì vào vị trí của nó chứ?\nM-Cn Số Chúng ta sẽ xóa nó.\nĐược rồi, sau đó tôi sẽ thực hiện thay đổi đó đối với bản ghi âm hướng dẫn âm thanh. Tôi sẽ làm điều đó ngay lập tức."
       }
      ],
@@ -3992,7 +3992,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Welcome to Your House Works. On today's episode, we'll go over how you can maintain and make minor repairs to the roof of your home. &The first thing to do is to invest ni a few special tools, like a trowel and crowbar. It's important to choose some that are high quality because you'll use them for many years. With your trowel and some roof cement, you can seal any cracks or chips. The crowbar will help you remove loose shingles that you can then replace. Now, highly recommend you take photos of your roof every year so that you can track its overall condition.",
+       "en": "Welcome to Your House Works. On today's episode, we'll go over how you can maintain and make minor repairs to the roof of your home. &The first thing to do is to invest in a few special tools, like a trowel and crowbar. It's important to choose some that are high quality because you'll use them for many years. With your trowel and some roof cement, you can seal any cracks or chips. The crowbar will help you remove loose shingles that you can then replace. Now, highly recommend you take photos of your roof every year so that you can track its overall condition.",
        "vi": "Chào mừng đến với Your House Works. Trong tập hôm nay, chúng ta sẽ xem xét cách bạn có thể bảo trì và sửa chữa nhỏ mái nhà của mình. &Điều đầu tiên cần làm là đầu tư vào một vài công cụ đặc biệt, như bay và xà beng. Điều quan trọng là phải chọn một số chất lượng cao vì bạn sẽ sử dụng chúng trong nhiều năm. Với bay và một ít xi măng mái, bạn có thể bịt kín bất kỳ vết nứt hoặc sứt mẻ nào. Crowbar sẽ giúp bạn loại bỏ các bệnh zona lỏng lẻo mà sau đó bạn có thể thay thế. Bây giờ, chúng tôi khuyên bạn nên chụp ảnh mái nhà của mình hàng năm để có thể theo dõi tình trạng tổng thể của nó."
       }
      ],
@@ -4365,7 +4365,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, our facilities have been in need of some repairs for quite a while. So far, we’ve raised 5,000 dolars in ticket sales, but we haven't quite reached our goal yet. So during the concert, I want to encourage you to buy food and drinks from the concession stand. Eighty percent of the proceeds will go to construction at the Hillcaster Community Center. Enjoy the music!",
+       "en": "Before the benefit concert begins, I want to thank all of you for supporting the Hillcaster Community Center. As you know, our facilities have been in need of some repairs for quite a while. So far, we’ve raised 5,000 dollars in ticket sales, but we haven't quite reached our goal yet. So during the concert, I want to encourage you to buy food and drinks from the concession stand. Eighty percent of the proceeds will go to construction at the Hillcaster Community Center. Enjoy the music!",
        "vi": "Trước khi buổi hòa nhạc từ thiện bắt đầu, tôi muốn cảm ơn tất cả các bạn đã ủng hộ Trung tâm Cộng đồng Hillcaster. Như bạn đã biết, các cơ sở của chúng tôi đã cần một số sửa chữa trong một thời gian khá dài. Cho đến nay, chúng tôi đã tăng 5.000 đô la doanh số bán vé, nhưng chúng tôi vẫn chưa hoàn toàn đạt được mục tiêu của mình. Vì vậy, trong buổi hòa nhạc, tôi muốn khuyến khích bạn mua đồ ăn và đồ uống từ quầy nhượng quyền. Tám mươi phần trăm số tiền thu được sẽ được dùng để xây dựng tại Trung tâm Cộng đồng Hillcaster. Thưởng thức âm nhạc!"
       }
      ],
@@ -4439,7 +4439,7 @@
       {
        "number": 82,
        "part": 4,
-       "question": "What does the speaker encourage?",
+       "question": "What does the speaker encourage the listeners to do?",
        "options": {
         "A": "Order tickets early",
         "B": "Visit a community center",
@@ -4617,7 +4617,7 @@
       {
        "number": 84,
        "part": 4,
-       "question": "What does the speaker imply when he says, 'Erina’s at the back of the room'?",
+       "question": "What does the speaker imply when he says, \"Erina's at the back of the room\"?",
        "options": {
         "A": "A guest speaker has just arrived",
         "B": "Assistance is available",
@@ -4782,7 +4782,7 @@
      "images": [],
      "passages": [
       {
-       "en": "At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'll notice how vibrant the colors are, even after all these centuries. This is what the ruins are most famous for. You can still see intricate details in the artists' pictures of scenes from daily life. Now, to protect the mosaics, a roof has been constructed over the area, and the lights are dim. And Im' sorry, but taking photos si not allowed, as the flash would damage the tiles. As we proceed, please hold on to the handrails on either side. They'll help you stay on the path and protect the ruins around us.",
+       "en": "At this site, archaeologists have uncovered the remains of a fifth-century marketplace with colorful mosaic tiles on the walls. You'll notice how vibrant the colors are, even after all these centuries. This is what the ruins are most famous for. You can still see intricate details in the artists' pictures of scenes from daily life. Now, to protect the mosaics, a roof has been constructed over the area, and the lights are dim. And I'm sorry, but taking photos is not allowed, as the flash would damage the tiles. As we proceed, please hold on to the handrails on either side. They'll help you stay on the path and protect the ruins around us.",
        "vi": "Tại địa điểm này, các nhà khảo cổ đã phát hiện ra phần còn lại của một khu chợ thế kỷ thứ năm với những viên gạch khảm đầy màu sắc trên tường. Bạn sẽ nhận thấy màu sắc rực rỡ như thế nào, ngay cả sau tất cả những thế kỷ này. Đây là những gì tàn tích nổi tiếng nhất. Bạn vẫn có thể nhìn thấy các chi tiết phức tạp trong các bức ảnh của các nghệ sĩ về các cảnh trong cuộc sống hàng ngày. Bây giờ, để bảo vệ các bức tranh khảm, một mái nhà đã được xây dựng trên khu vực và đèn mờ. Và tôi xin lỗi, nhưng không được phép chụp ảnh, vì đèn flash sẽ làm hỏng gạch. Khi chúng tôi tiến hành, vui lòng giữ tay vịn ở hai bên. Họ sẽ giúp bạn đi trên con đường và bảo vệ những tàn tích xung quanh chúng ta."
       }
      ],
@@ -5019,7 +5019,7 @@
       {
        "number": 90,
        "part": 4,
-       "question": "What does the speaker imply when he says, 'This is a priority'?",
+       "question": "What does the speaker imply when he says, \"This is a priority\"?",
        "options": {
         "A": "Overtime pay has been approved",
         "B": "A deadline must be met",
@@ -5162,7 +5162,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Excuse me, nurses. Your attention please. sal've been receiving complaints about the free snacks ni the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have said that they don't get to eat them at all because they're gone by the time the evening shift starts. So I was thinking about putting some money into each of your staff spending accounts every month so that you can buy the snacks you want at the hospital cafeteria. That will require management approval, but I'll keep you posted.",
+       "en": "Excuse me, nurses. Your attention please. sal've been receiving complaints about the free snacks in the hospital break rooms. Some people have mentioned that they don't like the selection of snacks, and some have said that they don't get to eat them at all because they're gone by the time the evening shift starts. So I was thinking about putting some money into each of your staff spending accounts every month so that you can buy the snacks you want at the hospital cafeteria. That will require management approval, but I'll keep you posted.",
        "vi": "Xin lỗi, các y tá. Xin hãy chú ý. sal đã nhận được khiếu nại về đồ ăn nhẹ miễn phí trong phòng nghỉ của bệnh viện. Một số người đã đề cập rằng họ không thích việc lựa chọn đồ ăn nhẹ, và một số người nói rằng họ hoàn toàn không được ăn chúng vì chúng đã hết vào thời điểm ca tối bắt đầu. Vì vậy, tôi đã nghĩ đến việc bỏ một số tiền vào mỗi tài khoản chi tiêu của nhân viên của bạn mỗi tháng để bạn có thể mua đồ ăn nhẹ bạn muốn tại căng tin bệnh viện. Điều đó sẽ yêu cầu sự chấp thuận của ban quản lý, nhưng tôi sẽ cập nhật cho bạn."
       }
      ],
@@ -5232,7 +5232,7 @@
       {
        "number": 94,
        "part": 4,
-       "question": "What does the speaker imply when she says, 'That will require management approval'?",
+       "question": "What does the speaker imply when she says, \"That will require management approval\"?",
        "options": {
         "A": "A process has not been followed",
         "B": "The listeners may be asked to work extra shifts",
@@ -7388,7 +7388,7 @@
      "images": [],
      "passages": [
       {
-       "en": "31 July\nAkwasi Dombo Fourth Avenue GA 105 Accra, Ghana\nDear M.r Dombo,\nThank you for your 135——— support in helping me to plan  the opening gala for Tokyo’s fashion week. The event was a huge success, and I was honored to work with you. I know that our attendees follow your work closely, and they loved the designs you contributed for this event. Your designs received a lot of 136——— on social media. Shows like this will keep Tokyo on the map as a premier fashion centre. 137———. I realize that the multiple delays made het planing on easy task. The auction 138 ——— our Young Designers Award program is coming up soon and Iook forward to working with you on that as well.",
+       "en": "31 July\nAkwasi Dombo Fourth Avenue GA 105 Accra, Ghana\nDear Mr. Dombo,\nThank you for your 135——— support in helping me to plan  the opening gala for Tokyo’s fashion week. The event was a huge success, and I was honored to work with you. I know that our attendees follow your work closely, and they loved the designs you contributed for this event. Your designs received a lot of 136——— on social media. Shows like this will keep Tokyo on the map as a premier fashion centre. 137———. I realize that the multiple delays made the planning no easy task. The auction 138 ——— our Young Designers Award program is coming up soon and I look forward to working with you on that as well.\n\nSincerely,\nAsahi Ishioka\nDirector, Japanese Guild of Fashion Designers",
        "vi": "Ngày 31 tháng 7\nAkwasi Dombo Fourth Avenue GA 105 Accra, Ghana\nKính gửi Mr.r Dombo,\nCảm ơn sự hỗ trợ 135———— của bạn trong việc giúp tôi lên kế hoạch cho buổi dạ tiệc khai mạc cho tuần lễ thời trang Tokyo. Sự kiện này là một thành công lớn, và tôi rất vinh dự được làm việc với bạn. Tôi biết rằng những người tham dự của chúng tôi theo dõi chặt chẽ công việc của bạn và họ yêu thích các thiết kế mà bạn đã đóng góp cho sự kiện này. Các thiết kế của bạn đã nhận được rất nhiều 136——— trên mạng xã hội. Các chương trình như thế này sẽ giữ Tokyo trên bản đồ như một trung tâm thời trang hàng đầu. 137———. Tôi nhận ra rằng nhiều lần trì hoãn khiến việc lập kế hoạch trở nên dễ dàng. Cuộc đấu giá 138 ——— Chương trình Giải thưởng Nhà thiết kế trẻ của chúng tôi sắp ra mắt và tôi cũng mong được làm việc với bạn về điều đó."
       }
      ],
@@ -8391,7 +8391,7 @@
      "images": [],
      "passages": [
       {
-       "en": "We are delighted that you are joining us for today's event. [1] We ask that you adhere to the following guidelines to ensure that all attendees have an enjoyable experience. Upon entering the venue, please put any and al electronic devices ni silent mode. Ringtones and lit screens are very distracting to both the performers and your fellow audience members. [2] Moreover, audience members are not allowed to make an audio or visual recording of the performance.\nBags and other items in the aisle cause safety concerns. [3] . If your bag is too big to fit under a chair, consider storing it in a locker for only $2. [4] . One of our flight attendants will be happy to assist you with that.\nThank you for your cooperation.",
+       "en": "We are delighted that you are joining us for today's event. [1] We ask that you adhere to the following guidelines to ensure that all attendees have an enjoyable experience. Upon entering the venue, please put any and all electronic devices in silent mode. Ringtones and lit screens are very distracting to both the performers and your fellow audience members. [2] Moreover, audience members are not allowed to make an audio or visual recording of the performance.\nBags and other items in the aisle cause safety concerns. [3] . If your bag is too big to fit under a chair, consider storing it in a locker for only $2. [4] . One of our flight attendants will be happy to assist you with that.\nThank you for your cooperation.",
        "vi": "Chúng tôi rất vui khi bạn tham gia cùng chúng tôi trong sự kiện hôm nay. [1] Chúng tôi yêu cầu bạn tuân thủ các hướng dẫn sau để đảm bảo rằng tất cả những người tham dự đều có trải nghiệm thú vị. Khi vào địa điểm, vui lòng đặt bất kỳ thiết bị điện tử nào ở chế độ im lặng. Nhạc chuông và màn hình sáng rất mất tập trung đối với cả người biểu diễn và khán giả đồng nghiệp của bạn. [2] Hơn nữa, khán giả không được phép ghi âm hoặc ghi âm trực quan về buổi biểu diễn.\nTúi xách và các vật dụng khác ở lối đi gây lo ngại về an toàn. [3] . Nếu túi của bạn quá lớn để có thể đặt vừa dưới ghế, hãy cân nhắc cất nó vào tủ khóa chỉ với 2 đô la. [4] . Một trong những tiếp viên của chúng tôi sẽ sẵn lòng hỗ trợ bạn điều đó.\nCảm ơn sự hợp tác của bạn."
       }
      ],
@@ -8469,7 +8469,7 @@
       {
        "number": 160,
        "part": 7,
-       "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n”Please refrain from making phone calls or texting at all times.\"",
+       "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Please refrain from making phone calls or texting at all times.\"",
        "options": {
         "A": "[1]",
         "B": "[2]",
@@ -8503,7 +8503,7 @@
      "images": [],
      "passages": [
       {
-       "en": "To: Camille Ayala <ayala@esplinelectronics.com>\n From: Masae Adachi ‹madachi@sweeterspecialties.com>\nDate: February 12\nSubject:Event order\nAttachment: Sweeter Specialties Request Form\nDear Ms. Ayala,\nThank you for selecting our business to provide baked goods for the Esplin Electronics conference event in March. We are honored that you chose us for a fourth year in a row! On March 29, we will provide a large vanilla cake for each of the ten venues you indicated, and we will deliver a custom-baked multilayer cake on the following day. You will be billed on March 28. Please review the attached order form and return it to me within 7 days.\nRegarding the cake you ordered for March 30, our head pastry chef wil produce ti according to your specifications. In fact, he created a sample of the complete recipe earlier today- almond crème cake with fresh raspberry filling. We have judged it to be a delectable treat, and we are sure that you will be pleased.\nIf you have any concerns, just send me an e-mail. As always, we value your business.\nMasae Adachi, Owner\nSweeter Specialties",
+       "en": "To: Camille Ayala <ayala@esplinelectronics.com>\n From: Masae Adachi <madachi@sweeterspecialties.com>\nDate: February 12\nSubject: Event order\nAttachment: Sweeter Specialties Request Form\nDear Ms. Ayala,\nThank you for selecting our business to provide baked goods for the Esplin Electronics conference event in March. We are honored that you chose us for a fourth year in a row! On March 29, we will provide a large vanilla cake for each of the ten venues you indicated, and we will deliver a custom-baked multilayer cake on the following day. You will be billed on March 28. Please review the attached order form and return it to me within 7 days.\nRegarding the cake you ordered for March 30, our head pastry chef will produce it according to your specifications. In fact, he created a sample of the complete recipe earlier today- almond crème cake with fresh raspberry filling. We have judged it to be a delectable treat, and we are sure that you will be pleased.\nIf you have any concerns, just send me an e-mail. As always, we value your business.\nMasae Adachi, Owner\nSweeter Specialties",
        "vi": "Gửi đến: Camille Ayala <ayala@esplinelectronics.com>\n Từ: Masae Adachi ‹madachi@sweeterspecialties.com>\nNgày: 12 tháng 2\nChủ đề:Đặt hàng sự kiện\nĐính kèm: Mẫu yêu cầu đặc sản ngọt hơn\nKính gửi cô Ayala,\nCảm ơn bạn đã chọn doanh nghiệp của chúng tôi để cung cấp bánh nướng cho sự kiện hội nghị Esplin Electronics vào tháng Ba. Chúng tôi rất vinh dự khi bạn chọn chúng tôi năm thứ tư liên tiếp! Vào ngày 29 tháng 3, chúng tôi sẽ cung cấp một chiếc bánh vani lớn cho mỗi địa điểm trong số mười địa điểm bạn đã chỉ ra và chúng tôi sẽ giao một chiếc bánh nhiều lớp được nướng tùy chỉnh vào ngày hôm sau. Bạn sẽ được lập hóa đơn vào ngày 28 tháng Ba. Vui lòng xem lại mẫu đơn đặt hàng đính kèm và gửi lại cho tôi trong vòng 7 ngày.\nVề chiếc bánh bạn đã đặt hàng vào ngày 30 tháng 3, đầu bếp bánh ngọt trưởng của chúng tôi sẽ sản xuất nó theo thông số kỹ thuật của bạn. Trên thực tế, anh ấy đã tạo ra một mẫu công thức hoàn chỉnh vào đầu ngày hôm nay - bánh kem hạnh nhân với nhân mâm xôi tươi. Chúng tôi đã đánh giá nó là một món ăn ngon, và chúng tôi chắc chắn rằng bạn sẽ hài lòng.\nNếu bạn có bất kỳ mối quan tâm nào, chỉ cần gửi cho tôi một e-mail. Như mọi khi, chúng tôi coi trọng công việc kinh doanh của bạn.\nMasae Adachi, Chủ sở hữu\nSweeter Specialties"
       }
      ],
@@ -8613,7 +8613,7 @@
       {
        "number": 164,
        "part": 7,
-       "question": "The word “judged” in paragraph 2, line 3, is closest in meaning to",
+       "question": "The word \"judged\" in paragraph 2, line 3, is closest in meaning to",
        "options": {
         "A": "criticized",
         "B": "settled",
@@ -8786,7 +8786,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Skyler Airlines employs over 20,000 people from all over the world. We are growing rapidly and have many openings. [1] . So no matter what your background is, there is probably a position for you on our team. Skyler employees enjoy many benefits. [2] . For example, our discount program allows them to fly to any of our destinations for a fraction of the average ticket price. [3] -. We offer global and upward mobility, tuition reimbursement, a mentoring program, and a generous compensation package. [4] Annual paid vacation allows 一。 a comfortable work-life balance. It is no wonder that Skyler Airlines has been named the \"Best Airline to Work For\" by Travel Vista Journal for three consecutive years.",
+       "en": "Skyler Airlines employs over 20,000 people from all over the world. We are growing rapidly and have many openings. [1] . So no matter what your background is, there is probably a position for you on our team. Skyler employees enjoy many benefits. [2] . For example, our discount program allows them to fly to any of our destinations for a fraction of the average ticket price. [3] -. We offer global and upward mobility, tuition reimbursement, a mentoring program, and a generous compensation package. [4] Annual paid vacation allows a comfortable work-life balance. It is no wonder that Skyler Airlines has been named the \"Best Airline to Work For\" by Travel Vista Journal for three consecutive years.",
        "vi": "Skyler Airlines tuyển dụng hơn 20.000 người từ khắp nơi trên thế giới. Chúng tôi đang phát triển nhanh chóng và có nhiều vị trí tuyển dụng. [1] . Vì vậy, bất kể xuất thân của bạn là gì, có lẽ sẽ có một vị trí dành cho bạn trong nhóm của chúng tôi. Nhân viên Skyler được hưởng nhiều quyền lợi. [2] . Ví dụ, chương trình giảm giá của chúng tôi cho phép họ bay đến bất kỳ điểm đến nào của chúng tôi với mức giá chỉ bằng một phần nhỏ giá vé trung bình. [3] -. Chúng tôi cung cấp khả năng di chuyển toàn cầu và hướng lên, hoàn trả học phí, chương trình cố vấn và gói lương thưởng hậu hĩnh. [4] Kỳ nghỉ có lương hàng năm cho phép 一。 sự cân bằng thoải mái giữa công việc và cuộc sống. Không có gì ngạc nhiên khi Skyler Airlines được Travel Vista Journal vinh danh là \"Hãng hàng không tốt nhất để làm việc\" trong ba năm liên tiếp."
       }
      ],
@@ -8969,7 +8969,7 @@
       {
        "number": 173,
        "part": 7,
-       "question": "At 9:22 A.M., what does Ms. Lorenz imply when she writes, “let's not overlook that\"?",
+       "question": "At 9:22 A.M., what does Ms. Lorenz imply when she writes, \"let's not overlook that\"?",
        "options": {
         "A": "More staff should attend a meeting.",
         "B": "Information from the user studies is important.",
@@ -9528,7 +9528,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Caribbean Flavours Abound\nBy Rebecca Roats\nNOTTINGHAM 1( August) Orange Bay Kitchen has been serving up an infusion of Jamaican flavours in a laid-back Caribbean atmosphere for six months now. Managed by Keron Deslandes, the 150-seat restaurant is an aromatic jewel amid the bustling shops and eateries in Wester Square. The servers are always happy to help diners select from the variety of delights on the extensive menu, which includes curried goat, oxtail soup, and red snapper. The restaurant is most famous for its jerk chicken. Marinated for 24 hours prior to grilling and served with sides of stewed cabbage and coconut rice, the dish is a good deal at £12. If you stop in on any Friday night between 7 and 11 P.M., you will enjoy live reggaemusic.\n==========\nhttps://www.dinerreviews.co.uk/orangebaykitchen\nPosted on 2 August by Tamika Peterkin, tpeterkin@sunmail.co.uk\nOrange Bay Kitchen: 2/5 Stars\nAfter reading a glowing article about Orange Bay Kitchen by Rebecca Roats, I was eager to give this place a try. My husband and Iarrived there at 7 PM. . yesterday, keen to enjoy live music with our dinner. Unfortunately, the band's performance that night had been cancelled. Undeterred, we stayed and both ordered the jerk chicken. While the chicken's smoky flavour was outstanding, the stewed cabbage was lacking in flavour. Also, the portion size was smaller than we had anticipated, so we ordered another appetiser to avoid going home hungry. The head chef came out to apologise and was extremely nice, but we will probably not go back anytime soon.\n==========\nTo:tpeterkin@sunmail.co.uk\nFrom:vsmith@orangebaykitchen.co.uk\nDate: 24 August\nSubject: Your review\nAttachment: 0258\nDear Ms. Peterkin,\nThank you for visiting Orange Bay Kitchen and leaving a review. Our manager, Keron Deslandes, told me more about your visit and our failure to live up to your expectations that evening. Please accept the attached £20 gift certificate. I do hope that you will give us another try.\nDuring your visit, our band had an equipment malfunction, which is what led to the last-minute cancellation. However. the band will be back performing weekly beginning in September. Also, I want you to know that Head Chef Adio Brown has changed the spices he uses in the stewed cabbage. I am sure you will find them delightful.\nSincerely,\nVea Smith, Owner Orange Bay Kitchen",
+       "en": "Caribbean Flavours Abound\nBy Rebecca Roats\nNOTTINGHAM 1( August) Orange Bay Kitchen has been serving up an infusion of Jamaican flavours in a laid-back Caribbean atmosphere for six months now. Managed by Keron Deslandes, the 150-seat restaurant is an aromatic jewel amid the bustling shops and eateries in Wester Square. The servers are always happy to help diners select from the variety of delights on the extensive menu, which includes curried goat, oxtail soup, and red snapper. The restaurant is most famous for its jerk chicken. Marinated for 24 hours prior to grilling and served with sides of stewed cabbage and coconut rice, the dish is a good deal at £12. If you stop in on any Friday night between 7 and 11 P.M., you will enjoy live reggae music.\n==========\nhttps://www.dinerreviews.co.uk/orangebaykitchen\nPosted on 22 August by Tamika Peterkin, tpeterkin@sunmail.co.uk\nOrange Bay Kitchen: 2/5 Stars\nAfter reading a glowing article about Orange Bay Kitchen by Rebecca Roats, I was eager to give this place a try. My husband and I arrived there at 7 P.M. yesterday, keen to enjoy live music with our dinner. Unfortunately, the band's performance that night had been cancelled. Undeterred, we stayed and both ordered the jerk chicken. While the chicken's smoky flavour was outstanding, the stewed cabbage was lacking in flavour. Also, the portion size was smaller than we had anticipated, so we ordered another appetiser to avoid going home hungry. The head chef came out to apologise and was extremely nice, but we will probably not go back anytime soon.\n==========\nTo: tpeterkin@sunmail.co.uk\nFrom:vsmith@orangebaykitchen.co.uk\nDate: 24 August\nSubject: Your review\nAttachment: 0258\nDear Ms. Peterkin,\nThank you for visiting Orange Bay Kitchen and leaving a review. Our manager, Keron Deslandes, told me more about your visit and our failure to live up to your expectations that evening. Please accept the attached £20 gift certificate. I do hope that you will give us another try.\nDuring your visit, our band had an equipment malfunction, which is what led to the last-minute cancellation. However. the band will be back performing weekly beginning in September. Also, I want you to know that Head Chef Adio Brown has changed the spices he uses in the stewed cabbage. I am sure you will find them delightful.\nSincerely,\nVea Smith, Owner Orange Bay Kitchen",
        "vi": "Caribbean Flavours Abound\nBy Rebecca Roats\nNOTTINGHAM 1 (tháng 8) Orange Bay Kitchen đã phục vụ hương vị Jamaica trong bầu không khí Caribbean thoải mái trong sáu tháng nay. Được quản lý bởi Keron Deslandes, nhà hàng 150 chỗ ngồi là một viên ngọc thơm giữa các cửa hàng và quán ăn nhộn nhịp ở Quảng trường Wester. Những người phục vụ luôn sẵn lòng giúp thực khách lựa chọn từ nhiều món ngon khác nhau trong thực đơn phong phú, bao gồm cà ri dê, súp đuôi bò và cá hồng đỏ. Nhà hàng nổi tiếng nhất với món gà giật. Ướp trong 24 giờ trước khi nướng và ăn kèm với bắp cải hầm và cơm dừa, món ăn này là một món ăn tuyệt vời với giá 12 bảng Anh. Nếu bạn dừng lại vào bất kỳ tối thứ Sáu nào từ 7 giờ đến 1 giờ chiều, bạn sẽ được thưởng thức nhạc reggae trực tiếp.\n==========\nhttps://www.dinerreviews.co.uk/orangebaykitchen\nĐược đăng vào ngày 2 tháng 8 bởi Tamika Peterkin, tpeterkin@sunmail.co.uk\nOrange Bay Kitchen: 2/5 Sao\nSau khi đọc một bài báo rực rỡ về Orange Bay Kitchen của Rebecca Roats, tôi rất háo hức muốn thử nơi này. Chồng tôi và tôi đến đó lúc 7 giờ tối. . hôm qua, rất muốn thưởng thức nhạc sống với bữa tối của chúng tôi. Thật không may, buổi biểu diễn của ban nhạc tối hôm đó đã bị hủy bỏ. Không ngại nản, chúng tôi ở lại và cả hai đều gọi món gà giật. Trong khi hương vị khói của gà rất nổi bật, bắp cải hầm lại thiếu hương vị. Ngoài ra, khẩu phần nhỏ hơn chúng tôi dự đoán, vì vậy chúng tôi đã gọi một món khai vị khác để tránh đói khi về nhà. Đầu bếp trưởng đã ra ngoài để xin lỗi và cực kỳ tử tế, nhưng có lẽ chúng tôi sẽ không quay lại sớm.\n==========\nGửi:tpeterkin@sunmail.co.uk\nTừ:vsmith@orangebaykitchen.co.uk\nNgày: 24 tháng 8\nChủ đề: Đánh giá của bạn\nĐính kèm: 0258\nKính gửi cô Peterkin,\nCảm ơn bạn đã ghé thăm Orange Bay Kitchen và để lại đánh giá. Người quản lý của chúng tôi, Keron Deslandes, đã cho tôi biết thêm về chuyến thăm của bạn và việc chúng tôi không đáp ứng được kỳ vọng của bạn vào tối hôm đó. Vui lòng chấp nhận phiếu quà tặng 20 bảng Anh đính kèm; Tôi hy vọng rằng bạn sẽ cho chúng tôi thử lại.\nTrong chuyến thăm của bạn, ban nhạc của chúng tôi đã gặp trục trặc thiết bị, dẫn đến việc hủy bỏ vào phút chót. Tuy nhiên, ban nhạc sẽ trở lại biểu diễn hàng tuần bắt đầu từ tháng Chín. Ngoài ra, tôi muốn bạn biết rằng Bếp trưởng Adio Brown đã thay đổi các loại gia vị mà anh ấy sử dụng để làm bắp cải hầm. Tôi chắc chắn rằng bạn sẽ thấy chúng thú vị.\nTrân trọng,\nVea Smith, Chủ sở hữu Orange Bay Kitchen"
       }
      ],
@@ -9610,9 +9610,9 @@
        "question": "Whom did Ms. Peterkin meet at Orange Bay Kitchen?",
        "options": {
         "A": "Ms. Roats",
-        "B": "Mr.Deslandes",
-        "C": "Mr.Brown",
-        "D": "Ms.Smith"
+        "B": "Mr. Deslandes",
+        "C": "Mr. Brown",
+        "D": "Ms. Smith"
        },
        "answer": "C",
        "explanation": "Bà Peterkin đã gặp ai tại Orange Bay Kitchen? Đáp án đúng là C\n bài đánh giá của cô Peterkin :“The head chef came out to apologise and was extremely nice” (Đầu bếp trưởng đã đến xin lỗi và cực kỳ tử tế) cho thấy cô ấy đã gặp bếp trưởng khi ăn tại nhà hàng.Thông tin từ e-mail: “I want you to know that Head Chef Adio Brown has changed the spices he uses in the stewed cabbage.” (Tôi muốn bạn biết rằng Bếp trưởng Adio Brown đã thay đổi loại gia vị mà ông ấy sử dụng trong món bắp cải hầm.) cho thấy bếp trưởng là ông Brown. Như vậy, người cô Peterkin đã gặp ở Orange Bay Kitchen là Mr. Brown.",
@@ -9654,7 +9654,7 @@
      "images": [],
      "passages": [
       {
-       "en": "Orbys Distributors\nClient: Green Canyon\nDate: June 10\nAccount: 4352-0\nIteam.    Price\nGarden soil, 33 cubic meters.   $1,170.00\n Crushed gravel, 30 metric tons.   1,710.00\nDecorative stone, 20 metric tons.    1,140.00\n 70 pavings tones, 6 x 6. meters.   630.00\nSubtotal.   4,650.00\nDiscount (10%).    465.00\nDelivery charge.    350.00\nGrand Total.     4,535.00\nPlease see the enclosed notice outlining important changes to your billing.\n==========\nOrbys Distributors\nTo our valued customers:\nOur current invoicing system has been in use since Orbys Distributors was founded over twenty years ago. As a much-needed upgrade, we are switching to electronic invoicing. Starting August 1, invoices will be generated automatically each month and will be sent to the e-mail address associated with your company's account.\nRest assured that our long-standing incentives remain in place:\n• A 10% discount for orders of more than $4,000\n• A20% discount for charitable organizations\n• Free deliveries to locations within 5 miles of one of our supply centers\n• Free samples for members of our Frequent Buyer Club\nMore information about our transition to electronic invoicing is available on our Web site. Thank you for your support. Orbys Distributors appreciates your business.\n==========\nTo: Mary Peterson, Billing Department\nFrom: Tanvir Singh, Account Manager\nDate: September 12\nSubject: Account 1012-4\nHello Mary,\nI received a query today from William Tesoriero at Tesoriero Remodeling. His monthly invoice for August never arrived.\nAs you know, M.r Tesoriero was one of our very first customers. Since we first opened for business, he has made purchases from us on a regular basis. He is also a member of the Frequent Buyer Club. This is a customer we absolutely do not want to lose. I explained to him that the rollout of our electronic invoicing system did not go as smoothly as we had hoped and promised that this would not happen again.\nI would appreciate it if you could please investigate the problem without delay and send the invoice for August to Mr. Tesoriero.\nTanvir",
+       "en": "Orbys Distributors\nClient: Green Canyon\nDate: June 10\nAccount: 4352-0\nItem    Price\nGarden soil, 33 cubic meters.   $1,170.00\n Crushed gravel, 30 metric tons.   1,710.00\nDecorative stone, 20 metric tons.    1,140.00\n 70 paving stones, .6 x .6 meters   630.00\nSubtotal.   4,650.00\nDiscount (10%).    465.00\nDelivery charge.    350.00\nGrand Total.     4,535.00\nPlease see the enclosed notice outlining important changes to your billing.\n==========\nOrbys Distributors\nTo our valued customers:\nOur current invoicing system has been in use since Orbys Distributors was founded over twenty years ago. As a much-needed upgrade, we are switching to electronic invoicing. Starting August 1, invoices will be generated automatically each month and will be sent to the e-mail address associated with your company's account.\nRest assured that our long-standing incentives remain in place:\n• A 10% discount for orders of more than $4,000\n• A20% discount for charitable organizations\n• Free deliveries to locations within 5 miles of one of our supply centers\n• Free samples for members of our Frequent Buyer Club\nMore information about our transition to electronic invoicing is available on our Web site. Thank you for your support. Orbys Distributors appreciates your business.\n==========\nTo: Mary Peterson, Billing Department\nFrom: Tanvir Singh, Account Manager\nDate: September 12\nSubject: Account 1012-4\nHello Mary,\nI received a query today from William Tesoriero at Tesoriero Remodeling. His monthly invoice for August never arrived.\nAs you know, M.r Tesoriero was one of our very first customers. Since we first opened for business, he has made purchases from us on a regular basis. He is also a member of the Frequent Buyer Club. This is a customer we absolutely do not want to lose. I explained to him that the rollout of our electronic invoicing system did not go as smoothly as we had hoped and promised that this would not happen again.\nI would appreciate it if you could please investigate the problem without delay and send the invoice for August to Mr. Tesoriero.\nTanvir",
        "vi": "Nhà phân phối Orbys\nKhách hàng: Green Canyon\nNgày: 10 tháng 6\nTài khoản: 4352-0\nIteam. Giá\nĐất vườn, 33 mét khối. 1.170,00 đô la\n Sỏi nghiền, 30 tấn. 1.710.00\nĐá trang trí, 20 tấn. 1,140.00\n 70 tấn lát, 6 x 6. mét. 630.00\nTổng phụ. 4.650.00\nGiảm giá (10%). 465.00\nPhí giao hàng. 350.00\nTổng cộng. 4,535.00\nVui lòng xem thông báo đính kèm phác thảo những thay đổi quan trọng đối với thanh toán của bạn.\n==========\nNhà phân phối Orbys\nĐối với các khách hàng quý của chúng tôi:\nHệ thống lập hóa đơn hiện tại của chúng tôi đã được sử dụng kể từ khi Nhà phân phối Orbys được thành lập cách đây hơn hai mươi năm. Như một bản nâng cấp rất cần thiết, chúng tôi đang chuyển sang lập hóa đơn điện tử. Bắt đầu từ ngày 1 tháng 8, hóa đơn sẽ được tạo tự động mỗi tháng và sẽ được gửi đến địa chỉ email được liên kết với tài khoản của công ty bạn.\nHãy yên tâm rằng các ưu đãi lâu dài của chúng tôi vẫn được áp dụng:\n• Giảm giá 10% cho các đơn hàng trên 4.000 đô la\n• Giảm giá 20% cho các tổ chức từ thiện\n• Giao hàng miễn phí đến các địa điểm trong vòng 5 dặm từ một trong các trung tâm cung cấp của chúng tôi\n• Mẫu miễn phí cho các thành viên Câu lạc bộ Người mua Thường xuyên của chúng tôi\nThông tin thêm về việc chuyển đổi sang lập hóa đơn điện tử có sẵn trên trang web của chúng tôi. Cảm ơn sự ủng hộ của bạn. Nhà phân phối Orbys đánh giá cao việc kinh doanh của bạn.\n==========\nGửi: Mary Peterson, Bộ phận thanh toán\nTừ: Tanvir Singh, Quản lý tài khoản\nNgày: 12 tháng 9\nChủ đề: Tài khoản 1012-4\nXin chào Mary,\nHôm nay tôi nhận được một câu hỏi từ William Tesoriero tại Tesoriero Remodeling. Hóa đơn hàng tháng của anh ấy cho tháng 8 không bao giờ đến.\nNhư bạn đã biết, ông Tesoriero là một trong những khách hàng đầu tiên của chúng tôi. Kể từ khi chúng tôi mở cửa kinh doanh lần đầu tiên, anh ấy đã mua hàng từ chúng tôi một cách thường xuyên. Anh ấy cũng là thành viên của Câu lạc bộ Người mua hàng thường xuyên. Đây là một khách hàng mà chúng tôi hoàn toàn không muốn mất. Tôi đã giải thích với anh ấy rằng việc triển khai hệ thống lập hóa đơn điện tử của chúng tôi đã không diễn ra suôn sẻ như chúng tôi đã hy vọng và hứa rằng điều này sẽ không xảy ra lần nữa.\nTôi sẽ đánh giá cao nếu bạn có thể vui lòng điều tra vấn đề ngay lập tức và gửi hóa đơn cho tháng 8 cho ông Tesoriero.\nTanvir"
       }
      ],
@@ -9714,7 +9714,7 @@
       {
        "number": 199,
        "part": 7,
-       "question": "What is suggested about Mr.Tesoriero?",
+       "question": "What is suggested about Mr. Tesoriero?",
        "options": {
         "A": "He asked to meet with Mr. Singh.",
         "B": "He is interested in employment at Orbys Distributors.",
@@ -9733,7 +9733,7 @@
       {
        "number": 200,
        "part": 7,
-       "question": "What does Mr.Singh ask Ms. Peterson to do?",
+       "question": "What does Mr. Singh ask Ms. Peterson to do?",
        "options": {
         "A": "Make a bill payment",
         "B": "Solve a problem",

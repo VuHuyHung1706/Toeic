@@ -88,9 +88,9 @@ def normalize_question(part: int, s: str) -> str:
         s = s.replace(";", ",")  # 2026 đề 6–10: dấu phẩy bị OCR thành chấm phẩy
         s = _MARKED.sub(r"\1 [1], [2], [3], and [4] \2", s)
         # ngoặc đơn → ngoặc kép như đề: the word 'x' / writes, 'x'? / best belong? 'x.'
-        s = re.sub(r"((?:word|phrase)\s+)'([^']+)'", r'\1"\2"', s)
-        s = re.sub(r"(writes,\s+)'(.+)'(\??)$", r'\1"\2"\3', s)
-        s = re.sub(r"(belong\?\s+)'(.+)'$", r'\1"\2"', s)
+        s = re.sub(r"((?:word|phrase)\s+)['‘’“”]([^'‘’“”]+)['‘’“”]", r'\1"\2"', s)
+        s = re.sub(r"(writes,\s+)['‘’“”](.+)['‘’“”](\??)$", r'\1"\2"\3', s)
+        s = re.sub(r"(belong\?\s+)['‘’“”](.+)['‘’“”]$", r'\1"\2"', s)
         s = re.sub(r"(closest in meaning to)\s*[:?]\s*$", r"\1", s)
         s = re.sub(r"\s+\?$", "?", s)
     return s
@@ -110,7 +110,7 @@ def complete_periods(options: dict[str, str]) -> dict[str, str]:
 def normalize_option(part: int, letter: str, s: str) -> str:
     if not s:
         return s
-    s = re.sub(rf"^\({letter}\)\s*", "", s)  # "(A) [1]" → "[1]"
+    s = re.sub(rf"^(?:\({letter}\)|{letter}\.)\s*", "", s)  # "(A) [1]" / "A. $2.37" → "[1]" / "$2.37"
     s = re.sub(r"^(\d+)\.0$", r"\1", s)  # Excel: 102 → "102.0"
     s = re.sub(r"^£(\d+),00$", r"£\1", s)  # "£39,00" → "£39"
     s = _TIME.sub(lambda m: f"{m.group(1)} {'A' if m.group(2) in 'AaΑ' else 'P'}.M.", s)
@@ -128,7 +128,8 @@ PASSAGE_FIXES: dict[str, dict[str, list[dict[str, str]]]] = {
 
 def unescape_newlines(t: str) -> str:
     """CSV ghi nhầm ký tự xuống dòng thành chữ: "please?n\\Jing", "Junen\\Subject", "Renaldo,/nThank", "Town\\Đã"."""
-    t = re.sub(r"n\\(?=\S)", "\n", t)
+    # "Junen\\Subject", "positionn\\Date", "please?n\\Jing": chữ n thừa → bỏ; "Cape Town\\Đã": n là của chữ → giữ
+    t = re.sub(r"(?:(?<=[^A-Za-zÀ-ỹ])|(?<=[nepù]))n\\(?=\S)", "\n", t)
     t = re.sub(r"/n(?=[A-Z=Đ])", "\n", t)
     return re.sub(r"\\(?=[A-ZĐ])", "\n", t)
 
@@ -358,6 +359,8 @@ def clean_text(v: str | None) -> str:
     v = re.sub(r"\b([AaPp])\.M\.", lambda m: m.group(1).upper() + ".M.", v)  # "p.M." → "P.M."
     v = v.replace("\r\n", "\n").replace("\r", "\n")
     v = v.replace("\\n", "\n")  # CSV lưu xuống dòng dạng literal "\n"
+    v = re.sub(r'\\([^\s"\\][^"\\\n]{0,80})\\"', r'"\1"', v)  # \Toys\" → "Toys" (ngoặc mở bị escape hỏng)
+    v = v.replace('\\"', '"')  # CSV lưu dấu ngoặc kép bị escape dạng \"
     # ô bị escape CSV hai lần: '"The word ""just"" in…"', '…unexpected.""', ',"Đáp án A…'
     if '""' in v:
         v = re.sub(r'^,?"(.*)"$', r"\1", v.strip(), flags=re.S) if re.match(r'^,?".*"$', v.strip(), re.S) else re.sub(r'^,"', "", v)
@@ -600,7 +603,7 @@ def build_test(data_root: Path, test_dir: Path, report: Report) -> dict:
             # Part 1–2: đáp án nằm trong audio, ô trống là bình thường với một số đề
             if empty and part not in (1, 2):
                 report.add("warn", test_id, where, f"Câu {n}: thiếu nội dung đáp án {''.join(empty)}")
-            explain = clean_text(rec.get("explain", ""))
+            explain = unescape_newlines(clean_text(rec.get("explain", "")))
             if not explain:
                 report.add("warn", test_id, where, f"Câu {n}: thiếu giải thích")
 
@@ -617,11 +620,12 @@ def build_test(data_root: Path, test_dir: Path, report: Report) -> dict:
                 "image": (rec.get("image") or "").strip(),
             }
             apply_row_fixes(row, test_id, report)
-            if part >= 5:
-                row["question"] = normalize_question(part, row["question"])
+            if part >= 2:
                 row["options"] = {L: normalize_option(part, L, t) for L, t in row["options"].items()}
-                if part >= 6:
-                    row["options"] = complete_periods(row["options"])
+            if part >= 3:
+                row["question"] = normalize_question(part, row["question"])
+            if part >= 6:
+                row["options"] = complete_periods(row["options"])
             if part == 5:
                 row["question"] = normalize_p5_blank(row["question"])
             rows.append(row)
@@ -741,7 +745,7 @@ def build_test(data_root: Path, test_dir: Path, report: Report) -> dict:
                         en, vi = drop_label_lines(en, vi)
                     if en or vi:
                         group["passages"].append({"en": en, "vi": vi})
-                if part in (6, 7):
+                if part in (3, 4, 6, 7):
                     apply_passage_fixes(group, test_id, report, gwhere)
                 if not any(p["en"] for p in group["passages"]) and not images:
                     report.add("warn", test_id, gwhere, "Nhóm không có đoạn văn/script và cũng không có ảnh")
