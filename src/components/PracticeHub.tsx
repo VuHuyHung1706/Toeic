@@ -1,25 +1,21 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
-import { bankKeyStatus, latestOutcomes } from "@/lib/outcomes";
-import { useAttempts, useReviews } from "@/lib/storage";
+import { bankResetPref, bankStatus } from "@/lib/outcomes";
+import { usePrefs, useReviews } from "@/lib/storage";
 import type { BankTag } from "@/lib/types";
-import SegmentedTabs from "./SegmentedTabs";
-
-const SIZES = ["10", "20", "30", "all"] as const;
 
 export default function PracticeHub({ index }: { index: BankTag[] }) {
-  const attempts = useAttempts();
   const reviews = useReviews();
-  const [size, setSize] = useState<(typeof SIZES)[number]>("20");
-  const outcomes = useMemo(() => latestOutcomes(attempts, reviews), [attempts, reviews]);
+  const prefs = usePrefs();
 
+  // cùng nguồn với bản đồ câu trong trang luyện: lần làm gần nhất sau mốc "làm lại từ đầu"
   const stats = (t: BankTag) => {
+    const since = Number(prefs[bankResetPref(t.part, t.tag)]) || 0;
     let correct = 0;
     let wrong = 0;
     for (const k of t.keys) {
-      const s = bankKeyStatus(k, outcomes);
+      const s = bankStatus(k.slice(0, k.lastIndexOf(":")), reviews, since);
       if (s === "correct") correct++;
       else if (s === "wrong") wrong++;
     }
@@ -28,10 +24,6 @@ export default function PracticeHub({ index }: { index: BankTag[] }) {
 
   return (
     <>
-      <div className="mt-6 flex items-center gap-2 text-sm">
-        <span className="text-muted">Số câu mỗi lượt:</span>
-        <SegmentedTabs label="Số câu mỗi lượt" size="sm" items={SIZES.map((n) => ({ key: n, label: n === "all" ? "Tất cả" : n }))} value={size} onChange={setSize} />
-      </div>
 
       {([2, 5] as const).map((part) => (
         <section key={part} className="mt-8">
@@ -47,7 +39,7 @@ export default function PracticeHub({ index }: { index: BankTag[] }) {
                 return (
                   <Link
                     key={t.tag}
-                    href={`/practice/${t.part}/${t.tag}?n=${size}`}
+                    href={`/practice/${t.part}/${t.tag}`}
                     className="group flex flex-col rounded-2xl border border-line bg-surface p-4 transition hover:border-primary"
                   >
                     <div className="flex items-start justify-between gap-2">
@@ -66,8 +58,12 @@ export default function PracticeHub({ index }: { index: BankTag[] }) {
                       {t.count} câu · đã làm {s.done}
                       {s.wrong > 0 && <span className="text-danger"> · sai {s.wrong}</span>}
                     </div>
-                    <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-surface-2">
-                      <div className="h-full bg-primary" style={{ width: `${(s.done / t.count) * 100}%` }} />
+                    <div className="mt-3 flex h-1.5 overflow-hidden rounded-full bg-surface-2">
+                      <div className="h-full bg-success" style={{ width: `${(s.correct / t.count) * 100}%` }} />
+                      <div className="h-full bg-danger" style={{ width: `${(s.wrong / t.count) * 100}%` }} />
+                    </div>
+                    <div className="mt-2 text-xs font-semibold text-primary">
+                      {s.done === 0 ? "Bắt đầu" : s.done < t.count ? `Làm tiếp từ câu chưa làm (${t.count - s.done} còn lại)` : "Đã làm hết · xem tổng kết"}
                     </div>
                   </Link>
                 );

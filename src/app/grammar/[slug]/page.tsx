@@ -77,7 +77,7 @@ export default async function GrammarTopicPage({ params }: PageProps<"/grammar/[
             <div className="text-sm text-muted">{practice.count} câu từ 48 đề, câu làm sai tự vào sổ câu sai.</div>
           </div>
           <Link
-            href={`/practice/5/${practice.tag}?n=20`}
+            href={`/practice/5/${practice.tag}`}
             className="rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-on-primary shadow-sm shadow-primary/20 hover:opacity-90"
           >
             Luyện 20 câu

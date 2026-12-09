@@ -111,6 +111,8 @@ const prefsStore = createStore<Record<string, string>>("prefs", {});
 export function usePref<T extends string>(key: string, fallback: T): T {
   return (prefsStore.useValue()[key] as T | undefined) ?? fallback;
 }
+/** Toàn bộ tuỳ chọn (khi cần đọc nhiều khoá một lúc, vd mốc "làm lại từ đầu" của từng dạng) */
+export const usePrefs = prefsStore.useValue;
 export function setPref(key: string, value: string) {
   prefsStore.write({ ...prefsStore.read(), [key]: value });
   enqueue({ t: "pref.put", key, value });
@@ -146,6 +148,19 @@ export function recordReview(key: string, ok: boolean) {
   const log = reviewsStore.read();
   reviewsStore.write({ ...log, [key]: [...(log[key] ?? []), { at, ok }].slice(-20) });
   enqueue({ t: "review.add", key, at, ok });
+}
+
+// ---- luyện theo dạng: phương án đã chọn ở từng câu ("testId:số câu" → "B") ----
+// Chỉ để hiện lại lựa chọn khi xem lại câu; đúng/sai lấy từ reviews (đã đồng bộ theo tài khoản).
+const bankSelStore = createStore<Record<string, string>>("bank-sel", {});
+export const useBankSelections = bankSelStore.useValue;
+export function setBankSelections(update: Record<string, string | null>) {
+  const next = { ...bankSelStore.read() };
+  for (const [k, v] of Object.entries(update)) {
+    if (v) next[k] = v;
+    else delete next[k];
+  }
+  bankSelStore.write(next);
 }
 
 // ---- hoạt động luyện nghe điền từ (để tính vào lịch học) ----

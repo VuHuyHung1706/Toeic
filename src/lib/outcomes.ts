@@ -36,3 +36,27 @@ export function bankKeyStatus(bankKey: string, outcomes: Map<string, Outcome>): 
   const ok = o.ok ?? o.selected === answer;
   return ok ? "correct" : "wrong";
 }
+
+/** Mốc "làm lại từ đầu" của một dạng (lưu trong prefs để đồng bộ theo tài khoản) */
+export function bankResetPref(part: number, tag: string) {
+  return `bankFrom:${part}:${tag}`;
+}
+
+/**
+ * Trạng thái một câu khi luyện theo dạng: lần làm gần nhất (sau mốc "làm lại từ đầu")
+ * trong reviews — gồm luyện theo dạng và làm lại ở sổ câu sai; bài thi thử không tính.
+ */
+export function bankStatus(key: string, reviews: ReviewLog, since = 0): "correct" | "wrong" | "new" {
+  const list = reviews[key];
+  const last = list?.[list.length - 1];
+  if (!last || last.at <= since) return "new";
+  return last.ok ? "correct" : "wrong";
+}
+
+/** Thứ tự cố định của câu trong một dạng: theo năm, số đề, số câu */
+export function bankOrder(a: { testId: string; number: number }, b: { testId: string; number: number }) {
+  const parse = (id: string) => id.match(/\d+/g)!.map(Number);
+  const [ya, ta] = parse(a.testId);
+  const [yb, tb] = parse(b.testId);
+  return ya - yb || ta - tb || a.number - b.number;
+}
