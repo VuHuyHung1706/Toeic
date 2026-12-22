@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1650,7 +1651,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "decorate",
@@ -1675,10 +1676,8 @@
       },
       {
        "term": "correct",
-       "pos": [
-        "v"
-       ],
-       "meaning": "được sửa chữa"
+       "pos": [],
+       "meaning": "sửa cho đúng"
       },
       {
        "term": "appreciate",
@@ -1713,7 +1712,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "kho, sự lưu trữ"
+       "meaning": "kho, sự lưu trữ; sự lưu trữ, chỗ chứa"
       },
       {
        "term": "instruction",
@@ -1869,7 +1868,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "gần đó"
+       "meaning": "gần đó; ở gần"
       },
       {
        "term": "charge",
@@ -2006,15 +2005,18 @@
      "vocab": [
       {
        "term": "listing",
-       "pos": [],
-       "meaning": "lập danh sách, liệt kê"
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "lập danh sách, liệt kê; liệt kê"
       },
       {
        "term": "property",
        "pos": [
         "n"
        ],
-       "meaning": "tài sản"
+       "meaning": "tài sản; tài sản, đất đai"
       },
       {
        "term": "location",
@@ -2404,7 +2406,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "chặt chẽ"
+       "meaning": "chặt chẽ; một cách chặt"
       }
      ],
      "audioStart": 1144.88,
@@ -2535,9 +2537,11 @@
       {
        "term": "leading",
        "pos": [
-        "adj"
+        "adj",
+        "n",
+        "v"
        ],
-       "meaning": "hàng đầu"
+       "meaning": "hàng đầu; dẫn dắt"
       },
       {
        "term": "frustrate",
@@ -2565,7 +2569,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "participant",
@@ -2714,6 +2718,13 @@
      ],
      "vocab": [
       {
+       "term": "professional",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chuyên nghiệp; chuyên gia"
+      },
+      {
        "term": "agency",
        "pos": [],
        "meaning": "cơ quan, đại lý"
@@ -2749,7 +2760,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "rate",
@@ -2886,7 +2897,9 @@
      "vocab": [
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
       },
       {
@@ -2917,7 +2930,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
       },
       {
        "term": "remind",
@@ -3071,7 +3084,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đại diện"
+       "meaning": "đại diện; người đại diện"
       },
       {
        "term": "discuss",
@@ -3113,7 +3126,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "lease",
@@ -3121,6 +3134,13 @@
         "n"
        ],
        "meaning": "hợp đồng thuê; thuê (đất, tài sản)"
+      },
+      {
+       "term": "agreement",
+       "pos": [
+        "n"
+       ],
+       "meaning": "thoả thuận"
       },
       {
        "term": "require",
@@ -3286,7 +3306,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "supplier",
@@ -3307,7 +3327,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "vật liệu; tài liệu"
+       "meaning": "vật liệu; vật liệu, tài liệu"
       },
       {
        "term": "shortage",
@@ -3480,7 +3500,9 @@
       },
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
       },
       {
@@ -3687,7 +3709,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       }
      ],
      "audioStart": 1726.02,
@@ -3985,6 +4007,13 @@
      ],
      "vocab": [
       {
+       "term": "finalist",
+       "pos": [
+        "n"
+       ],
+       "meaning": "người vào vòng chung kết; người vào chung kết )"
+      },
+      {
        "term": "rise",
        "pos": [
         "v"
@@ -4038,7 +4067,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "discuss",
@@ -4182,9 +4211,7 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [
-        "n"
-       ],
+       "pos": [],
        "meaning": "cư dân"
       },
       {
@@ -4387,6 +4414,13 @@
        "meaning": "nhà hát; rạp hát"
       },
       {
+       "term": "wonderful",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "tuyệt vời"
+      },
+      {
        "term": "apologize",
        "pos": [
         "v"
@@ -4405,7 +4439,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự cải tạo; tu sửa, cải tạo"
+       "meaning": "việc cải tạo; tu sửa, cải tạo"
       },
       {
        "term": "predict",
@@ -4555,9 +4589,12 @@
      ],
      "vocab": [
       {
-       "term": "reviewing",
-       "pos": [],
-       "meaning": "xem xét"
+       "term": "review",
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "cuộc đánh giá; xem lại, xem xét"
       },
       {
        "term": "request",
@@ -4570,6 +4607,7 @@
       {
        "term": "used",
        "pos": [
+        "adj",
         "v"
        ],
        "meaning": "đã sử dụng; quá khứ phân từ, không diễn tả cách thức chủ động"
@@ -4609,6 +4647,13 @@
         "v"
        ],
        "meaning": "được thuê; thuê"
+      },
+      {
+       "term": "professional",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chuyên nghiệp; chuyên gia"
       },
       {
        "term": "actor",
@@ -4747,6 +4792,13 @@
        "meaning": "sự chú ý"
       },
       {
+       "term": "center",
+       "pos": [
+        "n"
+       ],
+       "meaning": "trung tâm"
+      },
+      {
        "term": "cancel",
        "pos": [
         "v"
@@ -4772,7 +4824,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "apology",
@@ -4919,7 +4971,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thông báo"
+       "meaning": "thông báo; sự thông báo"
       },
       {
        "term": "secure",
@@ -5114,9 +5166,10 @@
       {
        "term": "review",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "cuộc đánh giá; xem xét, đánh giá"
+       "meaning": "cuộc đánh giá; xem lại, xem xét"
       },
       {
        "term": "process",
@@ -5130,7 +5183,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "evaluation",
@@ -5174,7 +5227,9 @@
       },
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
       }
      ],
@@ -5361,7 +5416,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "thể hiện; trưng bày"
+       "meaning": "trưng bày, hiển thị; trưng bày"
       },
       {
        "term": "item",
@@ -5737,9 +5792,11 @@
       {
        "term": "leading",
        "pos": [
-        "adj"
+        "adj",
+        "n",
+        "v"
        ],
-       "meaning": "hàng đầu"
+       "meaning": "hàng đầu; dẫn dắt"
       },
       {
        "term": "board",
@@ -5760,7 +5817,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "nhẹ"
+       "meaning": "nhẹ; nhẹ, không đáng kể"
       },
       {
        "term": "itinerary",

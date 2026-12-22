@@ -9,7 +9,10 @@ import { PracticeIcon } from "./ActionIcons";
 const TIME_OPTIONS = [0, 5, 10, 15, 20, 30, 45, 60, 75];
 
 export default function PracticeSetup({ testId, partCounts }: { testId: string; partCounts: { part: PartNo; count: number }[] }) {
-  const [parts, setParts] = useState<PartNo[]>([1]);
+  const availableParts = partCounts.map((p) => p.part);
+  const listeningParts = availableParts.filter((p) => p <= 4);
+  const readingParts = availableParts.filter((p) => p >= 5);
+  const [parts, setParts] = useState<PartNo[]>([availableParts[0] ?? 5]);
   const [time, setTime] = useState(0);
   const [instant, setInstant] = useState(true);
 
@@ -22,7 +25,11 @@ export default function PracticeSetup({ testId, partCounts }: { testId: string; 
   return (
     <section className="rounded-2xl border border-line bg-surface p-6">
       <h2 className="text-lg font-semibold">Luyện tập theo part</h2>
-      <p className="mt-1 text-sm text-muted">Chọn một hoặc nhiều part. Audio được nghe lại, chỉnh tốc độ tuỳ ý.</p>
+      <p className="mt-1 text-sm text-muted">
+        {listeningParts.length
+          ? "Chọn một hoặc nhiều part. Audio được nghe lại, chỉnh tốc độ tuỳ ý."
+          : "Chọn một hoặc nhiều part. Không giới hạn thời gian hoặc đặt đồng hồ tuỳ ý."}
+      </p>
 
       <div className="mt-4 grid gap-2 sm:grid-cols-2">
         {partCounts.map(({ part, count }) => {
@@ -46,15 +53,23 @@ export default function PracticeSetup({ testId, partCounts }: { testId: string; 
       </div>
 
       <div className="mt-3 flex flex-wrap gap-2 text-sm">
-        <button className="text-primary hover:underline" onClick={() => setParts([1, 2, 3, 4])}>
-          Chọn Listening
-        </button>
-        <span className="text-line">|</span>
-        <button className="text-primary hover:underline" onClick={() => setParts([5, 6, 7])}>
-          Chọn Reading
-        </button>
-        <span className="text-line">|</span>
-        <button className="text-primary hover:underline" onClick={() => setParts([1, 2, 3, 4, 5, 6, 7])}>
+        {listeningParts.length > 0 && (
+          <>
+            <button className="text-primary hover:underline" onClick={() => setParts(listeningParts)}>
+              Chọn Listening
+            </button>
+            <span className="text-line">|</span>
+          </>
+        )}
+        {listeningParts.length > 0 && readingParts.length > 0 && (
+          <>
+            <button className="text-primary hover:underline" onClick={() => setParts(readingParts)}>
+              Chọn Reading
+            </button>
+            <span className="text-line">|</span>
+          </>
+        )}
+        <button className="text-primary hover:underline" onClick={() => setParts(availableParts)}>
           Chọn tất cả
         </button>
       </div>

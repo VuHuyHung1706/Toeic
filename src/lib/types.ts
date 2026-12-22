@@ -55,6 +55,7 @@ export interface QuestionGroup {
 
 export interface TestAvailability {
   fullTest: boolean;
+  readingOnly?: boolean;
   practiceListening: boolean;
   listeningGroupsMissingAudio: number;
   imagesMissing: number;

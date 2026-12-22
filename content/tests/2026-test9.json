@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0

@@ -30,8 +30,10 @@ def err(msg: str) -> None:
     errors.append(msg)
 
 
-# 50 đề trong Data/, bỏ 2025-test7 và 2025-test8 (xem EXCLUDED_TESTS trong scripts/etl.py)
-EXPECTED_TESTS = 48
+# 60 đề trong Data/ (50 đề full + 10 đề 2027 Reading), bỏ 2025-test7 và 2025-test8 (xem EXCLUDED_TESTS trong scripts/etl.py)
+EXPECTED_FULL_TESTS = 48
+EXPECTED_READING_TESTS = 10
+EXPECTED_TESTS = EXPECTED_FULL_TESTS + EXPECTED_READING_TESTS
 index = json.loads((CONTENT / "tests" / "index.json").read_text(encoding="utf-8"))
 if len(index) != EXPECTED_TESTS:
     err(f"index.json có {len(index)} đề (cần {EXPECTED_TESTS})")
@@ -39,9 +41,19 @@ if len(index) != EXPECTED_TESTS:
 all_keys: dict[str, str] = {}  # "testId:n" → đáp án
 media_checked = 0
 synced_tests = 0
+full_tests = 0
+reading_only_tests = 0
 for entry in index:
     tid = entry["id"]
     t = json.loads((CONTENT / "tests" / f"{tid}.json").read_text(encoding="utf-8"))
+    reading_only = bool(t.get("availability", {}).get("readingOnly"))
+    if reading_only:
+        reading_only_tests += 1
+    else:
+        full_tests += 1
+    expected_parts = [5, 6, 7] if reading_only else [1, 2, 3, 4, 5, 6, 7]
+    if [p["part"] for p in t["parts"]] != expected_parts:
+        err(f"{tid}: danh sách part {[p['part'] for p in t['parts']]} != {expected_parts}")
     nums = []
     for p in t["parts"]:
         part = p["part"]
@@ -113,10 +125,14 @@ for entry in index:
             if not g["audioEnd"] > g["audioStart"] >= prev_end - 1:
                 err(f"{tid} {g['id']}: mốc audio sai thứ tự ({g['audioStart']}–{g['audioEnd']}, nhóm trước hết {prev_end})")
             prev_end = g["audioEnd"]
-    if sorted(nums) != list(range(1, 201)):
-        err(f"{tid}: số câu không phải 1–200 liên tục")
-    if not (t.get("fullAudio") and t["fullAudio"].get("src") and (SKIP_MEDIA or (DATA / t["fullAudio"]["src"]).is_file())):
+    expected_nums = list(range(101, 201)) if reading_only else list(range(1, 201))
+    if sorted(nums) != expected_nums:
+        err(f"{tid}: số câu không phải {expected_nums[0]}–{expected_nums[-1]} liên tục")
+    if not reading_only and not (t.get("fullAudio") and t["fullAudio"].get("src") and (SKIP_MEDIA or (DATA / t["fullAudio"]["src"]).is_file())):
         err(f"{tid}: thiếu audio full đề")
+
+if full_tests != EXPECTED_FULL_TESTS or reading_only_tests != EXPECTED_READING_TESTS:
+    err(f"số đề full={full_tests} (cần {EXPECTED_FULL_TESTS}), Reading-only={reading_only_tests} (cần {EXPECTED_READING_TESTS})")
 
 # ngân hàng câu theo dạng
 bank_index = json.loads((CONTENT / "bank" / "index.json").read_text(encoding="utf-8"))
@@ -130,8 +146,8 @@ for b in bank_index:
         if all_keys.get(f"{tid}:{n}") != ans:
             err(f"bank p{b['part']}-{b['tag']}: khoá {k} không khớp đáp án")
         tagged[b["part"]] += 1
-if tagged[2] != EXPECTED_TESTS * 25 or tagged[5] != EXPECTED_TESTS * 30:
-    err(f"bank: Part 2 có {tagged[2]} câu, Part 5 có {tagged[5]} câu (cần {EXPECTED_TESTS * 25} / {EXPECTED_TESTS * 30})")
+if tagged[2] != EXPECTED_FULL_TESTS * 25 or tagged[5] != EXPECTED_TESTS * 30:
+    err(f"bank: Part 2 có {tagged[2]} câu, Part 5 có {tagged[5]} câu (cần {EXPECTED_FULL_TESTS * 25} / {EXPECTED_TESTS * 30})")
 
 # từ vựng
 vocab = json.loads((CONTENT / "vocab.json").read_text(encoding="utf-8"))

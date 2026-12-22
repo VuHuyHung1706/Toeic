@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1646,31 +1647,36 @@
       },
       {
        "term": "paint",
-       "pos": [
-        "n"
-       ],
-       "meaning": "sơn, màu sắc"
+       "pos": [],
+       "meaning": "sơn"
       },
       {
        "term": "recommend",
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "choice",
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "roughly",
        "pos": [
         "adv"
        ],
-       "meaning": "khoảng, xấp xỉ"
+       "meaning": "khoảng, xấp xỉ; khoảng chừng; một cách thô bạo"
+      },
+      {
+       "term": "height",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chiều cao"
       }
      ],
      "audioStart": 840.5,
@@ -1817,14 +1823,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "bài báo; bài viết"
+       "meaning": "bài báo; món đồ"
       },
       {
        "term": "interested",
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "membership",
@@ -1980,6 +1986,14 @@
        "meaning": "từ phủ định"
       },
       {
+       "term": "general",
+       "pos": [
+        "adj",
+        "n"
+       ],
+       "meaning": "chung; vị tướng; chung, tổng quát"
+      },
+      {
        "term": "entrance",
        "pos": [
         "n"
@@ -2113,6 +2127,13 @@
      ],
      "vocab": [
       {
+       "term": "chance",
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ hội"
+      },
+      {
        "term": "anywhere",
        "pos": [
         "adv"
@@ -2146,7 +2167,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sáng kiến"
+       "meaning": "sáng kiến; sáng kiến, chương trình mới"
       },
       {
        "term": "environmentally",
@@ -2299,7 +2320,7 @@
       {
        "term": "inspection",
        "pos": [],
-       "meaning": "kiểm tra"
+       "meaning": "kiểm tra; đợt kiểm tra"
       },
       {
        "term": "routine",
@@ -2326,21 +2347,21 @@
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "announcement",
        "pos": [
         "n"
        ],
-       "meaning": "thông báo"
+       "meaning": "thông báo; sự thông báo"
       },
       {
        "term": "initiative",
        "pos": [
         "n"
        ],
-       "meaning": "sáng kiến"
+       "meaning": "sáng kiến; sáng kiến, chương trình mới"
       },
       {
        "term": "discuss",
@@ -2517,7 +2538,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sử dụng"
+       "meaning": "sử dụng; sử dụng; các công dụng)"
       },
       {
        "term": "unfortunately",
@@ -2542,7 +2563,9 @@
       },
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
       },
       {
@@ -2687,10 +2710,8 @@
      "vocab": [
       {
        "term": "correct",
-       "pos": [
-        "v"
-       ],
-       "meaning": "được sửa chữa"
+       "pos": [],
+       "meaning": "sửa cho đúng"
       },
       {
        "term": "issue",
@@ -2705,6 +2726,11 @@
         "adj"
        ],
        "meaning": "phổ biến"
+      },
+      {
+       "term": "older",
+       "pos": [],
+       "meaning": "cũ hơn"
       },
       {
        "term": "patient",
@@ -2732,7 +2758,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "facility",
@@ -2740,6 +2766,11 @@
         "n"
        ],
        "meaning": "cơ sở vật chất; cơ sở vật chất, các cơ sở"
+      },
+      {
+       "term": "reception",
+       "pos": [],
+       "meaning": "tiệc chiêu đãi"
       },
       {
        "term": "location",
@@ -2877,9 +2908,10 @@
       {
        "term": "review",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "cuộc đánh giá; xem xét, đánh giá"
+       "meaning": "cuộc đánh giá; xem lại, xem xét"
       },
       {
        "term": "satisfy",
@@ -2909,6 +2941,13 @@
         "n"
        ],
        "meaning": "trọng lượng"
+      },
+      {
+       "term": "prototype",
+       "pos": [
+        "n"
+       ],
+       "meaning": "nguyên mẫu"
       },
       {
        "term": "wide",
@@ -3060,7 +3099,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "giáo dục"
+       "meaning": "giáo dục; có tính giáo dục"
       },
       {
        "term": "requirement",
@@ -3110,18 +3149,18 @@
        "meaning": "bằng cách nào đó"
       },
       {
+       "term": "ahead",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "trước, sớm hơn; ở phía trước, trước"
+      },
+      {
        "term": "schedule",
        "pos": [
         "n"
        ],
        "meaning": "lịch trình; lên lịch"
-      },
-      {
-       "term": "operation",
-       "pos": [
-        "n"
-       ],
-       "meaning": "hoạt động"
       }
      ],
      "audioStart": 1473.3,
@@ -3317,7 +3356,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thông báo"
+       "meaning": "thông báo; sự thông báo"
       }
      ],
      "audioStart": 1545.86,
@@ -3470,9 +3509,10 @@
       {
        "term": "select",
        "pos": [
+        "adj",
         "v"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; chọn; chọn lọc"
       },
       {
        "term": "refresh",
@@ -3492,6 +3532,7 @@
        "term": "fit",
        "pos": [
         "adj",
+        "n",
         "v"
        ],
        "meaning": "vừa vặn"
@@ -3639,7 +3680,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "schedule",
@@ -3661,6 +3702,13 @@
         "n"
        ],
        "meaning": "chỗ ngồi"
+      },
+      {
+       "term": "convenience",
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiện nghi"
       }
      ],
      "audioStart": 1719.4,
@@ -3796,6 +3844,7 @@
       {
        "term": "used",
        "pos": [
+        "adj",
         "v"
        ],
        "meaning": "đã sử dụng; quá khứ phân từ, không diễn tả cách thức chủ động"
@@ -3812,7 +3861,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "kho, sự lưu trữ"
+       "meaning": "kho, sự lưu trữ; sự lưu trữ, chỗ chứa"
       },
       {
        "term": "issue",
@@ -3976,9 +4025,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "volunteer",
@@ -3993,7 +4043,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       }
      ],
      "audioStart": 1889.8,
@@ -4389,6 +4439,13 @@
        "meaning": "nghiên cứu; nghiên cứu, tìm hiểu"
       },
       {
+       "term": "connection",
+       "pos": [
+        "n"
+       ],
+       "meaning": "sự kết nối, tuyến kết nối; kết nối"
+      },
+      {
        "term": "network",
        "pos": [
         "n"
@@ -4408,13 +4465,6 @@
         "adj"
        ],
        "meaning": "quan trọng; lớn, quan trọng"
-      },
-      {
-       "term": "issue",
-       "pos": [
-        "n"
-       ],
-       "meaning": "vấn đề; vấn đề, số báo"
       }
      ],
      "audioStart": 2083.61,
@@ -4553,6 +4603,11 @@
        "meaning": "hợp pháp; pháp lý"
       },
       {
+       "term": "virtually",
+       "pos": [],
+       "meaning": "hầu như; qua mạng"
+      },
+      {
        "term": "consider",
        "pos": [
         "v"
@@ -4613,13 +4668,6 @@
         "n"
        ],
        "meaning": "kinh nghiệm; trải nghiệm"
-      },
-      {
-       "term": "industry",
-       "pos": [
-        "n"
-       ],
-       "meaning": "ngành công nghiệp; ngành"
       }
      ],
      "audioStart": 2169.63,
@@ -4748,6 +4796,14 @@
      ],
      "vocab": [
       {
+       "term": "design",
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
+      },
+      {
        "term": "dress",
        "pos": [
         "v"
@@ -4824,13 +4880,6 @@
         "v"
        ],
        "meaning": "dựa trên"
-      },
-      {
-       "term": "resource",
-       "pos": [
-        "n"
-       ],
-       "meaning": "nguồn lực"
       }
      ],
      "audioStart": 2256.59,
@@ -4960,7 +5009,7 @@
         "n",
         "prep"
        ],
-       "meaning": "mặc dù"
+       "meaning": "mặc dù; bất chấp, mặc dù"
       },
       {
        "term": "field",
@@ -4981,7 +5030,14 @@
        "pos": [
         "adj"
        ],
-       "meaning": "háo hức"
+       "meaning": "háo hức; háo hức, rất muốn"
+      },
+      {
+       "term": "uniform",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "đồng đều"
       },
       {
        "term": "player",
@@ -5128,15 +5184,17 @@
       },
       {
        "term": "adopt",
-       "pos": [],
-       "meaning": "chấp nhận"
+       "pos": [
+        "v"
+       ],
+       "meaning": "áp dụng, nhận nuôi"
       },
       {
        "term": "order",
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "expect",
@@ -5144,6 +5202,13 @@
         "v"
        ],
        "meaning": "kỳ vọng; mong đợi, dự kiến"
+      },
+      {
+       "term": "demonstrate",
+       "pos": [
+        "v"
+       ],
+       "meaning": "trình diễn, chứng minh; trình diễn, demo"
       }
      ],
      "audioStart": 2407.87,
@@ -5293,7 +5358,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
+      },
+      {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
       },
       {
        "term": "feature",
@@ -5338,16 +5410,10 @@
       {
        "term": "concern",
        "pos": [
-        "n"
-       ],
-       "meaning": "mối quan ngại"
-      },
-      {
-       "term": "excite",
-       "pos": [
+        "n",
         "v"
        ],
-       "meaning": "làm phấn khích"
+       "meaning": "mối lo ngại; làm lo lắng; lo lắng"
       }
      ],
      "audioStart": 2481.95,
@@ -5520,7 +5586,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "vào"
+       "meaning": "vào; tham gia, đi vào"
       },
       {
        "term": "software",
@@ -5534,7 +5600,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "contain",
@@ -5707,7 +5773,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "thể hiện; trưng bày"
+       "meaning": "trưng bày, hiển thị; trưng bày"
       },
       {
        "term": "counter",
@@ -5729,14 +5795,14 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "sale",
        "pos": [
         "n"
        ],
-       "meaning": "bán hàng"
+       "meaning": "bán hàng; việc bán"
       }
      ],
      "audioStart": 2648.82,

@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1307,6 +1308,13 @@
        "meaning": "sự sắp xếp"
       },
       {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
+      },
+      {
        "term": "create",
        "pos": [
         "v"
@@ -1606,14 +1614,16 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "leading",
        "pos": [
-        "adj"
+        "adj",
+        "n",
+        "v"
        ],
-       "meaning": "hàng đầu"
+       "meaning": "hàng đầu; dẫn dắt"
       },
       {
        "term": "role",
@@ -1653,9 +1663,10 @@
       {
        "term": "select",
        "pos": [
+        "adj",
         "v"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; chọn; chọn lọc"
       },
       {
        "term": "assistant",
@@ -2170,6 +2181,18 @@
      ],
      "vocab": [
       {
+       "term": "coach",
+       "pos": [],
+       "meaning": "huấn luyện viên"
+      },
+      {
+       "term": "professional",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chuyên nghiệp; chuyên gia"
+      },
+      {
        "term": "opinion",
        "pos": [
         "n"
@@ -2310,7 +2333,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "deliver",
@@ -2324,7 +2347,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "budget",
@@ -2475,7 +2498,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "request",
@@ -2484,6 +2507,13 @@
         "v"
        ],
        "meaning": "yêu cầu"
+      },
+      {
+       "term": "brochure",
+       "pos": [
+        "n"
+       ],
+       "meaning": "tờ quảng cáo; tờ rơi"
       },
       {
        "term": "increase",
@@ -2498,6 +2528,14 @@
         "n"
        ],
        "meaning": "giá"
+      },
+      {
+       "term": "motivate",
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "thúc đẩy"
       }
      ],
      "audioStart": 1379.84,
@@ -2630,7 +2668,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sáng kiến"
+       "meaning": "sáng kiến; sáng kiến, chương trình mới"
       },
       {
        "term": "aim",
@@ -2656,9 +2694,11 @@
       {
        "term": "leading",
        "pos": [
-        "adj"
+        "adj",
+        "n",
+        "v"
        ],
-       "meaning": "hàng đầu"
+       "meaning": "hàng đầu; dẫn dắt"
       },
       {
        "term": "progress",
@@ -2851,6 +2891,13 @@
        "meaning": "mở rộng; được mở rộng"
       },
       {
+       "term": "height",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chiều cao"
+      },
+      {
        "term": "specific",
        "pos": [
         "adj"
@@ -3010,6 +3057,13 @@
        "meaning": "trạng thái"
       },
       {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
+      },
+      {
        "term": "deliver",
        "pos": [
         "v"
@@ -3062,7 +3116,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "các món ăn, dịch vụ cung cấp; cung cấp"
+       "meaning": "các món ăn, dịch vụ cung cấp; sản phẩm, dịch vụ cung cấp"
       },
       {
        "term": "passenger",
@@ -3251,7 +3305,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "advertise",
@@ -3259,6 +3313,13 @@
         "v"
        ],
        "meaning": "quảng cáo"
+      },
+      {
+       "term": "per",
+       "pos": [
+        "prep"
+       ],
+       "meaning": "mỗi"
       },
       {
        "term": "research",
@@ -3409,6 +3470,13 @@
        "meaning": "tăng; tăng lên"
       },
       {
+       "term": "absolutely",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "hoàn toàn, tuyệt đối"
+      },
+      {
        "term": "ever",
        "pos": [
         "adv"
@@ -3426,13 +3494,20 @@
       },
       {
        "term": "tourist",
-       "pos": [],
-       "meaning": "du khách"
+       "pos": [
+        "n"
+       ],
+       "meaning": "du khách; khách du lịch"
       },
       {
        "term": "feature",
        "pos": [],
        "meaning": "giới thiệu; đặc điểm, tính năng"
+      },
+      {
+       "term": "printer",
+       "pos": [],
+       "meaning": "máy in"
       },
       {
        "term": "notice",
@@ -3592,7 +3667,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
+      },
+      {
+       "term": "center",
+       "pos": [
+        "n"
+       ],
+       "meaning": "trung tâm"
       },
       {
        "term": "pace",
@@ -3731,16 +3813,26 @@
        "meaning": "đại diện; đại lý"
       },
       {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
+      },
+      {
        "term": "listing",
-       "pos": [],
-       "meaning": "lập danh sách, liệt kê"
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "lập danh sách, liệt kê; liệt kê"
       },
       {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "gain",
@@ -3924,7 +4016,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       }
      ],
      "audioStart": 2079.17,
@@ -4071,7 +4163,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sáng kiến"
+       "meaning": "sáng kiến; sáng kiến, chương trình mới"
       },
       {
        "term": "impact",
@@ -4090,7 +4182,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "vận chuyển"
+       "meaning": "vận chuyển; việc vận chuyển, giao hàng"
       },
       {
        "term": "industry",
@@ -4271,7 +4363,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "phiên bản"
+       "meaning": "phiên bản; phiên bản, ấn bản"
       },
       {
        "term": "version",
@@ -4313,7 +4405,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "contract",
@@ -4720,7 +4812,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ, dùng chung"
+       "meaning": "chia sẻ; chia sẻ )"
       },
       {
        "term": "internally",
@@ -4909,7 +5001,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ, dùng chung"
+       "meaning": "chia sẻ; chia sẻ )"
       },
       {
        "term": "award",
@@ -5084,7 +5176,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "vận chuyển"
+       "meaning": "vận chuyển; việc vận chuyển, giao hàng"
       },
       {
        "term": "selection",
@@ -5098,7 +5190,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "các món ăn, dịch vụ cung cấp; cung cấp"
+       "meaning": "các món ăn, dịch vụ cung cấp; sản phẩm, dịch vụ cung cấp"
       },
       {
        "term": "promotion",
@@ -5119,7 +5211,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký"
+       "meaning": "đăng ký; dịch vụ định kỳ"
       }
      ],
      "audioStart": 2577.47,
@@ -5275,7 +5367,9 @@
       },
       {
        "term": "automatic",
-       "pos": [],
+       "pos": [
+        "adj"
+       ],
        "meaning": "tự động"
       },
       {
@@ -5295,7 +5389,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký"
+       "meaning": "đăng ký; dịch vụ định kỳ"
       },
       {
        "term": "release",
@@ -5309,7 +5403,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "độc quyền"
+       "meaning": "độc quyền; dành riêng, độc quyền"
       },
       {
        "term": "subscriber",

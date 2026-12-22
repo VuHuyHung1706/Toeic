@@ -76,17 +76,27 @@ export default function ResultView({ test }: { test: TestData }) {
 
       <section className="mt-6 grid gap-4 md:grid-cols-[1.1fr_1fr]">
         <div className="rounded-2xl border border-line bg-surface p-6">
-          {attempt.mode === "full" ? (
+          {attempt.mode === "full" && attempt.totalScore != null ? (
             <>
               <div className="text-sm text-muted">Điểm ước tính</div>
               <div className="text-5xl font-bold">
-                <CountUp value={attempt.totalScore ?? 0} duration={1200} />
+                <CountUp value={attempt.totalScore} duration={1200} />
                 <span className="text-xl font-medium text-muted"> / 990</span>
               </div>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <ScoreBox label="Listening" score={attempt.listeningScore!} correct={attempt.listeningCorrect} />
                 <ScoreBox label="Reading" score={attempt.readingScore!} correct={attempt.readingCorrect} />
               </div>
+              <p className="mt-3 text-xs text-muted">Quy đổi theo bảng ước lượng phổ biến, không phải điểm ETS chính thức.</p>
+            </>
+          ) : attempt.mode === "full" && attempt.readingScore != null ? (
+            <>
+              <div className="text-sm text-muted">Điểm Reading ước tính</div>
+              <div className="text-5xl font-bold">
+                <CountUp value={attempt.readingScore} duration={1200} />
+                <span className="text-xl font-medium text-muted"> / 495</span>
+              </div>
+              <div className="mt-1 text-sm text-muted">{attempt.readingCorrect}/{attempt.total} câu đúng</div>
               <p className="mt-3 text-xs text-muted">Quy đổi theo bảng ước lượng phổ biến, không phải điểm ETS chính thức.</p>
             </>
           ) : (

@@ -98,9 +98,11 @@ export function gradeAttempt(params: {
     readingCorrect,
   };
   if (mode === "full") {
-    attempt.listeningScore = scaledListening(listeningCorrect);
-    attempt.readingScore = scaledReading(readingCorrect);
-    attempt.totalScore = attempt.listeningScore + attempt.readingScore;
+    const hasL = parts.some((p) => p <= 4);
+    const hasR = parts.some((p) => p >= 5);
+    if (hasL) attempt.listeningScore = scaledListening(listeningCorrect);
+    if (hasR) attempt.readingScore = scaledReading(readingCorrect);
+    if (hasL && hasR) attempt.totalScore = attempt.listeningScore! + attempt.readingScore!;
   }
   return attempt;
 }

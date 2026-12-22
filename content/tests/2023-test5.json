@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1307,6 +1308,13 @@
        "meaning": "lễ hội"
       },
       {
+       "term": "accomplished",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "tài năng, nhiều thành tích"
+      },
+      {
        "term": "direction",
        "pos": [
         "n"
@@ -1662,7 +1670,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "delivery",
@@ -1684,7 +1692,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "các món ăn, dịch vụ cung cấp; cung cấp"
+       "meaning": "các món ăn, dịch vụ cung cấp; sản phẩm, dịch vụ cung cấp"
       }
      ],
      "audioStart": 975.3,
@@ -1844,6 +1852,13 @@
        "meaning": "kéo dài; cuối cùng"
       },
       {
+       "term": "miss",
+       "pos": [
+        "v"
+       ],
+       "meaning": "đã bỏ lỡ"
+      },
+      {
        "term": "reminder",
        "pos": [
         "n"
@@ -1868,6 +1883,13 @@
         "n"
        ],
        "meaning": "bảo hiểm"
+      },
+      {
+       "term": "agreement",
+       "pos": [
+        "n"
+       ],
+       "meaning": "thoả thuận"
       }
      ],
      "audioStart": 1050.05,
@@ -2000,7 +2022,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đặt chỗ"
+       "meaning": "đặt chỗ; sự đặt chỗ"
       },
       {
        "term": "pass",
@@ -2028,7 +2050,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "conference",
@@ -2217,7 +2239,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự cải tạo; tu sửa, cải tạo"
+       "meaning": "việc cải tạo; tu sửa, cải tạo"
       },
       {
        "term": "set",
@@ -2242,20 +2264,19 @@
        "meaning": "lối vào"
       },
       {
+       "term": "ahead",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "trước, sớm hơn; ở phía trước, trước"
+      },
+      {
        "term": "contact",
        "pos": [
         "n",
         "v"
        ],
        "meaning": "hãy liên hệ; liên hệ"
-      },
-      {
-       "term": "request",
-       "pos": [
-        "n",
-        "v"
-       ],
-       "meaning": "yêu cầu"
       }
      ],
      "audioStart": 1219.65,
@@ -2392,22 +2413,32 @@
       },
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
+      },
+      {
+       "term": "holiday",
+       "pos": [
+        "n"
+       ],
+       "meaning": "ngày nghỉ lễ"
       },
       {
        "term": "enter",
        "pos": [
         "v"
        ],
-       "meaning": "vào"
+       "meaning": "vào; tham gia, đi vào"
       },
       {
        "term": "concern",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "mối quan ngại"
+       "meaning": "mối lo ngại; làm lo lắng; lo lắng"
       },
       {
        "term": "attend",
@@ -2428,7 +2459,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "quicker",
@@ -2596,7 +2627,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "nhận thức"
+       "meaning": "nhận thức; nhận thức được, biết"
       },
       {
        "term": "advise",
@@ -2753,6 +2784,13 @@
      ],
      "vocab": [
       {
+       "term": "chance",
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ hội"
+      },
+      {
        "term": "surprise",
        "pos": [],
        "meaning": "ngạc nhiên"
@@ -2762,7 +2800,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "trend",
@@ -2774,6 +2812,7 @@
       {
        "term": "used",
        "pos": [
+        "adj",
         "v"
        ],
        "meaning": "đã sử dụng; quá khứ phân từ, không diễn tả cách thức chủ động"
@@ -2964,7 +3003,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "arrange",
@@ -2989,7 +3028,9 @@
       },
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
       },
       {
@@ -3144,7 +3185,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "supplier",
@@ -3167,6 +3208,13 @@
         "adv"
        ],
        "meaning": "gần đây; gần đây, mới đây"
+      },
+      {
+       "term": "absolutely",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "hoàn toàn, tuyệt đối"
       },
       {
        "term": "revise",
@@ -3311,7 +3359,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "thể hiện; trưng bày"
+       "meaning": "trưng bày, hiển thị; trưng bày"
       },
       {
        "term": "panel",
@@ -3698,6 +3746,13 @@
        "meaning": "bao gồm"
       },
       {
+       "term": "outdoor",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "ngoài trời"
+      },
+      {
        "term": "budget",
        "pos": [
         "n"
@@ -4023,6 +4078,13 @@
        "meaning": "có thể nhìn thấy"
       },
       {
+       "term": "chance",
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ hội"
+      },
+      {
        "term": "restrict",
        "pos": [
         "adj",
@@ -4308,14 +4370,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "chương trình nghị sự; chương trình"
+       "meaning": "chương trình nghị sự; chương trình họp"
       },
       {
        "term": "reservation",
        "pos": [
         "n"
        ],
-       "meaning": "đặt chỗ"
+       "meaning": "đặt chỗ; sự đặt chỗ"
       },
       {
        "term": "competition",
@@ -4343,7 +4405,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đặt chỗ; đặt trước, giữ chỗ"
+       "meaning": "đặt chỗ; đặt trước"
       },
       {
        "term": "menu",
@@ -4357,14 +4419,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "advance",
        "pos": [
-        "v"
+        "n"
        ],
-       "meaning": "đang tiến bộ"
+       "meaning": "những tiến bộ; tiến bộ; khoản ứng trước"
       },
       {
        "term": "researcher",
@@ -4556,6 +4618,13 @@
        "meaning": "kích thước"
       },
       {
+       "term": "demonstration",
+       "pos": [
+        "n"
+       ],
+       "meaning": "buổi trình diễn cách làm; buổi trình diễn, phần làm mẫu"
+      },
+      {
        "term": "request",
        "pos": [
         "n",
@@ -4694,9 +4763,7 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [
-        "n"
-       ],
+       "pos": [],
        "meaning": "cư dân"
       },
       {
@@ -4704,7 +4771,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "nhận thức"
+       "meaning": "nhận thức; nhận thức được, biết"
       },
       {
        "term": "update",
@@ -4726,7 +4793,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "tenant",
@@ -4903,6 +4970,13 @@
        "meaning": "bán lẻ"
       },
       {
+       "term": "center",
+       "pos": [
+        "n"
+       ],
+       "meaning": "trung tâm"
+      },
+      {
        "term": "schedule",
        "pos": [
         "n"
@@ -4912,7 +4986,7 @@
       {
        "term": "inspection",
        "pos": [],
-       "meaning": "kiểm tra"
+       "meaning": "kiểm tra; đợt kiểm tra"
       },
       {
        "term": "electricity",
@@ -4941,7 +5015,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "kho, sự lưu trữ"
+       "meaning": "kho, sự lưu trữ; sự lưu trữ, chỗ chứa"
       },
       {
        "term": "construction",
@@ -5100,7 +5174,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "các món ăn, dịch vụ cung cấp; cung cấp"
+       "meaning": "các món ăn, dịch vụ cung cấp; sản phẩm, dịch vụ cung cấp"
       },
       {
        "term": "discount",
@@ -5115,7 +5189,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "multiple",
@@ -5286,7 +5360,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       }
      ],
      "audioStart": 2667.71,

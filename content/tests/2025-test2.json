@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1793,6 +1794,13 @@
      ],
      "vocab": [
       {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
+      },
+      {
        "term": "personal",
        "pos": [
         "adj"
@@ -1805,6 +1813,13 @@
         "n"
        ],
        "meaning": "phiên; buổi học, phiên họp"
+      },
+      {
+       "term": "miss",
+       "pos": [
+        "v"
+       ],
+       "meaning": "đã bỏ lỡ"
       },
       {
        "term": "issue",
@@ -2191,6 +2206,13 @@
        "meaning": "yêu cầu"
       },
       {
+       "term": "quote",
+       "pos": [
+        "n"
+       ],
+       "meaning": "báo giá"
+      },
+      {
        "term": "prefer",
        "pos": [
         "v"
@@ -2340,7 +2362,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thông báo"
+       "meaning": "thông báo; sự thông báo"
       },
       {
        "term": "contest",
@@ -2352,9 +2374,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "submit",
@@ -2368,14 +2391,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "vào"
+       "meaning": "vào; tham gia, đi vào"
       },
       {
        "term": "include",
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "instruction",
@@ -2529,7 +2552,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "chemical",
@@ -2678,6 +2701,13 @@
         "n"
        ],
        "meaning": "đồ đạc"
+      },
+      {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
       },
       {
        "term": "supply",
@@ -2986,7 +3016,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ, dùng chung"
+       "meaning": "chia sẻ; chia sẻ )"
       },
       {
        "term": "document",
@@ -3524,6 +3554,7 @@
       {
        "term": "used",
        "pos": [
+        "adj",
         "v"
        ],
        "meaning": "đã sử dụng; quá khứ phân từ, không diễn tả cách thức chủ động"
@@ -3563,8 +3594,17 @@
       },
       {
        "term": "condition",
-       "pos": [],
-       "meaning": "tình trạng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "tình trạng; tình trạng, điều kiện"
+      },
+      {
+       "term": "wonderful",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "tuyệt vời"
       },
       {
        "term": "collection",
@@ -3586,13 +3626,6 @@
         "n"
        ],
        "meaning": "các tác phẩm"
-      },
-      {
-       "term": "separate",
-       "pos": [
-        "adj"
-       ],
-       "meaning": "riêng biệt, tách rời; riêng biệt"
       }
      ],
      "audioStart": 1681.67,
@@ -3721,6 +3754,20 @@
       }
      ],
      "vocab": [
+      {
+       "term": "absolutely",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "hoàn toàn, tuyệt đối"
+      },
+      {
+       "term": "convenience",
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiện nghi"
+      },
       {
        "term": "interview",
        "pos": [
@@ -3889,6 +3936,14 @@
        "meaning": "người điều phối"
       },
       {
+       "term": "general",
+       "pos": [
+        "adj",
+        "n"
+       ],
+       "meaning": "chung; vị tướng; chung, tổng quát"
+      },
+      {
        "term": "specific",
        "pos": [
         "adj"
@@ -3915,7 +3970,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "toàn bộ"
+       "meaning": "toàn bộ; toàn bộ, cả"
       },
       {
        "term": "facility",
@@ -4128,14 +4183,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "vào"
+       "meaning": "vào; tham gia, đi vào"
       },
       {
        "term": "order",
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       }
      ],
      "audioStart": 1953.93,
@@ -4273,9 +4328,10 @@
       {
        "term": "review",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "cuộc đánh giá; xem xét, đánh giá"
+       "meaning": "cuộc đánh giá; xem lại, xem xét"
       },
       {
        "term": "revealing",
@@ -4286,6 +4342,13 @@
        "term": "feature",
        "pos": [],
        "meaning": "giới thiệu; đặc điểm, tính năng"
+      },
+      {
+       "term": "venue",
+       "pos": [
+        "n"
+       ],
+       "meaning": "địa điểm tổ chức; địa điểm (tổ chức sự kiện)"
       }
      ],
      "audioStart": 2027.23,
@@ -4446,7 +4509,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "ấn tượng"
+       "meaning": "ấn tượng; gây ấn tượng"
       },
       {
        "term": "notice",
@@ -4468,7 +4531,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "contribution",
@@ -4649,14 +4712,12 @@
        "pos": [
         "v"
        ],
-       "meaning": "thể hiện; trưng bày"
+       "meaning": "trưng bày, hiển thị; trưng bày"
       },
       {
        "term": "paint",
-       "pos": [
-        "n"
-       ],
-       "meaning": "sơn, màu sắc"
+       "pos": [],
+       "meaning": "sơn"
       },
       {
        "term": "piece",
@@ -4670,7 +4731,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "gần đó"
+       "meaning": "gần đó; ở gần"
       }
      ],
      "audioStart": 2195.22,
@@ -5175,7 +5236,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "inventory",
@@ -5192,6 +5253,13 @@
        "meaning": "nâng"
       },
       {
+       "term": "technique",
+       "pos": [
+        "n"
+       ],
+       "meaning": "kỹ thuật; kỹ thuật, phương pháp"
+      },
+      {
        "term": "colleague",
        "pos": [
         "n"
@@ -5199,9 +5267,11 @@
        "meaning": "đồng nghiệp"
       },
       {
-       "term": "demonstrating",
-       "pos": [],
-       "meaning": "trình bày, chứng minh"
+       "term": "demonstrate",
+       "pos": [
+        "v"
+       ],
+       "meaning": "trình diễn, chứng minh; trình diễn, demo"
       },
       {
        "term": "throughout",
@@ -5365,7 +5435,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "however",
@@ -5398,7 +5468,9 @@
       },
       {
        "term": "system",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "hệ thống"
       },
       {
@@ -5413,7 +5485,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "transportation",
@@ -5580,6 +5652,13 @@
         "v"
        ],
        "meaning": "kỷ niệm; chúc mừng"
+      },
+      {
+       "term": "seasonal",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "theo mùa"
       },
       {
        "term": "available",

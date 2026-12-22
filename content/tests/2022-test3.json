@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1655,7 +1656,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "quan tâm"
+       "meaning": "quan tâm; cảm thấy quan tâm"
       },
       {
        "term": "temporary",
@@ -1883,7 +1884,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "discuss",
@@ -2012,6 +2013,11 @@
      ],
      "vocab": [
       {
+       "term": "healthy",
+       "pos": [],
+       "meaning": "khoẻ mạnh"
+      },
+      {
        "term": "appointment",
        "pos": [
         "n"
@@ -2056,7 +2062,7 @@
       {
        "term": "inspection",
        "pos": [],
-       "meaning": "kiểm tra"
+       "meaning": "kiểm tra; đợt kiểm tra"
       },
       {
        "term": "previous",
@@ -2256,9 +2262,10 @@
       {
        "term": "control",
        "pos": [
+        "n",
         "v"
        ],
-       "meaning": "kiểm soát"
+       "meaning": "kiểm soát; sự kiểm soát"
       },
       {
        "term": "panel",
@@ -2266,6 +2273,13 @@
         "n"
        ],
        "meaning": "hội đồng"
+      },
+      {
+       "term": "demonstrate",
+       "pos": [
+        "v"
+       ],
+       "meaning": "trình diễn, chứng minh; trình diễn, demo"
       }
      ],
      "audioStart": 1081.79,
@@ -2423,9 +2437,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "discontinue",
@@ -2593,11 +2608,19 @@
        "meaning": "lắp đặt; được lắp đặt"
       },
       {
-       "term": "control",
+       "term": "suppose",
        "pos": [
         "v"
        ],
-       "meaning": "kiểm soát"
+       "meaning": "cho là, giả sử"
+      },
+      {
+       "term": "control",
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "kiểm soát; sự kiểm soát"
       },
       {
        "term": "temperature",
@@ -2618,7 +2641,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       }
      ],
      "audioStart": 1248.32,
@@ -2754,9 +2777,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "production",
@@ -2789,7 +2813,7 @@
       {
        "term": "final",
        "pos": [],
-       "meaning": "cuối cùng"
+       "meaning": "cuối cùng; cuối cùng; trận chung kết"
       },
       {
        "term": "decision",
@@ -2816,6 +2840,7 @@
       {
        "term": "used",
        "pos": [
+        "adj",
         "v"
        ],
        "meaning": "đã sử dụng; quá khứ phân từ, không diễn tả cách thức chủ động"
@@ -2947,6 +2972,13 @@
        "meaning": "thuộc về môi trường"
       },
       {
+       "term": "engineering",
+       "pos": [
+        "n"
+       ],
+       "meaning": "ngành kỹ thuật"
+      },
+      {
        "term": "manage",
        "pos": [
         "v"
@@ -3001,7 +3033,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tài sản"
+       "meaning": "tài sản; tài sản, đất đai"
       },
       {
        "term": "figure",
@@ -3016,13 +3048,6 @@
         "v"
        ],
        "meaning": "xác định"
-      },
-      {
-       "term": "cause",
-       "pos": [
-        "v"
-       ],
-       "meaning": "đã gây ra; gây ra"
       }
      ],
      "audioStart": 1408.77,
@@ -3357,7 +3382,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đặt chỗ; đặt trước, giữ chỗ"
+       "meaning": "đặt chỗ; đặt trước"
       },
       {
        "term": "seat",
@@ -3380,6 +3405,20 @@
         "v"
        ],
        "meaning": "trực tiếp; chỉ đạo"
+      },
+      {
+       "term": "venue",
+       "pos": [
+        "n"
+       ],
+       "meaning": "địa điểm tổ chức; địa điểm (tổ chức sự kiện)"
+      },
+      {
+       "term": "absolutely",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "hoàn toàn, tuyệt đối"
       },
       {
        "term": "arrange",
@@ -3718,6 +3757,14 @@
      ],
      "vocab": [
       {
+       "term": "motivate",
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "thúc đẩy"
+      },
+      {
        "term": "server",
        "pos": [
         "n"
@@ -3769,7 +3816,7 @@
       {
        "term": "forward",
        "pos": [
-        "v"
+        "adv"
        ],
        "meaning": "về phía trước; chuyển tiếp (email)"
       }
@@ -3920,7 +3967,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tiếp thị"
+       "meaning": "tiếp thị; hoạt động tiếp thị"
       },
       {
        "term": "available",
@@ -3934,7 +3981,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đặt chỗ"
+       "meaning": "đặt chỗ; sự đặt chỗ"
       }
      ],
      "audioStart": 1834.18,
@@ -4125,7 +4172,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       }
      ],
      "audioStart": 1948.54,
@@ -4302,7 +4349,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "các món ăn, dịch vụ cung cấp; cung cấp"
+       "meaning": "các món ăn, dịch vụ cung cấp; sản phẩm, dịch vụ cung cấp"
       },
       {
        "term": "guarantee",
@@ -4600,7 +4647,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đại diện"
+       "meaning": "đại diện; người đại diện"
       },
       {
        "term": "last",
@@ -4616,7 +4663,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "vật liệu; tài liệu"
+       "meaning": "vật liệu; vật liệu, tài liệu"
       },
       {
        "term": "official",
@@ -4628,16 +4675,17 @@
       {
        "term": "estimate",
        "pos": [
+        "n",
         "v"
        ],
-       "meaning": "ước tính; báo giá, dự toán (số tiền ước tính để hoàn thành công việc)"
+       "meaning": "ước tính; bản ước tính"
       },
       {
        "term": "include",
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "discuss",
@@ -4652,6 +4700,13 @@
         "adj"
        ],
        "meaning": "thuận tiện; tiện lợi"
+      },
+      {
+       "term": "chance",
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ hội"
       }
      ],
      "audioStart": 2180.29,
@@ -4846,11 +4901,11 @@
        "meaning": "xưởng"
       },
       {
-       "term": "approach",
+       "term": "founder",
        "pos": [
-        "adj"
+        "n"
        ],
-       "meaning": "tiếp cận, phương pháp; đang đến gần"
+       "meaning": "những người sáng lập"
       }
      ],
      "audioStart": 2261.5,
@@ -4990,7 +5045,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tiếp thị"
+       "meaning": "tiếp thị; hoạt động tiếp thị"
       },
       {
        "term": "success",
@@ -5365,7 +5420,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ, dùng chung"
+       "meaning": "chia sẻ; chia sẻ )"
+      },
+      {
+       "term": "professional",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chuyên nghiệp; chuyên gia"
       },
       {
        "term": "development",
@@ -5408,13 +5470,6 @@
         "n"
        ],
        "meaning": "bài thuyết trình"
-      },
-      {
-       "term": "useful",
-       "pos": [
-        "adj"
-       ],
-       "meaning": "hữu ích"
       }
      ],
      "audioStart": 2506.43,
@@ -5780,7 +5835,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "chương trình nghị sự; chương trình"
+       "meaning": "chương trình nghị sự; chương trình họp"
       },
       {
        "term": "setting",
@@ -5794,7 +5849,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "thể hiện; trưng bày"
+       "meaning": "trưng bày, hiển thị; trưng bày"
       },
       {
        "term": "impact",

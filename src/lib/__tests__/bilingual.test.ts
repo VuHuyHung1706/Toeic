@@ -41,5 +41,5 @@ describe("alignBilingual trên toàn bộ dữ liệu", () => {
             expect(pairs[0].newParagraph).toBe(true);
           }
     expect(passages).toBeGreaterThan(2000);
-  });
+  }, 15_000);
 });

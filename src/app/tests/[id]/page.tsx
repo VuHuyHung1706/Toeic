@@ -37,6 +37,7 @@ async function TestDetail({ params }: { params: Promise<{ id: string }> }) {
     part: p.part,
     count: p.groups.reduce((s, g) => s + g.questions.length, 0),
   }));
+  const readingOnly = !!test.availability.readingOnly;
 
   return (
     <main className="mx-auto w-full max-w-6xl px-4 py-10">
@@ -45,18 +46,31 @@ async function TestDetail({ params }: { params: Promise<{ id: string }> }) {
         ETS {test.year} · Test {test.number}
       </h1>
       <p className="mt-1 text-muted">
-        {test.questionCount} câu · {test.durationMinutes} phút · Listening 100 câu, Reading 100 câu
+        {test.questionCount} câu · {test.durationMinutes} phút ·{" "}
+        {readingOnly ? "Phần Reading (Part 5–7)" : "Listening 100 câu, Reading 100 câu"}
       </p>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_1.4fr]">
         <section className="rounded-2xl border border-line bg-surface p-6">
-          <h2 className="text-lg font-semibold">Thi thử full đề</h2>
+          <h2 className="text-lg font-semibold">{readingOnly ? "Thi thử Reading" : "Thi thử full đề"}</h2>
           <ul className="mt-3 space-y-1.5 text-sm text-muted">
-            <li>• 200 câu, đồng hồ 120 phút, tự nộp khi hết giờ</li>
-            <li>• Giao diện giống máy thi TOEIC trên máy tính (IIG)</li>
-            <li>• Listening: audio phát liền một lần, màn hình tự chuyển theo câu đang đọc; hết audio tự sang Reading</li>
-            <li>• Quy đổi điểm ước tính thang 990 sau khi nộp</li>
-            <li>• Bài làm được lưu tự động, tải lại trang không mất</li>
+            {readingOnly ? (
+              <>
+                <li>• 100 câu (Part 5–7), đồng hồ 75 phút, tự nộp khi hết giờ</li>
+                <li>• Giao diện giống máy thi TOEIC trên máy tính (IIG)</li>
+                <li>• Làm tự do, đánh dấu câu để xem lại, chuyển câu bằng phím ← →</li>
+                <li>• Quy đổi điểm Reading ước tính thang 495 sau khi nộp</li>
+                <li>• Bài làm được lưu tự động, tải lại trang không mất</li>
+              </>
+            ) : (
+              <>
+                <li>• 200 câu, đồng hồ 120 phút, tự nộp khi hết giờ</li>
+                <li>• Giao diện giống máy thi TOEIC trên máy tính (IIG)</li>
+                <li>• Listening: audio phát liền một lần, màn hình tự chuyển theo câu đang đọc; hết audio tự sang Reading</li>
+                <li>• Quy đổi điểm ước tính thang 990 sau khi nộp</li>
+                <li>• Bài làm được lưu tự động, tải lại trang không mất</li>
+              </>
+            )}
           </ul>
           <Link
             href={`/tests/${test.id}/exam?mode=full`}
@@ -84,7 +98,7 @@ async function TestDetail({ params }: { params: Promise<{ id: string }> }) {
           <div>
             <div className="font-semibold">Từ vựng của đề này</div>
             <div className="text-sm text-muted">
-              {vocabCount} từ (phần nghe và phần đọc), kèm các dạng khác của từ, học bằng thẻ ghi nhớ
+              {vocabCount} từ ({readingOnly ? "phần đọc" : "phần nghe và phần đọc"}), kèm các dạng khác của từ, học bằng thẻ ghi nhớ
             </div>
           </div>
           <span className="flex shrink-0 items-center gap-1 font-semibold text-primary">

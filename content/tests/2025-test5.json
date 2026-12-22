@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1665,7 +1666,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tín dụng"
+       "meaning": "tín dụng; ghi có, cộng tiền vào"
       },
       {
        "term": "purchase",
@@ -1679,7 +1680,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "figure",
@@ -2015,14 +2016,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "recommend",
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "whenever",
@@ -2059,7 +2060,7 @@
         "adj",
         "prep"
        ],
-       "meaning": "đối diện"
+       "meaning": "đối diện; đối diện, trái ngược"
       },
       {
        "term": "financial",
@@ -2199,7 +2200,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đại diện"
+       "meaning": "đại diện; người đại diện"
       },
       {
        "term": "contract",
@@ -2248,6 +2249,13 @@
         "v"
        ],
        "meaning": "tính phí; khoản phí, khoản tính phí"
+      },
+      {
+       "term": "package",
+       "pos": [
+        "n"
+       ],
+       "meaning": "các gói hàng, gói dịch vụ; kiện hàng"
       },
       {
        "term": "attractive",
@@ -2380,10 +2388,8 @@
      "vocab": [
       {
        "term": "correct",
-       "pos": [
-        "v"
-       ],
-       "meaning": "được sửa chữa"
+       "pos": [],
+       "meaning": "sửa cho đúng"
       },
       {
        "term": "transfer",
@@ -2587,11 +2593,18 @@
        "meaning": "phí; phí, lệ phí"
       },
       {
+       "term": "per",
+       "pos": [
+        "prep"
+       ],
+       "meaning": "mỗi"
+      },
+      {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       }
      ],
      "audioStart": 1240.59,
@@ -2732,7 +2745,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "fund",
@@ -2755,6 +2768,13 @@
         "n"
        ],
        "meaning": "ngân sách"
+      },
+      {
+       "term": "miss",
+       "pos": [
+        "v"
+       ],
+       "meaning": "đã bỏ lỡ"
       }
      ],
      "audioStart": 1318.24,
@@ -2945,7 +2965,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đặt chỗ"
+       "meaning": "đặt chỗ; sự đặt chỗ"
       },
       {
        "term": "cancel",
@@ -3077,6 +3097,11 @@
      ],
      "vocab": [
       {
+       "term": "scene",
+       "pos": [],
+       "meaning": "cảnh )"
+      },
+      {
        "term": "require",
        "pos": [
         "v"
@@ -3101,6 +3126,7 @@
        "term": "fit",
        "pos": [
         "adj",
+        "n",
         "v"
        ],
        "meaning": "vừa vặn"
@@ -3117,7 +3143,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "research",
@@ -3260,6 +3286,13 @@
      ],
      "vocab": [
       {
+       "term": "chance",
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ hội"
+      },
+      {
        "term": "item",
        "pos": [
         "n"
@@ -3272,6 +3305,13 @@
         "n"
        ],
        "meaning": "bảo mật; an ninh, bảo vệ"
+      },
+      {
+       "term": "suppose",
+       "pos": [
+        "v"
+       ],
+       "meaning": "cho là, giả sử"
       },
       {
        "term": "contact",
@@ -3440,6 +3480,20 @@
        "meaning": "quảng cáo"
       },
       {
+       "term": "campaign",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chiến dịch"
+      },
+      {
+       "term": "professional",
+       "pos": [
+        "n"
+       ],
+       "meaning": "chuyên nghiệp; chuyên gia"
+      },
+      {
        "term": "reach",
        "pos": [
         "v"
@@ -3480,20 +3534,6 @@
         "adj"
        ],
        "meaning": "tiềm năng; tiềm năng, có khả năng"
-      },
-      {
-       "term": "finalize",
-       "pos": [
-        "v"
-       ],
-       "meaning": "hoàn thiện; hoàn thành, hoàn thiện"
-      },
-      {
-       "term": "interested",
-       "pos": [
-        "adj"
-       ],
-       "meaning": "quan tâm"
       }
      ],
      "audioStart": 1655.66,
@@ -3627,11 +3667,19 @@
      ],
      "vocab": [
       {
-       "term": "draft",
+       "term": "design",
        "pos": [
+        "n",
         "v"
        ],
-       "meaning": "bản thảo; soạn thảo"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
+      },
+      {
+       "term": "draft",
+       "pos": [
+        "n"
+       ],
+       "meaning": "bản thảo; bản nháp"
       },
       {
        "term": "suggestion",
@@ -3639,6 +3687,13 @@
         "n"
        ],
        "meaning": "gợi ý; sự gợi ý"
+      },
+      {
+       "term": "venue",
+       "pos": [
+        "n"
+       ],
+       "meaning": "địa điểm tổ chức; địa điểm (tổ chức sự kiện)"
       }
      ],
      "audioStart": 1745.01,
@@ -3771,11 +3826,6 @@
       }
      ],
      "vocab": [
-      {
-       "term": "condition",
-       "pos": [],
-       "meaning": "tình trạng"
-      },
       {
        "term": "expect",
        "pos": [
@@ -3949,7 +3999,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "ingredient",
@@ -3980,11 +4030,12 @@
       {
        "term": "final",
        "pos": [],
-       "meaning": "cuối cùng"
+       "meaning": "cuối cùng; cuối cùng; trận chung kết"
       },
       {
        "term": "used",
        "pos": [
+        "adj",
         "v"
        ],
        "meaning": "đã sử dụng; quá khứ phân từ, không diễn tả cách thức chủ động"
@@ -4130,11 +4181,25 @@
      ],
      "vocab": [
       {
+       "term": "center",
+       "pos": [
+        "n"
+       ],
+       "meaning": "trung tâm"
+      },
+      {
        "term": "set",
        "pos": [
         "n"
        ],
        "meaning": "bộ"
+      },
+      {
+       "term": "booth",
+       "pos": [
+        "n"
+       ],
+       "meaning": "gian hàng"
       },
       {
        "term": "attend",
@@ -4482,6 +4547,14 @@
        "meaning": "nhà tài trợ; tài trợ"
       },
       {
+       "term": "alone",
+       "pos": [
+        "adj",
+        "adv"
+       ],
+       "meaning": "một mình"
+      },
+      {
        "term": "essential",
        "pos": [
         "adj"
@@ -4493,7 +4566,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự bổ sung"
+       "meaning": "sự bổ sung; sự thêm vào"
       },
       {
        "term": "donate",
@@ -4835,9 +4908,23 @@
        "meaning": "thiết bị"
       },
       {
+       "term": "command",
+       "pos": [
+        "n"
+       ],
+       "meaning": "mệnh lệnh"
+      },
+      {
        "term": "feature",
        "pos": [],
        "meaning": "giới thiệu; đặc điểm, tính năng"
+      },
+      {
+       "term": "reaction",
+       "pos": [
+        "n"
+       ],
+       "meaning": "phản ứng"
       },
       {
        "term": "propose",
@@ -4865,7 +4952,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "liên quan"
+       "meaning": "liên quan; bao gồm, đòi hỏi"
       },
       {
        "term": "device",
@@ -4887,13 +4974,6 @@
         "adj"
        ],
        "meaning": "tiếp cận, phương pháp; đang đến gần"
-      },
-      {
-       "term": "directly",
-       "pos": [
-        "adv"
-       ],
-       "meaning": "trực tiếp, ngay lập tức; trực tiếp"
       }
      ],
      "audioStart": 2348.75,
@@ -5048,7 +5128,7 @@
         "n",
         "prep"
        ],
-       "meaning": "mặc dù"
+       "meaning": "mặc dù; bất chấp, mặc dù"
       },
       {
        "term": "effort",
@@ -5060,16 +5140,17 @@
       {
        "term": "struggle",
        "pos": [
+        "n",
         "v"
        ],
-       "meaning": "gặp khó khăn"
+       "meaning": "gặp khó khăn; sự vật lộn, đấu tranh"
       },
       {
        "term": "nearby",
        "pos": [
         "adj"
        ],
-       "meaning": "gần đó"
+       "meaning": "gần đó; ở gần"
       },
       {
        "term": "initial",
@@ -5104,7 +5185,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "bị thu hút"
+       "meaning": "thu hút"
       }
      ],
      "audioStart": 2433.3,
@@ -5600,7 +5681,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự mở rộng"
+       "meaning": "sự mở rộng; sự gia hạn"
       },
       {
        "term": "digital",
@@ -5649,7 +5730,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tín dụng"
+       "meaning": "tín dụng; ghi có, cộng tiền vào"
       },
       {
        "term": "transfer",

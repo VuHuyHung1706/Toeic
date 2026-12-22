@@ -42,7 +42,7 @@ export default function ProgressDashboard() {
   }, [attempts, reviews, dictation, vocabLog, today]);
   const prediction = useMemo(() => predictScore(attempts, today), [attempts, today]);
 
-  const fulls = attempts.filter((a) => a.mode === "full").slice().reverse();
+  const fulls = attempts.filter((a) => a.mode === "full" && a.totalScore != null).slice().reverse();
 
   return (
     <div className="space-y-6">

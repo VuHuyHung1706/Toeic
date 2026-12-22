@@ -551,16 +551,22 @@ def build_test(data_root: Path, test_dir: Path, report: Report) -> dict:
     media = MediaResolver(data_root, test_dir, slug, test_id, report)
     embedded_dirs: dict[str, dict[str, str]] = {}  # dòng hướng dẫn Part 7 chép sẵn trong bài đọc (CSV)
 
-    full_audio = media._find_local("audio", f"{year}-{slug}.mp3")
+    has_listening_csv = any((test_dir / "csv" / f"{slug}-part{p}.csv").exists() for p in range(1, 5))
+    has_reading_csv = all((test_dir / "csv" / f"{slug}-part{p}.csv").exists() for p in range(5, 8))
+    reading_only = (not has_listening_csv) and has_reading_csv
+    active_parts = range(5, 8) if reading_only else range(1, 8)
+
+    full_audio = None if reading_only else media._find_local("audio", f"{year}-{slug}.mp3")
     if full_audio:
         full_audio_ref = {"src": media._rel(full_audio)}
     else:
         full_audio_ref = None
-        report.add("error", test_id, "audio", f"Thiếu audio full đề {year}-{slug}.mp3")
+        if not reading_only:
+            report.add("error", test_id, "audio", f"Thiếu audio full đề {year}-{slug}.mp3")
 
     parts_out = []
     seen_numbers: dict[int, str] = {}
-    for part in range(1, 8):
+    for part in active_parts:
         csv_path = test_dir / "csv" / f"{slug}-part{part}.csv"
         if not csv_path.exists():
             report.add("error", test_id, csv_path.name, "Thiếu file CSV")
@@ -778,8 +784,9 @@ def build_test(data_root: Path, test_dir: Path, report: Report) -> dict:
         parts_out.append({"part": part, "groups": groups})
 
     total = sum(len(g["questions"]) for p in parts_out for g in p["groups"])
-    if total != 200:
-        report.add("error", test_id, "test", f"Tổng số câu = {total} (cần 200)")
+    expected_total = 100 if reading_only else 200
+    if total != expected_total:
+        report.add("error", test_id, "test", f"Tổng số câu = {total} (cần {expected_total})")
 
     listening_groups = [g for p in parts_out if p["part"] in LISTENING_PARTS for g in p["groups"]]
     audio_missing = sum(1 for g in listening_groups if not (g["audio"] and g["audio"].get("src")))
@@ -795,12 +802,13 @@ def build_test(data_root: Path, test_dir: Path, report: Report) -> dict:
         "collection": year,
         "number": num,
         "title": f"{year} – Test {num}",
-        "durationMinutes": 120,
+        "durationMinutes": 75 if reading_only else 120,
         "questionCount": total,
         "fullAudio": full_audio_ref,
         "availability": {
-            "fullTest": full_audio_ref is not None and total == 200,
-            "practiceListening": audio_missing == 0,
+            "fullTest": (total == 100) if reading_only else (full_audio_ref is not None and total == 200),
+            "readingOnly": reading_only,
+            "practiceListening": (not reading_only) and audio_missing == 0,
             "listeningGroupsMissingAudio": audio_missing,
             "imagesMissing": image_missing,
         },
@@ -829,7 +837,7 @@ def write_report(path: Path, tests: list[dict], report: Report) -> None:
         c = report.count(t["id"])
         a = t["availability"]
         lines.append(
-            f"| {t['id']} | {t['questionCount']} | {'✅' if t['fullAudio'] else '❌'} | "
+            f"| {t['id']} | {t['questionCount']} | {'—' if t['availability'].get('readingOnly') else '✅' if t['fullAudio'] else '❌'} | "
             f"{a['listeningGroupsMissingAudio']} | {a['imagesMissing']} | {c['error']} | {c['warn']} | {c['fixed']} |"
         )
 

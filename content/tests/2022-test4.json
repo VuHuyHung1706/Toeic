@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -1629,7 +1630,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "promotional",
@@ -1671,7 +1672,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       }
      ],
      "audioStart": 827.2,
@@ -1830,6 +1831,13 @@
         "v"
        ],
        "meaning": "định vị; vị trí (công việc)"
+      },
+      {
+       "term": "wonderful",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "tuyệt vời"
       }
      ],
      "audioStart": 901.31,
@@ -2002,7 +2010,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "setting",
@@ -2016,7 +2024,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       }
      ],
      "audioStart": 980.16,
@@ -2146,7 +2154,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù"
+       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
       },
       {
        "term": "last",
@@ -2156,6 +2164,13 @@
         "v"
        ],
        "meaning": "kéo dài; cuối cùng"
+      },
+      {
+       "term": "protector",
+       "pos": [
+        "n"
+       ],
+       "meaning": "người bảo vệ, vật bảo vệ"
       }
      ],
      "audioStart": 1064.26,
@@ -2283,9 +2298,10 @@
       {
        "term": "review",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "cuộc đánh giá; xem xét, đánh giá"
+       "meaning": "cuộc đánh giá; xem lại, xem xét"
       },
       {
        "term": "resume",
@@ -2513,7 +2529,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "rõ ràng là; rõ ràng là, có vẻ như"
+       "meaning": "rõ ràng là; dường như, nghe nói là"
       },
       {
        "term": "promote",
@@ -2541,7 +2557,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bài báo; bài viết"
+       "meaning": "bài báo; món đồ"
       },
       {
        "term": "recently",
@@ -2690,9 +2706,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "conference",
@@ -2736,6 +2753,13 @@
         "v"
        ],
        "meaning": "bị hạn chế"
+      },
+      {
+       "term": "challenging",
+       "pos": [
+        "adj"
+       ],
+       "meaning": "đầy thử thách; khó khăn, thách thức"
       },
       {
        "term": "assistant",
@@ -2875,6 +2899,13 @@
      ],
      "vocab": [
       {
+       "term": "center",
+       "pos": [
+        "n"
+       ],
+       "meaning": "trung tâm"
+      },
+      {
        "term": "organization",
        "pos": [
         "n"
@@ -2886,14 +2917,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "đặt chỗ; đặt trước, giữ chỗ"
+       "meaning": "đặt chỗ; đặt trước"
       },
       {
        "term": "advance",
        "pos": [
-        "v"
+        "n"
        ],
-       "meaning": "đang tiến bộ"
+       "meaning": "những tiến bộ; tiến bộ; khoản ứng trước"
       },
       {
        "term": "message",
@@ -3047,6 +3078,11 @@
       }
      ],
      "vocab": [
+      {
+       "term": "reception",
+       "pos": [],
+       "meaning": "tiệc chiêu đãi"
+      },
       {
        "term": "install",
        "pos": [
@@ -3222,9 +3258,10 @@
       {
        "term": "select",
        "pos": [
+        "adj",
         "v"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; chọn; chọn lọc"
       },
       {
        "term": "division",
@@ -3280,7 +3317,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự xem xét"
+       "meaning": "sự xem xét; sự cân nhắc"
       },
       {
        "term": "indicate",
@@ -3440,7 +3477,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
       },
       {
        "term": "instruction",
@@ -3904,9 +3941,7 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [
-        "n"
-       ],
+       "pos": [],
        "meaning": "cư dân"
       },
       {
@@ -3914,7 +3949,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tài sản"
+       "meaning": "tài sản; tài sản, đất đai"
       },
       {
        "term": "repair",
@@ -3933,9 +3968,10 @@
       {
        "term": "estimate",
        "pos": [
+        "n",
         "v"
        ],
-       "meaning": "ước tính; báo giá, dự toán (số tiền ước tính để hoàn thành công việc)"
+       "meaning": "ước tính; bản ước tính"
       },
       {
        "term": "regular",
@@ -3963,7 +3999,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "periodically",
@@ -4116,7 +4152,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thông báo"
+       "meaning": "thông báo; sự thông báo"
       },
       {
        "term": "last",
@@ -4332,9 +4368,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "comfortable",
@@ -4528,7 +4565,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "háo hức"
+       "meaning": "háo hức; háo hức, rất muốn"
       },
       {
        "term": "paperwork",
@@ -4703,7 +4740,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "vật liệu; tài liệu"
+       "meaning": "vật liệu; vật liệu, tài liệu"
       }
      ],
      "audioStart": 2265.02,
@@ -4855,6 +4892,11 @@
         "v"
        ],
        "meaning": "dự định; có ý định"
+      },
+      {
+       "term": "interactive",
+       "pos": [],
+       "meaning": "có tính tương tác"
       },
       {
        "term": "schedule",
@@ -5019,9 +5061,10 @@
       {
        "term": "design",
        "pos": [
-        "n"
+        "n",
+        "v"
        ],
-       "meaning": "thiết kế; thiết kế (trong ngữ cảnh này là hình ảnh thiết kế)"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
       },
       {
        "term": "reporter",
@@ -5057,7 +5100,7 @@
         "n",
         "v"
        ],
-       "meaning": "hỗ trợ"
+       "meaning": "hỗ trợ; độ nâng đỡ"
       },
       {
        "term": "discuss",
@@ -5072,11 +5115,12 @@
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
-       "term": "concerned",
+       "term": "concern",
        "pos": [
-        "adj"
+        "n",
+        "v"
        ],
-       "meaning": "lo lắng; quan tâm"
+       "meaning": "mối lo ngại; làm lo lắng; lo lắng"
       },
       {
        "term": "affect",
@@ -5234,21 +5278,21 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự cải tạo; tu sửa, cải tạo"
+       "meaning": "việc cải tạo; tu sửa, cải tạo"
       },
       {
        "term": "addition",
        "pos": [
         "n"
        ],
-       "meaning": "sự bổ sung"
+       "meaning": "sự bổ sung; sự thêm vào"
       },
       {
        "term": "include",
        "pos": [
         "v"
        ],
-       "meaning": "bao gồm"
+       "meaning": "bao gồm; gồm có, bao gồm"
       },
       {
        "term": "construction",
@@ -5411,7 +5455,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bán hàng"
+       "meaning": "bán hàng; việc bán"
       },
       {
        "term": "supply",
@@ -5441,6 +5485,13 @@
         "v"
        ],
        "meaning": "định vị; tọa lạc, ở"
+      },
+      {
+       "term": "exit",
+       "pos": [
+        "n"
+       ],
+       "meaning": "lối ra; các lối ra"
       },
       {
        "term": "item",
@@ -5590,6 +5641,20 @@
      ],
      "vocab": [
       {
+       "term": "center",
+       "pos": [
+        "n"
+       ],
+       "meaning": "trung tâm"
+      },
+      {
+       "term": "technique",
+       "pos": [
+        "n"
+       ],
+       "meaning": "kỹ thuật; kỹ thuật, phương pháp"
+      },
+      {
        "term": "collect",
        "pos": [
         "v"
@@ -5598,10 +5663,8 @@
       },
       {
        "term": "paint",
-       "pos": [
-        "n"
-       ],
-       "meaning": "sơn, màu sắc"
+       "pos": [],
+       "meaning": "sơn"
       },
       {
        "term": "remind",
@@ -5622,7 +5685,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
+      },
+      {
+       "term": "mystery",
+       "pos": [
+        "n"
+       ],
+       "meaning": "điều bí ẩn"
       },
       {
        "term": "author",

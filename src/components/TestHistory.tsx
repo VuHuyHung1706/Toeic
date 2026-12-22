@@ -6,7 +6,8 @@ import { formatDuration } from "@/lib/toeic";
 import type { Attempt } from "@/lib/types";
 
 export function attemptLabel(a: Attempt) {
-  return a.mode === "full" ? "Thi thử" : `Luyện Part ${a.parts.join(", ")}`;
+  if (a.mode === "full") return a.totalScore == null && a.readingScore != null ? "Thi thử Reading" : "Thi thử";
+  return `Luyện Part ${a.parts.join(", ")}`;
 }
 
 export function AttemptRow({ a, showTest = false }: { a: Attempt; showTest?: boolean }) {
@@ -21,7 +22,11 @@ export function AttemptRow({ a, showTest = false }: { a: Attempt; showTest?: boo
       <span className="flex-1 text-sm">{attemptLabel(a)}</span>
       <span className="text-sm text-muted">{formatDuration(a.durationSec)}</span>
       <span className="w-28 text-right font-semibold">
-        {a.mode === "full" ? `${a.totalScore} / 990` : `${a.correct}/${a.total} (${pct}%)`}
+        {a.mode === "full" && a.totalScore != null
+          ? `${a.totalScore} / 990`
+          : a.mode === "full" && a.readingScore != null
+            ? `${a.readingScore} / 495`
+            : `${a.correct}/${a.total} (${pct}%)`}
       </span>
     </Link>
   );

@@ -7,7 +7,7 @@ import { TextSkeleton } from "@/components/Skeleton";
 export const metadata: Metadata = { title: "Luyện nghe chép chính tả" };
 
 export default async function ListeningPage() {
-  const tests = await getTestIndex();
+  const tests = (await getTestIndex()).filter((t) => t.availability.practiceListening);
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-10">
       <h1 className="text-3xl font-bold">Luyện nghe chép chính tả</h1>

@@ -91,7 +91,10 @@ function TestCard({
     >
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
-          <div className="text-xs font-semibold tracking-wide text-muted uppercase">ETS {t.year}</div>
+          <div className="text-xs font-semibold tracking-wide text-muted uppercase">
+            ETS {t.year}
+            {t.availability.readingOnly && <span className="ml-1.5 text-primary">· Reading</span>}
+          </div>
           <Link href={`/tests/${t.id}`} className="text-xl leading-tight font-bold hover:text-primary">
             Test {t.number}
           </Link>
@@ -103,6 +106,11 @@ function TestCard({
           <span className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums ${scoreTone(lastFull.totalScore)}`} title="Điểm thi thử gần nhất">
             {lastFull.totalScore}
             <span className="font-medium opacity-70"> / 990</span>
+          </span>
+        ) : lastFull?.readingScore != null ? (
+          <span className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums ${scoreTone(lastFull.readingScore * 2)}`} title="Điểm thi thử Reading gần nhất">
+            {lastFull.readingScore}
+            <span className="font-medium opacity-70"> / 495</span>
           </span>
         ) : attempts.length ? (
           <span className="shrink-0 rounded-full bg-primary-soft px-2.5 py-1 text-xs font-semibold text-primary">Đang luyện</span>

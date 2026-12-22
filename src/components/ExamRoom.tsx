@@ -20,13 +20,12 @@ import SmoothWidth from "./SmoothWidth";
 import BackLink from "./BackLink";
 import UiIcon from "./UiIcon";
 
-const ALL_PARTS: PartNo[] = [1, 2, 3, 4, 5, 6, 7];
-
 export default function ExamRoom({ test }: { test: TestData }) {
   const sp = useSearchParams();
   const mode: ExamMode = sp.get("mode") === "practice" ? "practice" : "full";
-  const parts = mode === "full" ? ALL_PARTS : parsePartsParam(sp.get("parts"));
-  const effectiveParts = parts.length ? parts : ALL_PARTS;
+  const testParts = test.parts.map((p) => p.part);
+  const parts = mode === "full" ? testParts : parsePartsParam(sp.get("parts")).filter((p) => testParts.includes(p));
+  const effectiveParts = parts.length ? parts : testParts;
   const timeLimitSec = mode === "full" ? test.durationMinutes * 60 : Math.max(0, Number(sp.get("time") ?? 0)) * 60;
   const instant = mode === "practice" && sp.get("instant") !== "0";
 
@@ -264,7 +263,8 @@ function ExamSession({
   const group = groups[groupIndex];
   const practiceAudio = mode === "practice" && !!group && group.part <= 4;
   const showScriptNow = !!group && instant && group.questionNumbers.every((n) => answers[n]);
-  const title = mode === "full" ? "Thi thử" : `Luyện tập · Part ${parts.join(", ")}`;
+  const title =
+    mode === "full" ? (listening.length ? "Thi thử" : "Thi thử Reading") : `Luyện tập · Part ${parts.join(", ")}`;
 
   // ---------------- giao diện ----------------
   // Thẻ <audio> đặt cố định ở cùng vị trí trong cây để không bị unmount khi chuyển từ màn giới thiệu sang làm bài
@@ -307,12 +307,20 @@ function ExamSession({
           <h1 className="mt-1 text-2xl font-bold">{test.title}</h1>
           <ul className="mt-4 space-y-1.5 text-sm text-muted">
             <li>• {total} câu{timeLimitSec ? ` · ${Math.round(timeLimitSec / 60)} phút, hết giờ tự nộp bài` : " · không giới hạn thời gian"}</li>
-            {mode === "full" && <li>• Giao diện giống máy thi TOEIC trên máy tính. Hãy đeo tai nghe.</li>}
-            {mode === "full" && synced && (
+            {mode === "full" && listening.length > 0 && <li>• Giao diện giống máy thi TOEIC trên máy tính. Hãy đeo tai nghe.</li>}
+            {mode === "full" && listening.length > 0 && synced && (
               <li>• Listening: audio phát liền một lần (~45 phút), màn hình tự chuyển theo câu đang đọc, không quay lại được.</li>
             )}
-            {mode === "full" && !synced && <li>• Listening: audio phát liền một lần, bạn tự chuyển câu.</li>}
-            {mode === "full" && <li>• Hết phần nghe tự sang Reading: làm tự do, đánh dấu câu để xem lại, dùng phím ← →.</li>}
+            {mode === "full" && listening.length > 0 && !synced && <li>• Listening: audio phát liền một lần, bạn tự chuyển câu.</li>}
+            {mode === "full" && listening.length > 0 && (
+              <li>• Hết phần nghe tự sang Reading: làm tự do, đánh dấu câu để xem lại, dùng phím ← →.</li>
+            )}
+            {mode === "full" && listening.length === 0 && (
+              <>
+                <li>• Giao diện giống máy thi TOEIC trên máy tính (IIG).</li>
+                <li>• Phần Reading (Part 5–7): làm tự do, đánh dấu câu để xem lại, dùng phím ← →.</li>
+              </>
+            )}
             {mode !== "full" && <li>• Dùng phím ← → để chuyển nhóm câu.</li>}
             <li>• Bài làm được tự động lưu.</li>
           </ul>

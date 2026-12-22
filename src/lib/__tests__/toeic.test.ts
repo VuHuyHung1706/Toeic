@@ -56,6 +56,25 @@ describe("gradeAttempt", () => {
     expect(Object.keys(a.byPart)).toEqual(["5"]);
   });
 
+  it("đề chỉ có Reading (2027): chỉ quy đổi điểm Reading / 495, không gán listeningScore hay totalScore", () => {
+    const rTest = loadTest("2027-test1");
+    const a = gradeAttempt({
+      test: rTest,
+      mode: "full",
+      parts: [5, 6, 7],
+      answers: answersFor(rTest, (_, ans) => ans),
+      startedAt: 0,
+      durationSec: 4500,
+    });
+    expect(a.total).toBe(100);
+    expect(a.correct).toBe(100);
+    expect(a.readingCorrect).toBe(100);
+    expect(a.listeningCorrect).toBe(0);
+    expect(a.readingScore).toBe(495);
+    expect(a.listeningScore).toBeUndefined();
+    expect(a.totalScore).toBeUndefined();
+  });
+
   it("groupsForParts giữ đúng thứ tự và số câu", () => {
     const g = groupsForParts(test, [3, 1]);
     expect(g[0].part).toBe(1);

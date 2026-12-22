@@ -92,9 +92,11 @@ export default function CbtRoom(p: CbtProps) {
   }, []);
 
   const sectionLabel = section === "listening" ? "Listening" : "Reading";
+  const lastNumber = groups[groups.length - 1]?.questionNumbers.at(-1) ?? p.total;
+  const hasListening = groups.some((g) => g.part <= 4);
   const title = directionsPart
     ? `Listening: Part ${directionsPart} Directions`
-    : `${sectionLabel}: Questions ${range(group)} of ${p.total}`;
+    : `${sectionLabel}: Questions ${range(group)} of ${lastNumber}`;
   const groupFlagged = group.questionNumbers.some((n) => p.flagged.has(n));
   const showBottom = !p.locked || section === "reading";
 
@@ -118,34 +120,36 @@ export default function CbtRoom(p: CbtProps) {
           {title}
         </h1>
         <div className="ml-auto flex items-center gap-2 sm:ml-0">
-          <div className="relative">
-            <button
-              onClick={() => setSoundOpen((o) => !o)}
-              aria-label="Âm lượng"
-              className="grid size-9 place-items-center rounded-md bg-[#3b8fe5] hover:brightness-110"
-            >
-              <svg viewBox="0 0 24 24" className="size-5" fill="currentColor" aria-hidden>
-                <path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" />
-              </svg>
-            </button>
-            {soundOpen && <div className="fixed inset-0 z-[5]" onClick={() => setSoundOpen(false)} aria-hidden />}
-            {soundOpen && (
-              <div className="absolute top-11 right-0 z-10 w-48 rounded-lg bg-white p-3 text-sm text-[#1d2433] shadow-lg">
-                <label className="block">
-                  Âm lượng
-                  <input
-                    type="range"
-                    min={0}
-                    max={1}
-                    step={0.05}
-                    value={p.volume}
-                    onChange={(e) => p.onVolume(Number(e.target.value))}
-                    className="mt-1 w-full"
-                  />
-                </label>
-              </div>
-            )}
-          </div>
+          {hasListening && (
+            <div className="relative">
+              <button
+                onClick={() => setSoundOpen((o) => !o)}
+                aria-label="Âm lượng"
+                className="grid size-9 place-items-center rounded-md bg-[#3b8fe5] hover:brightness-110"
+              >
+                <svg viewBox="0 0 24 24" className="size-5" fill="currentColor" aria-hidden>
+                  <path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" />
+                </svg>
+              </button>
+              {soundOpen && <div className="fixed inset-0 z-[5]" onClick={() => setSoundOpen(false)} aria-hidden />}
+              {soundOpen && (
+                <div className="absolute top-11 right-0 z-10 w-48 rounded-lg bg-white p-3 text-sm text-[#1d2433] shadow-lg">
+                  <label className="block">
+                    Âm lượng
+                    <input
+                      type="range"
+                      min={0}
+                      max={1}
+                      step={0.05}
+                      value={p.volume}
+                      onChange={(e) => p.onVolume(Number(e.target.value))}
+                      className="mt-1 w-full"
+                    />
+                  </label>
+                </div>
+              )}
+            </div>
+          )}
           {p.audioBlocked && section === "listening" && (
             <button onClick={p.onPlayAudio} className="rounded-md bg-warn px-2.5 py-1.5 text-sm font-semibold text-white">
               ▶ Phát audio

@@ -11,6 +11,7 @@
  },
  "availability": {
   "fullTest": true,
+  "readingOnly": false,
   "practiceListening": true,
   "listeningGroupsMissingAudio": 0,
   "imagesMissing": 0
@@ -4559,6 +4560,13 @@
      ],
      "vocab": [
       {
+       "term": "booth",
+       "pos": [
+        "n"
+       ],
+       "meaning": "gian hàng"
+      },
+      {
        "term": "manufacturing",
        "pos": [
         "adj",
@@ -4576,6 +4584,13 @@
        "meaning": "vật trưng bày; trưng bày; trưng bày"
       },
       {
+       "term": "demonstration",
+       "pos": [
+        "n"
+       ],
+       "meaning": "buổi trình diễn cách làm; buổi trình diễn, phần làm mẫu"
+      },
+      {
        "term": "sales",
        "pos": [
         "n"
@@ -4587,7 +4602,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đại diện"
+       "meaning": "đại diện; người đại diện"
       },
       {
        "term": "delight",
@@ -4605,6 +4620,7 @@
        "term": "fit",
        "pos": [
         "adj",
+        "n",
         "v"
        ],
        "meaning": "vừa vặn"
@@ -4621,7 +4637,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "các món ăn, dịch vụ cung cấp; cung cấp"
+       "meaning": "các món ăn, dịch vụ cung cấp; sản phẩm, dịch vụ cung cấp"
       },
       {
        "term": "discount",
@@ -4630,20 +4646,6 @@
         "v"
        ],
        "meaning": "giảm giá"
-      },
-      {
-       "term": "order",
-       "pos": [
-        "n"
-       ],
-       "meaning": "đơn đặt hàng; đặt hàng"
-      },
-      {
-       "term": "attend",
-       "pos": [
-        "v"
-       ],
-       "meaning": "tham dự"
       }
      ],
      "audioStart": 1780.92,
@@ -4771,11 +4773,20 @@
        "meaning": "phòng ban, bộ phận; bộ phận"
       },
       {
-       "term": "control",
+       "term": "design",
        "pos": [
+        "n",
         "v"
        ],
-       "meaning": "kiểm soát"
+       "meaning": "thiết kế; thiết kế; bản thiết kế"
+      },
+      {
+       "term": "control",
+       "pos": [
+        "n",
+        "v"
+       ],
+       "meaning": "kiểm soát; sự kiểm soát"
       },
       {
        "term": "produce",
@@ -4794,14 +4805,9 @@
       {
        "term": "forward",
        "pos": [
-        "v"
+        "adv"
        ],
        "meaning": "về phía trước; chuyển tiếp (email)"
-      },
-      {
-       "term": "communicate",
-       "pos": [],
-       "meaning": "giao tiếp"
       }
      ],
      "audioStart": 1863.97,
@@ -5009,7 +5015,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự cải tạo; tu sửa, cải tạo"
+       "meaning": "việc cải tạo; tu sửa, cải tạo"
       },
       {
        "term": "issue",
@@ -5182,9 +5188,10 @@
       {
        "term": "individual",
        "pos": [
+        "adj",
         "n"
        ],
-       "meaning": "cá nhân"
+       "meaning": "cá nhân; riêng lẻ; cá nhân"
       },
       {
        "term": "impress",
@@ -5224,18 +5231,18 @@
        "meaning": "tuy nhiên; phó từ: tuy nhiên"
       },
       {
+       "term": "rating",
+       "pos": [
+        "n"
+       ],
+       "meaning": "điểm đánh giá, xếp hạng; xếp hạng"
+      },
+      {
        "term": "marketing",
        "pos": [
         "n"
        ],
-       "meaning": "tiếp thị"
-      },
-      {
-       "term": "supervisor",
-       "pos": [
-        "n"
-       ],
-       "meaning": "người giám sát"
+       "meaning": "tiếp thị; hoạt động tiếp thị"
       }
      ],
      "audioStart": 2112.18,
@@ -5328,18 +5335,25 @@
        "meaning": "bất thường"
       },
       {
+       "term": "ahead",
+       "pos": [
+        "adv"
+       ],
+       "meaning": "trước, sớm hơn; ở phía trước, trước"
+      },
+      {
        "term": "addition",
        "pos": [
         "n"
        ],
-       "meaning": "sự bổ sung"
+       "meaning": "sự bổ sung; sự thêm vào"
       },
       {
        "term": "reservation",
        "pos": [
         "n"
        ],
-       "meaning": "đặt chỗ"
+       "meaning": "đặt chỗ; sự đặt chỗ"
       },
       {
        "term": "set",
@@ -5353,14 +5367,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "kho, sự lưu trữ"
+       "meaning": "kho, sự lưu trữ; sự lưu trữ, chỗ chứa"
       },
       {
        "term": "usual",
        "pos": [
         "adj"
        ],
-       "meaning": "thông thường"
+       "meaning": "thông thường; thường lệ"
       },
       {
        "term": "promote",
@@ -5389,13 +5403,6 @@
         "n"
        ],
        "meaning": "mặt hàng, sản phẩm; vật phẩm"
-      },
-      {
-       "term": "management",
-       "pos": [
-        "n"
-       ],
-       "meaning": "quản lý; ban quản lý"
       }
      ],
      "audioStart": 2195.91,
@@ -5531,9 +5538,11 @@
       {
        "term": "leading",
        "pos": [
-        "adj"
+        "adj",
+        "n",
+        "v"
        ],
-       "meaning": "hàng đầu"
+       "meaning": "hàng đầu; dẫn dắt"
       },
       {
        "term": "expert",
@@ -5677,7 +5686,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đơn đặt hàng; đặt hàng"
+       "meaning": "đặt mua; đơn hàng, thứ tự"
       },
       {
        "term": "originally",
@@ -5728,6 +5737,11 @@
         "n"
        ],
        "meaning": "mặt hàng, sản phẩm; vật phẩm"
+      },
+      {
+       "term": "printing",
+       "pos": [],
+       "meaning": "việc in"
       }
      ],
      "audioStart": 2373.56,
@@ -5900,7 +5914,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đề xuất; đề nghị"
+       "meaning": "đề xuất; giới thiệu, đề xuất"
       },
       {
        "term": "studio",
