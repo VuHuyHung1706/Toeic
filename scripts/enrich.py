@@ -362,6 +362,11 @@ def _valid_loose(m: str, word: str) -> bool:
     return bool(m) and len(m) <= 60 and not NOT_MEANING_RE.search(m) and m.lower() != word.lower()
 
 
+# ghi chú ngữ pháp lồng trong ngoặc nghĩa — bỏ đi; ngoặc khác ("vào (ngày)") giữ lại
+NESTED_NOTE_RE = re.compile(r"chủ ngữ|tân ngữ|số ít|số nhiều|đứng (?:trước|sau)|quá khứ|hiện tại|tương lai|đại từ|danh từ|"
+                            r"động từ|tính từ|trạng từ|mốc|bất định|phản thân|bị động|chủ động", re.I)
+
+
 def parse_option_line(line: str, options: dict, relaxed: bool = False) -> tuple[str, list[str], str] | None:
     """Trả về (chữ cái, loại từ, nghĩa tiếng Việt) nếu dòng là phần giải nghĩa một phương án."""
     m = OPTION_LINE_RE.match(line)
@@ -371,6 +376,8 @@ def parse_option_line(line: str, options: dict, relaxed: bool = False) -> tuple[
     word = (options.get(letter) or "").strip()
     if not word or len(word.split()) > 3:
         return None
+    if re.match(r"^\([^()]{1,120}\)\s*:\s*\S", rest.strip()):
+        return None  # "Đáp án D (Chương trình nghị sự): Sai: bẫy…" (2027): bản dịch trong ngoặc + lập luận → sentence_gloss
     rest = rest.strip().strip("\"'“”")
     low = rest.lower()
     if low.startswith(word.lower()):
@@ -379,6 +386,12 @@ def parse_option_line(line: str, options: dict, relaxed: bool = False) -> tuple[
         meaning = ""
         quoted = re.search(r"nghĩa(?: là)?\s*[\"“']([^\"”']{1,40})[\"”']", after)
         after0 = re.sub(r"^[:\-–—=]\s*", "", after)
+        nested = re.fullmatch(r"\(((?:[^()]|\([^()]*\))*\([^()]*\)(?:[^()]|\([^()]*\))*)\)", after0)
+        if nested:  # "They (Họ (chủ ngữ))", "on (giới từ: vào (ngày); trên)" (2027): ngoặc lồng trong ngoặc nghĩa
+            def _inner(m: re.Match) -> str:
+                pos.extend(_pos_of(m.group(1)))
+                return "" if NESTED_NOTE_RE.search(m.group(1)) else f"⟨{m.group(1)}⟩"  # ⟨⟩: tạm thay ngoặc giữ lại
+            after0 = "(" + re.sub(r"\s+([,;)])", r"\1", PAREN_RE.sub(_inner, nested.group(1))).strip() + ")"
         # chỉ xét các ngoặc đứng ngay sau từ, không lấy ngoặc nằm trong câu bình luận phía sau
         lead = re.match(r"^((?:\([^()]*\)\s*)+)", after0)
         tail_text = after0
@@ -404,7 +417,7 @@ def parse_option_line(line: str, options: dict, relaxed: bool = False) -> tuple[
         if not meaning:
             first = re.split(r"\s+[-–—]\s+", re.sub(r"^[:\-–—=]\s*", "", tail_text.strip()), maxsplit=1)[0]
             meaning = PAREN_RE.sub("", first).strip()
-        meaning = _clean_meaning(meaning)
+        meaning = _clean_meaning(meaning).replace("⟨", "(").replace("⟩", ")")
     else:
         # nghĩa tiếng Việt đứng trước, loại từ trong ngoặc
         pos = []
@@ -468,6 +481,9 @@ def sentence_gloss(line: str, options: dict) -> tuple[str, str, bool] | None:
     if not opt:
         return None
     c = content.strip()
+    q0 = re.match(r"^[\"“]([^\"”]{2,200})[\"”]", c)
+    if q0 and not VI_CHARS_RE.search(q0.group(1)) and not _similar(q0.group(1), opt):
+        return None  # 'Đáp án (A): "the addition of …" (…)' — dòng paraphrase trích đáp án, không phải bản dịch
     lead = re.match(r"^\(([^()]{1,120})\)\s*[:\-–]\s*\S", c)
     if prefix and not sep.strip() and not lead:
         return None  # "Đáp án C gián tiếp trả lời…": câu nhận xét, không phải bản dịch
@@ -584,13 +600,33 @@ def question_line_vi(line: str, question: str) -> tuple[str, bool] | None:
     return vi, residual == ""
 
 
+REASONING_HEADER_RE = re.compile(r"^\s*\*\*(?:Loại(?: trừ)?|Paraphrase|\d\.\s*Phân tích[^*]*?)\s*:?\s*\*\*\s*$")
+
+
+def reasoning_lines(lines: list[str]) -> set[int]:
+    """Chỉ số các dòng trong mục "**Loại trừ:**", "**Paraphrase:**", "**2. Phân tích …**" (2027): "(B) Thông báo không
+    nêu …", 'Đáp án (A): "…" (…)' là lập luận / trích dẫn — giữ trong giải thích, không lấy làm nghĩa phương án."""
+    out: set[int] = set()
+    inside = False
+    for i, line in enumerate(lines):
+        if re.match(r"^\s*\*\*[^*]+\*\*\s*$", line) or QUESTION_LINE_RE.match(line):
+            inside = bool(REASONING_HEADER_RE.match(line))
+        elif inside:
+            out.add(i)
+    return out
+
+
 def apply_option_notes(q: dict) -> None:
     """Nghĩa (+ loại từ nếu là từ/cụm ngắn) của từng phương án → q["optionNotes"];
     bỏ khỏi giải thích các dòng chỉ để dịch phương án."""
     lines = q["explanation"].split("\n")
     notes: dict[str, dict] = {}
+    impure: set[str] = set()
     drop: set[int] = set()
+    reasoning = reasoning_lines(lines)
     for i, line in enumerate(lines):
+        if i in reasoning:
+            continue
         # bản dịch câu hỏi (Part 2, 3, 4, 7) → q["questionVi"]
         if q.get("part") in QUESTION_VI_PARTS:
             qv = question_line_vi(line, q.get("question", ""))
@@ -608,6 +644,14 @@ def apply_option_notes(q: dict) -> None:
             continue
         if letter not in notes:
             notes[letter] = {"pos": pos, "meaning": meaning}
+            opt = (q["options"].get(letter) or "").strip().rstrip(".?!").lower()
+            if not pure or (re.match(r"^\s*\([A-D]\)\s", line) and opt and opt not in line.lower()):
+                impure.add(letter)  # dòng lập luận, hoặc "(B) Hiệu thuốc bán hàng …" — nhường cho dòng dịch "B. …" phía sau
+        elif pure and letter in impure and meaning and re.match(r"^\s*(?:[-•*]\s*)?(?:Đáp án\s*)?[A-D][.:)]\s", line):
+            # dòng dịch thuần ("A. Để thông báo …") đứng sau dòng lập luận ("(A) Thông báo không …") → lấy bản dịch
+            notes[letter]["meaning"] = meaning
+            notes[letter]["pos"] = notes[letter]["pos"] or pos
+            impure.discard(letter)
         else:  # bổ sung phần còn thiếu từ dòng sau ("Đáp án A: qua (giới từ)")
             if not notes[letter]["pos"] and pos:
                 notes[letter]["pos"] = pos

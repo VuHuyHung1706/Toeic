@@ -1593,7 +1593,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "thường không phụ trách việc đặt phòng họp"
+         "meaning": "một kế toán viên"
         },
         "C": {
          "pos": [],
@@ -1675,8 +1675,10 @@
       },
       {
        "term": "block",
-       "pos": [],
-       "meaning": "ngăn chặn"
+       "pos": [
+        "v"
+       ],
+       "meaning": "ngăn chặn; chặn, che"
       },
       {
        "term": "equipment",
@@ -1698,7 +1700,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "absolutely",
@@ -1849,7 +1851,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "có khả năng"
+       "meaning": "có khả năng; đủ khả năng chi trả"
       },
       {
        "term": "realize",
@@ -2036,7 +2038,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "display",
@@ -2207,7 +2209,7 @@
       {
        "term": "scene",
        "pos": [],
-       "meaning": "cảnh )"
+       "meaning": "cảnh (phim, kịch)"
       },
       {
        "term": "last",
@@ -2402,7 +2404,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       }
      ],
@@ -2925,7 +2929,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "electricity",
@@ -3093,7 +3097,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "delivery",
@@ -3125,7 +3129,9 @@
       },
       {
        "term": "distributor",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "nhà phân phối"
       }
      ],
@@ -3305,7 +3311,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự sửa đổi"
+       "meaning": "sự sửa đổi; sự điều chỉnh"
       },
       {
        "term": "user",
@@ -4064,7 +4070,9 @@
      "vocab": [
       {
        "term": "curious",
-       "pos": [],
+       "pos": [
+        "adj"
+       ],
        "meaning": "tò mò"
       },
       {
@@ -4252,7 +4260,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "difficulty",
@@ -4301,11 +4309,13 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời xin lỗi với"
+       "meaning": "lời xin lỗi"
       },
       {
        "term": "inconvenience",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự bất tiện"
       }
      ],
@@ -4826,7 +4836,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "festival",
@@ -4861,14 +4871,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "người chiến thắng"
+       "meaning": "người chiến thắng; người/đơn vị thắng giải"
       },
       {
        "term": "interview",
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       }
      ],
      "audioStart": 2348.74,
@@ -5210,7 +5220,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người giám sát"
+       "meaning": "người giám sát; người giám sát, cấp trên"
       },
       {
        "term": "request",
@@ -5225,7 +5235,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "chuyển khoản"
+       "meaning": "chuyển khoản; chuyển (công tác, địa điểm)"
       },
       {
        "term": "contact",
@@ -5589,7 +5599,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "trực quan"
+       "meaning": "trực quan; hình ảnh (kỹ xảo)"
       },
       {
        "term": "slight",
@@ -5624,7 +5634,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hội đồng"
+       "meaning": "hội đồng; tấm (ván, ốp)"
       },
       {
        "term": "register",

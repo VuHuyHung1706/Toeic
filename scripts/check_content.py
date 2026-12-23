@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from enrich import _flex_pattern, option_line_note, question_line_vi  # noqa: E402
+from enrich import _flex_pattern, option_line_note, question_line_vi, reasoning_lines  # noqa: E402
 CONTENT = ROOT / "content"
 DATA = ROOT / "Data"
 # Data/ không có trên CI/GitHub → bỏ qua kiểm tra file media
@@ -30,9 +30,9 @@ def err(msg: str) -> None:
     errors.append(msg)
 
 
-# 60 đề trong Data/ (50 đề full + 10 đề 2027 Reading), bỏ 2025-test7 và 2025-test8 (xem EXCLUDED_TESTS trong scripts/etl.py)
-EXPECTED_FULL_TESTS = 48
-EXPECTED_READING_TESTS = 10
+# 60 đề trong Data/ (58 đề full 2022–2027, bỏ 2025-test7 và 2025-test8 — xem EXCLUDED_TESTS trong scripts/etl.py)
+EXPECTED_FULL_TESTS = 58
+EXPECTED_READING_TESTS = 0
 EXPECTED_TESTS = EXPECTED_FULL_TESTS + EXPECTED_READING_TESTS
 index = json.loads((CONTENT / "tests" / "index.json").read_text(encoding="utf-8"))
 if len(index) != EXPECTED_TESTS:
@@ -94,7 +94,11 @@ for entry in index:
                 for L, note in (q.get("optionNotes") or {}).items():
                     if L not in q["options"] or not (note.get("meaning") or note.get("pos")):
                         err(f"{tid} câu {q['number']}: optionNotes[{L}] không hợp lệ")
-                for line in q["explanation"].split("\n"):
+                expl_lines = q["explanation"].split("\n")
+                reasoning = reasoning_lines(expl_lines)
+                for i, line in enumerate(expl_lines):
+                    if i in reasoning:
+                        continue
                     qv = question_line_vi(line, q["question"]) if part in (2, 3, 4, 7) else None
                     if qv and qv[1]:
                         err(f"{tid} câu {q['number']}: giải thích còn dòng chỉ dịch câu hỏi: {line[:50]}")

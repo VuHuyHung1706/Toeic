@@ -1672,14 +1672,14 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "server",
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "discuss",
@@ -1845,7 +1845,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quan hệ đối tác"
+       "meaning": "quan hệ đối tác; sự hợp tác"
       },
       {
        "term": "proud",
@@ -2072,7 +2072,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người chiến thắng"
+       "meaning": "người chiến thắng; người/đơn vị thắng giải"
       },
       {
        "term": "costly",
@@ -2240,7 +2240,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "exciting",
@@ -2446,7 +2446,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người giám sát"
+       "meaning": "người giám sát; người giám sát, cấp trên"
       }
      ],
      "audioStart": 1191.15,
@@ -2628,7 +2628,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "xuất bản; được xuất bản, được công bố)"
+       "meaning": "xuất bản; v3) được xuất bản, được công bố"
       },
       {
        "term": "budget",
@@ -3164,7 +3164,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       }
      ],
      "audioStart": 1498.12,
@@ -3317,8 +3317,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "last",
@@ -3503,7 +3505,9 @@
       },
       {
        "term": "closure",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự đóng cửa; việc đóng cửa"
       },
       {
@@ -4036,7 +4040,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       },
       {
        "term": "necessary",
@@ -4050,7 +4054,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự sửa đổi"
+       "meaning": "sự sửa đổi; sự điều chỉnh"
       }
      ],
      "audioStart": 1934.13,
@@ -4260,7 +4264,7 @@
         "adv",
         "prep"
        ],
-       "meaning": "ngoài ra; sang một bên"
+       "meaning": "sang một bên, ngoài; sang một bên"
       }
      ],
      "audioStart": 2005.77,
@@ -4447,8 +4451,10 @@
       },
       {
        "term": "interactive",
-       "pos": [],
-       "meaning": "có tính tương tác"
+       "pos": [
+        "adj"
+       ],
+       "meaning": "có tính tương tác; tương tác"
       }
      ],
      "audioStart": 2084.27,
@@ -4585,7 +4591,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4771,7 +4779,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "commercial",
@@ -4785,7 +4793,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "làm hài lòng"
+       "meaning": "làm hài lòng; thỏa mãn, ngon miệng"
       },
       {
        "term": "account",
@@ -5140,7 +5148,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "consider",
@@ -5162,7 +5170,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "educational",
@@ -5335,7 +5343,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mục tiêu, được nhắm tới"
+       "meaning": "mục tiêu, được nhắm tới; mục tiêu"
       },
       {
        "term": "rent",
@@ -5528,7 +5536,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "comfortable",

@@ -2298,14 +2298,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "có khả năng"
+       "meaning": "có khả năng; đủ khả năng chi trả"
       },
       {
        "term": "current",
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       },
       {
        "term": "tenant",
@@ -2319,7 +2319,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       }
      ],
      "audioStart": 1152.22,
@@ -2670,8 +2670,10 @@
       },
       {
        "term": "reception",
-       "pos": [],
-       "meaning": "tiệc chiêu đãi"
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiệc chiêu đãi; tiệc chiêu đãi; quầy lễ tân"
       },
       {
        "term": "setting",
@@ -2845,7 +2847,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -2882,7 +2886,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 1372.16,
@@ -3284,14 +3288,14 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "direct",
@@ -3597,7 +3601,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "further",
@@ -3976,7 +3980,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "involve",
@@ -4168,7 +4172,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "widen",
@@ -4196,7 +4200,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tiện nghi"
+       "meaning": "tiện nghi; sự tiện lợi"
       },
       {
        "term": "provide",
@@ -4740,14 +4744,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "mạng lưới"
+       "meaning": "mạng lưới; mạng (máy tính)"
       },
       {
        "term": "interview",
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "provide",
@@ -4775,14 +4779,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "assignment",
        "pos": [
         "n"
        ],
-       "meaning": "nhiệm vụ được giao"
+       "meaning": "nhiệm vụ được giao; nhiệm vụ"
       },
       {
        "term": "coordination",
@@ -5301,8 +5305,10 @@
      "vocab": [
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "announce",
@@ -5557,7 +5563,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "available",

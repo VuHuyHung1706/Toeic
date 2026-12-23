@@ -1648,8 +1648,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "interested",
@@ -1684,7 +1686,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mạng lưới"
+       "meaning": "mạng lưới; mạng (máy tính)"
       },
       {
        "term": "resume",
@@ -1863,7 +1865,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "opportunity",
@@ -2057,7 +2059,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "inspection",
@@ -2272,7 +2274,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hội đồng"
+       "meaning": "hội đồng; tấm (ván, ốp)"
       },
       {
        "term": "demonstrate",
@@ -2468,7 +2470,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự sửa đổi"
+       "meaning": "sự sửa đổi; sự điều chỉnh"
       }
      ],
      "audioStart": 1167.62,
@@ -2801,7 +2803,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "thành thực"
+       "meaning": "thành thực; thật lòng"
       },
       {
        "term": "originally",
@@ -3026,7 +3028,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "property",
@@ -3040,7 +3042,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "determine",
@@ -3191,7 +3193,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "determine",
@@ -3219,7 +3221,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "theo đó"
+       "meaning": "theo đó; phù hợp, tương ứng"
       }
      ],
      "audioStart": 1494.27,
@@ -3346,7 +3348,9 @@
      "vocab": [
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {
@@ -3584,7 +3588,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "far",
@@ -3769,7 +3773,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "collect",
@@ -4306,7 +4310,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4328,7 +4334,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "flavor",
@@ -4342,7 +4348,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "tự tin"
+       "meaning": "tự tin; tin chắc"
       },
       {
        "term": "offering",
@@ -4877,7 +4883,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "cụ thể"
+       "meaning": "cụ thể; chi tiết cụ thể"
       },
       {
        "term": "adjust",
@@ -4905,7 +4911,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "những người sáng lập"
+       "meaning": "những người sáng lập; người sáng lập"
       }
      ],
      "audioStart": 2261.5,
@@ -5092,7 +5098,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "expand",
@@ -5254,7 +5260,9 @@
       },
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {
@@ -5420,7 +5428,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "professional",
@@ -5626,7 +5634,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "host",
@@ -5828,7 +5836,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "agenda",

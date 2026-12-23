@@ -1637,7 +1637,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "location",
@@ -1802,7 +1802,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bản ghi âm/đang ghi; bản ghi âm"
+       "meaning": "bản ghi âm, đang ghi; bản ghi âm"
       },
       {
        "term": "performance",
@@ -1823,7 +1823,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "position",
@@ -1967,7 +1967,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "host",
@@ -2010,7 +2010,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "setting",
@@ -2154,7 +2154,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "last",
@@ -2357,7 +2357,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "appointment",
@@ -2953,7 +2953,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       }
      ],
      "audioStart": 1391.1,
@@ -3080,8 +3080,10 @@
      "vocab": [
       {
        "term": "reception",
-       "pos": [],
-       "meaning": "tiệc chiêu đãi"
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiệc chiêu đãi; tiệc chiêu đãi; quầy lễ tân"
       },
       {
        "term": "install",
@@ -3116,7 +3118,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "dimension",
@@ -3303,14 +3305,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự ưa thích"
+       "meaning": "sự ưa thích; sở thích, mong muốn"
       },
       {
        "term": "assignment",
        "pos": [
         "n"
        ],
-       "meaning": "nhiệm vụ được giao"
+       "meaning": "nhiệm vụ được giao; nhiệm vụ"
       },
       {
        "term": "consideration",
@@ -3477,7 +3479,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết"
       },
       {
        "term": "instruction",
@@ -3782,7 +3784,9 @@
      "vocab": [
       {
        "term": "clinic",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "phòng khám"
       },
       {
@@ -3941,7 +3945,9 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -4175,7 +4181,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "encourage",
@@ -4319,7 +4325,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "opportunity",
@@ -4733,7 +4739,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "material",
@@ -4895,8 +4901,10 @@
       },
       {
        "term": "interactive",
-       "pos": [],
-       "meaning": "có tính tương tác"
+       "pos": [
+        "adj"
+       ],
+       "meaning": "có tính tương tác; tương tác"
       },
       {
        "term": "schedule",
@@ -5111,7 +5119,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -5264,7 +5274,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "trải qua, chịu đựng; đang trải qua"
+       "meaning": "trải qua; đang trải qua"
       },
       {
        "term": "major",
@@ -5470,7 +5480,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "express",
@@ -8073,27 +8083,32 @@
         "D": "It is intended for new customers only."
        },
        "answer": "C",
-       "explanation": "Đáp án đúng là C vì thông báo không đề cập đến việc ưu đãi bao gồm các buổi tập với huấn luyện viên cá nhân.\nThông báo có đề cập đến các điểm khác:",
+       "explanation": "Đáp án đúng là C vì thông báo không đề cập đến việc ưu đãi bao gồm các buổi tập với huấn luyện viên cá nhân.\nThông báo có đề cập đến các điểm khác:\nA. \"The offer is good until 30 June\" (Ưu đãi có hiệu lực đến ngày 30 tháng 6)\nB. \"The offer is available at all Star Fitness locations\" (Ưu đãi có sẵn tại tất cả các địa điểm Star Fitness)\nD. \"The offer is for new members only\" (Ưu đãi chỉ dành cho thành viên mới)",
        "tags": [],
        "questionVi": "Điều gì KHÔNG được đề cập về ưu đãi đặc biệt?",
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "The offer is good until 30 June\" (Ưu đãi có hiệu lực đến ngày 30 tháng 6)"
+         "meaning": "Nó hết hạn vào cuối tháng 6."
         },
         "B": {
          "pos": [],
-         "meaning": "The offer is available at all Star Fitness locations\" (Ưu đãi có sẵn tại tất cả các địa điểm Star Fitness)"
-        },
-        "D": {
-         "pos": [],
-         "meaning": "The offer is for new members only\" (Ưu đãi chỉ dành cho thành viên mới)"
+         "meaning": "Nó có thể được sử dụng tại bất kỳ địa điểm nào."
         },
         "C": {
          "pos": [],
          "meaning": "Nó bao gồm các buổi tập với huấn luyện viên cá nhân."
+        },
+        "D": {
+         "pos": [],
+         "meaning": "Nó chỉ dành cho khách hàng mới."
         }
-       }
+       },
+       "evidence": [
+        "The offer is available at all Star Fitness locations and is good until 30 June.",
+        "The offer is available at all Star Fitness locations",
+        "The offer is for new members only"
+       ]
       }
      ],
      "directions": "advertisement",

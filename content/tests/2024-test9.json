@@ -1648,7 +1648,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "position",
@@ -1662,7 +1662,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "application",
@@ -1673,8 +1673,10 @@
       },
       {
        "term": "reception",
-       "pos": [],
-       "meaning": "tiệc chiêu đãi"
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiệc chiêu đãi; tiệc chiêu đãi; quầy lễ tân"
       },
       {
        "term": "regional",
@@ -1688,7 +1690,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "role",
@@ -1917,7 +1919,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       }
      ],
      "audioStart": 929.2,
@@ -2061,7 +2063,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "available",
@@ -2224,7 +2226,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 1085.44,
@@ -2549,7 +2551,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -2571,7 +2575,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "trọng lượng"
+       "meaning": "trọng lượng; tạ"
       },
       {
        "term": "capacity",
@@ -3168,14 +3172,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "mô tả"
+       "meaning": "được mô tả; mô tả"
       },
       {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "addition",
@@ -3976,7 +3980,9 @@
       },
       {
        "term": "curious",
-       "pos": [],
+       "pos": [
+        "adj"
+       ],
        "meaning": "tò mò"
       },
       {
@@ -4732,7 +4738,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "option",
@@ -4753,7 +4759,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       }
      ],
      "audioStart": 2283.22,
@@ -5132,7 +5138,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "belongings",
@@ -5512,7 +5518,9 @@
       },
       {
        "term": "ingredient",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "nguyên liệu"
       },
       {
@@ -5652,7 +5660,9 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -5675,7 +5685,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "ahead",
@@ -5717,7 +5727,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "election",

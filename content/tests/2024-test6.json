@@ -1800,7 +1800,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hội đồng"
+       "meaning": "hội đồng; tấm (ván, ốp)"
       },
       {
        "term": "renewable",
@@ -1814,7 +1814,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "có khả năng"
+       "meaning": "có khả năng; đủ khả năng chi trả"
       },
       {
        "term": "contact",
@@ -1826,8 +1826,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       }
      ],
      "audioStart": 906.8,
@@ -2642,7 +2644,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "inquire",
@@ -2688,7 +2690,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 1301.87,
@@ -2868,7 +2870,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "include",
@@ -3044,7 +3046,7 @@
       {
        "term": "scene",
        "pos": [],
-       "meaning": "cảnh )"
+       "meaning": "cảnh (phim, kịch)"
       },
       {
        "term": "equipment",
@@ -3886,7 +3888,9 @@
      "vocab": [
       {
        "term": "clinic",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "phòng khám"
       },
       {
@@ -3894,7 +3898,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "appointment",
@@ -4080,7 +4084,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "resource",
@@ -4101,7 +4105,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 1995.29,
@@ -4496,7 +4500,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "apply",
@@ -4663,7 +4667,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "hoàn toàn; vì là trạng từ"
+       "meaning": "hoàn toàn"
       },
       {
        "term": "arrange",
@@ -4967,8 +4971,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "experience",
@@ -5023,7 +5029,9 @@
       },
       {
        "term": "inconvenience",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự bất tiện"
       }
      ],
@@ -5226,7 +5234,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       }
      ],
@@ -5369,7 +5379,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự ưa thích"
+       "meaning": "sự ưa thích; sở thích, mong muốn"
       },
       {
        "term": "request",
@@ -5391,14 +5401,14 @@
        "pos": [
         "adv"
        ],
-       "meaning": "hoàn toàn; vì là trạng từ"
+       "meaning": "hoàn toàn"
       },
       {
        "term": "set",
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "aside",
@@ -5406,7 +5416,7 @@
         "adv",
         "prep"
        ],
-       "meaning": "ngoài ra; sang một bên"
+       "meaning": "sang một bên, ngoài; sang một bên"
       },
       {
        "term": "interested",
@@ -5562,7 +5572,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lịch trình"
+       "meaning": "lịch trình; lịch trình chuyến đi"
       },
       {
        "term": "repair",

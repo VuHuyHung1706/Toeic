@@ -1795,7 +1795,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "advertising",
@@ -2685,7 +2685,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "finance",
@@ -2700,7 +2700,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "recently",
@@ -2714,7 +2714,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "xuất bản; được xuất bản, được công bố)"
+       "meaning": "xuất bản; v3) được xuất bản, được công bố"
       },
       {
        "term": "island",
@@ -3263,7 +3263,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "fairly",
@@ -3658,7 +3658,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "research",
@@ -3686,7 +3686,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "danh mục"
+       "meaning": "danh mục; hạng mục"
       },
       {
        "term": "invest",
@@ -4040,8 +4040,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "original",
@@ -4232,7 +4234,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người chiến thắng"
+       "meaning": "người chiến thắng; người/đơn vị thắng giải"
       },
       {
        "term": "prefer",
@@ -4243,7 +4245,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       }
      ],
@@ -4610,7 +4614,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       }
      ],
      "audioStart": 2167.81,
@@ -4770,7 +4774,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "continue",
@@ -5787,7 +5791,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mục tiêu, được nhắm tới"
+       "meaning": "mục tiêu, được nhắm tới; mục tiêu"
       },
       {
        "term": "assemble",

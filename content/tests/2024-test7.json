@@ -1549,7 +1549,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "equipment",
@@ -1687,7 +1687,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "fee",
@@ -1893,7 +1893,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "candidate",
@@ -2212,7 +2212,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "collect",
@@ -2562,7 +2562,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "experience",
@@ -2735,7 +2735,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "somewhere",
@@ -3245,7 +3245,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "fully",
@@ -3821,7 +3821,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "flexible",
@@ -3989,7 +3989,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "celebrate",
@@ -4181,18 +4181,20 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "patient",
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "clinic",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "phòng khám"
       },
       {
@@ -4207,7 +4209,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "message",
@@ -4358,7 +4360,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tiện nghi"
+       "meaning": "tiện nghi; sự tiện lợi"
       },
       {
        "term": "request",
@@ -4540,7 +4542,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "xa xôi"
+       "meaning": "xa xôi; xa xưa"
       },
       {
        "term": "location",
@@ -4738,7 +4740,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "engineer",
@@ -4749,8 +4751,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "issue",
@@ -4779,7 +4783,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "volunteer",
@@ -5171,7 +5175,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hội đồng"
+       "meaning": "hội đồng; tấm (ván, ốp)"
       },
       {
        "term": "reduce",
@@ -5200,7 +5204,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "kết hợp"
+       "meaning": "kết hợp; kết hợp, gộp"
       },
       {
        "term": "knowledge",
@@ -5343,7 +5347,7 @@
         "adj",
         "v"
        ],
-       "meaning": "ngắn gọn; phổ biến thông tin cho ai"
+       "meaning": "ngắn gọn; ngắn gọn; phổ biến thông tin cho"
       },
       {
        "term": "safety",
@@ -5386,7 +5390,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       },
       {
        "term": "carrier",
@@ -5420,7 +5424,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "nhận được"
+       "meaning": "nhận được; có được, lấy được"
       }
      ],
      "audioStart": 2560.97,

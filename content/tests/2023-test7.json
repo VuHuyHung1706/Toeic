@@ -1688,7 +1688,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "improvement",
@@ -1722,8 +1722,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "efficient",
@@ -1863,7 +1865,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "printer",
@@ -2053,7 +2055,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "recently",
@@ -2230,7 +2232,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "convince",
@@ -2251,7 +2253,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "financial",
@@ -2265,14 +2267,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "cam kết"
+       "meaning": "cam kết; sự cam kết; việc bận"
       },
       {
        "term": "payment",
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "relevant",
@@ -2640,7 +2642,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "relax",
@@ -2652,7 +2654,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "comfortable",
@@ -2680,7 +2682,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "có khả năng"
+       "meaning": "có khả năng; đủ khả năng chi trả"
       }
      ],
      "audioStart": 1398.91,
@@ -2854,7 +2856,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "nền tảng"
+       "meaning": "nền tảng; thông tin nền"
       },
       {
        "term": "design",
@@ -3383,7 +3385,7 @@
         "adj",
         "n"
        ],
-       "meaning": "vòng; vòng )"
+       "meaning": "vòng; vòng (thi đấu)"
       },
       {
        "term": "charge",
@@ -3716,7 +3718,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "renovation",
@@ -3730,7 +3732,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "competitive",
@@ -3913,7 +3915,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "update",
@@ -4138,8 +4140,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "measure",
@@ -4153,7 +4157,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "management",
@@ -4374,7 +4378,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "giám đốc"
+       "meaning": "giám đốc; điều hành"
       },
       {
        "term": "partnering",
@@ -4566,7 +4570,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -4595,7 +4601,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "du lịch"
+       "meaning": "du lịch; ngành du lịch"
       },
       {
        "term": "fee",
@@ -5148,7 +5154,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "supply",
@@ -5327,7 +5333,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "hoàn toàn; vì là trạng từ"
+       "meaning": "hoàn toàn"
       },
       {
        "term": "order",
@@ -5484,7 +5490,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết"
       },
       {
        "term": "instruction",
@@ -5540,7 +5546,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       }
      ],
      "audioStart": 2666.82,

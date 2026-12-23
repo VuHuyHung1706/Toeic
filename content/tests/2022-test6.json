@@ -2011,7 +2011,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "concern",
@@ -2040,7 +2040,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "property",
@@ -2181,7 +2181,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -2196,7 +2198,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "older",
@@ -2370,8 +2372,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "used",
@@ -2549,7 +2553,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -2564,12 +2570,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "công nhận"
+       "meaning": "công nhận; ghi nhận, công nhận"
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "difference",
@@ -2604,14 +2612,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "accessory",
@@ -2774,7 +2782,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "difference",
@@ -2945,7 +2953,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "cụ thể"
+       "meaning": "cụ thể; chi tiết cụ thể"
       },
       {
        "term": "instruction",
@@ -3153,7 +3161,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết"
       },
       {
        "term": "general",
@@ -3341,7 +3349,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "official",
@@ -3818,7 +3826,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "candidate",
@@ -4158,15 +4166,17 @@
       },
       {
        "term": "ranger",
-       "pos": [],
-       "meaning": "người bảo vệ"
+       "pos": [
+        "n"
+       ],
+       "meaning": "người bảo vệ; kiểm lâm"
       },
       {
        "term": "assign",
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       },
       {
        "term": "vary",
@@ -4206,8 +4216,10 @@
       },
       {
        "term": "block",
-       "pos": [],
-       "meaning": "ngăn chặn"
+       "pos": [
+        "v"
+       ],
+       "meaning": "ngăn chặn; chặn, che"
       },
       {
        "term": "trail",
@@ -4577,11 +4589,13 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "coach",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "huấn luyện viên"
       }
      ],
@@ -4907,7 +4921,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lịch trình"
+       "meaning": "lịch trình; lịch trình chuyến đi"
       },
       {
        "term": "last",
@@ -4920,8 +4934,10 @@
       },
       {
        "term": "credential",
-       "pos": [],
-       "meaning": "thông tin xác thực"
+       "pos": [
+        "n"
+       ],
+       "meaning": "thông tin xác thực; thông tin đăng nhập; bằng cấp"
       },
       {
        "term": "expense",
@@ -5138,7 +5154,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "những người sáng lập"
+       "meaning": "những người sáng lập; người sáng lập"
       },
       {
        "term": "multiple",
@@ -5286,7 +5302,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       },
       {
        "term": "strategy",
@@ -5314,7 +5330,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "region",
@@ -5710,11 +5726,13 @@
        "pos": [
         "v"
        ],
-       "meaning": "công nhận"
+       "meaning": "công nhận; ghi nhận, công nhận"
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -7933,7 +7951,7 @@
          "pos": [
           "conj"
          ],
-         "meaning": "thêm vào đó"
+         "meaning": "thêm vào đó, Ngoài ra"
         },
         "B": {
          "pos": [

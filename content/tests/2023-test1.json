@@ -1666,7 +1666,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "per",
@@ -1802,7 +1802,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "chuyển khoản"
+       "meaning": "chuyển khoản; chuyển (công tác, địa điểm)"
       },
       {
        "term": "convenient",
@@ -1985,7 +1985,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "delivery",
@@ -2162,7 +2162,9 @@
       },
       {
        "term": "inconvenience",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự bất tiện"
       },
       {
@@ -2724,7 +2726,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "deliver",
@@ -2894,7 +2896,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -3056,7 +3060,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "support",
@@ -3113,14 +3117,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "nhận được"
+       "meaning": "nhận được; có được, lấy được"
       },
       {
        "term": "patient",
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       }
      ],
      "audioStart": 1442.43,
@@ -3281,7 +3285,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "equipment",
@@ -3617,8 +3621,10 @@
       },
       {
        "term": "block",
-       "pos": [],
-       "meaning": "ngăn chặn"
+       "pos": [
+        "v"
+       ],
+       "meaning": "ngăn chặn; chặn, che"
       },
       {
        "term": "unfortunately",
@@ -3643,8 +3649,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       }
      ],
      "audioStart": 1712.26,
@@ -3786,7 +3794,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "expect",
@@ -3986,7 +3994,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4194,7 +4204,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       }
      ],
      "audioStart": 2002.5,
@@ -4331,7 +4341,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "natural",
@@ -4902,7 +4912,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mục tiêu, được nhắm tới"
+       "meaning": "mục tiêu, được nhắm tới; mục tiêu"
       },
       {
        "term": "audience",
@@ -5332,7 +5342,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tổng quan"
+       "meaning": "tổng quan; bản tổng quan"
       },
       {
        "term": "production",
@@ -5346,14 +5356,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "panel",
        "pos": [
         "n"
        ],
-       "meaning": "hội đồng"
+       "meaning": "hội đồng; tấm (ván, ốp)"
       },
       {
        "term": "various",
@@ -5714,7 +5724,9 @@
       },
       {
        "term": "consumer",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "người tiêu dùng"
       },
       {

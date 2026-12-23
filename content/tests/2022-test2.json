@@ -1852,8 +1852,10 @@
       },
       {
        "term": "reimburse",
-       "pos": [],
-       "meaning": "hoàn trả tiền"
+       "pos": [
+        "v"
+       ],
+       "meaning": "hoàn trả tiền; hoàn trả (chi phí)"
       },
       {
        "term": "convenient",
@@ -2018,7 +2020,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "apart",
@@ -2567,7 +2569,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       }
      ],
      "audioStart": 1233.34,
@@ -3089,7 +3091,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "electricity",
@@ -3678,8 +3680,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "schedule",
@@ -4052,7 +4056,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       }
      ],
      "audioStart": 1948.03,
@@ -4210,7 +4214,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "impressive",
@@ -4363,7 +4367,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "environment",
@@ -4375,7 +4379,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "laboratory",
@@ -4553,7 +4557,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "accidentally",
@@ -4942,7 +4946,9 @@
       },
       {
        "term": "clinic",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "phòng khám"
       },
       {
@@ -4971,7 +4977,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "manage",
@@ -4992,7 +4998,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       }
      ],
      "audioStart": 2335.74,
@@ -5186,7 +5192,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 2421.38,
@@ -5365,7 +5371,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "làm hài lòng"
+       "meaning": "làm hài lòng; thỏa mãn, ngon miệng"
       },
       {
        "term": "interested",
@@ -5547,7 +5553,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "advantage",
@@ -5745,7 +5751,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "consideration",

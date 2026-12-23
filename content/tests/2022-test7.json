@@ -1783,7 +1783,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "menu",
@@ -1934,7 +1934,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người phục vụ"
+       "meaning": "người phục vụ; nhân viên phục vụ"
       }
      ],
      "audioStart": 985.15,
@@ -2271,8 +2271,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "absolutely",
@@ -2328,7 +2330,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       }
      ],
      "audioStart": 1147.9,
@@ -2494,7 +2496,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "center",
@@ -2638,7 +2640,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       },
       {
        "term": "design",
@@ -2887,8 +2889,10 @@
       },
       {
        "term": "block",
-       "pos": [],
-       "meaning": "ngăn chặn"
+       "pos": [
+        "v"
+       ],
+       "meaning": "ngăn chặn; chặn, che"
       },
       {
        "term": "discount",
@@ -3234,6 +3238,7 @@
        "term": "prompt",
        "pos": [
         "adj",
+        "n",
         "v"
        ],
        "meaning": "nhanh chóng; nhắc nhở; nhanh chóng"
@@ -3378,7 +3383,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "festival",
@@ -3556,7 +3561,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "display",
@@ -3878,7 +3883,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "approve",
@@ -4054,7 +4059,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "fully",
@@ -4405,7 +4410,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "host",
@@ -4419,7 +4424,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "reservation",
@@ -4597,7 +4602,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "income",
@@ -4611,7 +4616,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "skilled",
@@ -5216,7 +5221,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mục tiêu, được nhắm tới"
+       "meaning": "mục tiêu, được nhắm tới; mục tiêu"
       },
       {
        "term": "research",
@@ -5572,7 +5577,9 @@
       },
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {

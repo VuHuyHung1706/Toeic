@@ -1638,7 +1638,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -1790,14 +1792,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "completely",
        "pos": [
         "adv"
        ],
-       "meaning": "hoàn toàn; vì là trạng từ"
+       "meaning": "hoàn toàn"
       },
       {
        "term": "repair",
@@ -1973,15 +1975,17 @@
      "vocab": [
       {
        "term": "block",
-       "pos": [],
-       "meaning": "ngăn chặn"
+       "pos": [
+        "v"
+       ],
+       "meaning": "ngăn chặn; chặn, che"
       },
       {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "install",
@@ -2002,7 +2006,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bản ghi âm/đang ghi; bản ghi âm"
+       "meaning": "bản ghi âm, đang ghi; bản ghi âm"
       },
       {
        "term": "session",
@@ -2154,7 +2158,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "register",
@@ -2291,7 +2295,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "graphic",
@@ -2341,7 +2345,7 @@
         "adj",
         "n"
        ],
-       "meaning": "vòng; vòng )"
+       "meaning": "vòng; vòng (thi đấu)"
       }
      ],
      "audioStart": 1145.09,
@@ -2500,7 +2504,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá"
+       "meaning": "đánh giá; tính (phí); đánh giá"
       },
       {
        "term": "condition",
@@ -2511,7 +2515,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -2679,7 +2685,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "indicate",
@@ -2904,7 +2910,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "du lịch"
+       "meaning": "du lịch; ngành du lịch"
       },
       {
        "term": "suggestion",
@@ -2934,7 +2940,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       }
      ],
      "audioStart": 1388.29,
@@ -3087,7 +3093,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "management",
@@ -3108,7 +3114,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       }
      ],
      "audioStart": 1466.69,
@@ -3275,7 +3281,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "marketing",
@@ -3646,7 +3652,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       }
      ],
      "audioStart": 1724.03,
@@ -3781,7 +3787,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký; dịch vụ định kỳ"
+       "meaning": "đăng ký; đăng ký (dịch vụ định kỳ)"
       },
       {
        "term": "recommend",
@@ -3795,7 +3801,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "recommendation",
@@ -4223,7 +4229,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "mô tả"
+       "meaning": "được mô tả; mô tả"
       },
       {
        "term": "determine",
@@ -4424,7 +4430,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -4446,7 +4454,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "expertise",
@@ -4587,7 +4595,9 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -4625,14 +4635,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "hiệu quả"
+       "meaning": "hiệu quả; hiệu suất"
       },
       {
        "term": "while",
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 2171.65,
@@ -4774,7 +4784,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "individually",
@@ -4973,7 +4983,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       }
      ],
      "audioStart": 2336.83,
@@ -5109,6 +5119,7 @@
        "term": "prompt",
        "pos": [
         "adj",
+        "n",
         "v"
        ],
        "meaning": "nhanh chóng; nhắc nhở; nhanh chóng"
@@ -5168,7 +5179,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "tổng hợp"
+       "meaning": "tổng hợp; tóm tắt"
       },
       {
        "term": "exchange",
@@ -5384,14 +5395,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "tập hợp"
+       "meaning": "tập hợp; tụ họp"
       },
       {
        "term": "process",
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 2497.66,
@@ -5554,8 +5565,10 @@
       },
       {
        "term": "reception",
-       "pos": [],
-       "meaning": "tiệc chiêu đãi"
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiệc chiêu đãi; tiệc chiêu đãi; quầy lễ tân"
       },
       {
        "term": "conference",

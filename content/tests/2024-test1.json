@@ -1641,7 +1641,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "recommend",
@@ -1846,7 +1846,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người giám sát"
+       "meaning": "người giám sát; người giám sát, cấp trên"
       }
      ],
      "audioStart": 922.21,
@@ -2502,7 +2502,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "tập trung"
+       "meaning": "tập trung; dồn, tập trung"
       },
       {
        "term": "forward",
@@ -2539,7 +2539,9 @@
       },
       {
        "term": "ingredient",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "nguyên liệu"
       },
       {
@@ -2739,7 +2741,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết"
       },
       {
        "term": "description",
@@ -2887,7 +2889,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "suppose",
@@ -2901,7 +2903,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "available",
@@ -3065,7 +3067,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký; dịch vụ định kỳ"
+       "meaning": "đăng ký; đăng ký (dịch vụ định kỳ)"
       },
       {
        "term": "eventually",
@@ -3243,7 +3245,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sáp nhập"
+       "meaning": "sáp nhập; hợp nhất"
       },
       {
        "term": "operation",
@@ -3554,7 +3556,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bản ghi âm/đang ghi; bản ghi âm"
+       "meaning": "bản ghi âm, đang ghi; bản ghi âm"
       },
       {
        "term": "include",
@@ -3604,7 +3606,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       },
       {
        "term": "piece",
@@ -3756,7 +3758,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       },
       {
        "term": "cover",
@@ -3792,7 +3794,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mạng lưới"
+       "meaning": "mạng lưới; mạng (máy tính)"
       },
       {
        "term": "addition",
@@ -3997,7 +3999,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -4157,7 +4161,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "minor",
@@ -4365,7 +4369,9 @@
       },
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {
@@ -4384,7 +4390,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4568,7 +4576,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "far",
@@ -4582,7 +4590,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đã gây quỹ"
+       "meaning": "đã gây quỹ; được nâng cao"
       },
       {
        "term": "sales",
@@ -4961,7 +4969,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "gạch, ngói"
+       "meaning": "gạch, ngói; gạch lát"
       },
       {
        "term": "notice",
@@ -4969,7 +4977,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "detail",
@@ -4982,7 +4990,7 @@
       {
        "term": "scene",
        "pos": [],
-       "meaning": "cảnh )"
+       "meaning": "cảnh (phim, kịch)"
       },
       {
        "term": "protect",
@@ -5007,7 +5015,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -5335,7 +5345,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "account",
@@ -5660,7 +5670,9 @@
       },
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {

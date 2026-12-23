@@ -56,8 +56,9 @@ describe("gradeAttempt", () => {
     expect(Object.keys(a.byPart)).toEqual(["5"]);
   });
 
-  it("đề chỉ có Reading (2027): chỉ quy đổi điểm Reading / 495, không gán listeningScore hay totalScore", () => {
-    const rTest = loadTest("2027-test1");
+  it("đề chỉ có Reading: chỉ quy đổi điểm Reading / 495, không gán listeningScore hay totalScore", () => {
+    const full2027 = loadTest("2027-test1");
+    const rTest = { ...full2027, parts: full2027.parts.filter((p) => p.part >= 5) };
     const a = gradeAttempt({
       test: rTest,
       mode: "full",

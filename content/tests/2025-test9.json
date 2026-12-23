@@ -1658,7 +1658,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "được trang trí; trang trí, trao huân chương"
+       "meaning": "được trang trí; được trang trí, được trao huân chương"
       },
       {
        "term": "remove",
@@ -1676,15 +1676,17 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "appreciate",
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "count",
@@ -2037,7 +2039,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       },
       {
        "term": "option",
@@ -2726,8 +2728,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "base",
@@ -2767,7 +2771,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "giá"
+       "meaning": "giá; đánh giá"
       }
      ],
      "audioStart": 1314.55,
@@ -2930,7 +2934,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "chi tiết; tỉ mỉ, chi tiết )"
+       "meaning": "chi tiết; tỉ mỉ, chi tiết"
       },
       {
        "term": "remind",
@@ -3291,7 +3295,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "request",
@@ -3695,7 +3699,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "position",
@@ -3709,7 +3713,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 1726.02,
@@ -3865,7 +3869,9 @@
       },
       {
        "term": "inconvenience",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự bất tiện"
       },
       {
@@ -4011,7 +4017,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người vào vòng chung kết; người vào chung kết )"
+       "meaning": "người vào vòng chung kết; người vào chung kết"
       },
       {
        "term": "rise",
@@ -4032,7 +4038,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người giám sát"
+       "meaning": "người giám sát; người giám sát, cấp trên"
       },
       {
        "term": "nominate",
@@ -4211,7 +4217,9 @@
      "vocab": [
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -4831,7 +4839,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời xin lỗi với"
+       "meaning": "lời xin lỗi"
       }
      ],
      "audioStart": 2250.63,
@@ -5021,7 +5029,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       }
      ],
      "audioStart": 2336.18,
@@ -5176,7 +5184,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "include",
@@ -5202,8 +5210,10 @@
       },
       {
        "term": "understanding",
-       "pos": [],
-       "meaning": "sự hiểu biết"
+       "pos": [
+        "n"
+       ],
+       "meaning": "sự hiểu biết; sự thông cảm"
       },
       {
        "term": "strength",
@@ -5437,7 +5447,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "danh mục"
+       "meaning": "danh mục; hạng mục"
       },
       {
        "term": "however",
@@ -5824,7 +5834,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lịch trình"
+       "meaning": "lịch trình; lịch trình chuyến đi"
       },
       {
        "term": "pull",

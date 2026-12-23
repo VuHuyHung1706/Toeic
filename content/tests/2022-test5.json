@@ -1819,7 +1819,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -1856,7 +1858,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "discuss",
@@ -2055,8 +2057,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "conference",
@@ -2219,7 +2223,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "recommend",
@@ -2386,7 +2390,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "xuất sắc; đặc biệt"
+       "meaning": "xuất sắc; một cách đặc biệt"
       },
       {
        "term": "chance",
@@ -2560,7 +2564,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -2752,7 +2758,9 @@
       },
       {
        "term": "consumer",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "người tiêu dùng"
       },
       {
@@ -2998,7 +3006,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "advance",
@@ -3479,7 +3487,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "limited",
@@ -3788,7 +3796,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "last",
@@ -3811,11 +3819,13 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       }
      ],
@@ -4163,14 +4173,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       },
       {
        "term": "payment",
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "legal",
@@ -4314,7 +4324,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hội đồng"
+       "meaning": "hội đồng; tấm (ván, ốp)"
       },
       {
        "term": "manufacturing",
@@ -4510,7 +4520,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "industry",
@@ -4703,7 +4713,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "designer",
@@ -4731,7 +4741,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4746,7 +4758,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "nền tảng"
+       "meaning": "nền tảng; thông tin nền"
       },
       {
        "term": "concern",
@@ -4917,7 +4929,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người điều phối"
+       "meaning": "người điều phối; điều phối viên"
       },
       {
        "term": "experience",
@@ -4952,7 +4964,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "gói"
+       "meaning": "gói; tập tài liệu"
       },
       {
        "term": "document",
@@ -5320,7 +5332,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "du lịch"
+       "meaning": "du lịch; ngành du lịch"
       },
       {
        "term": "excite",
@@ -5354,8 +5366,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "capacity",
@@ -5374,7 +5388,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -5574,7 +5590,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "purchase",
@@ -5774,7 +5790,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "order",
@@ -8573,27 +8589,32 @@
         "D": "Spending marketing money efficiently"
        },
        "answer": "C",
-       "explanation": "Đáp án đúng là C vì trong danh sách các chủ đề được đề cập trong lớp học, không có thông tin nào về việc chọn nhà thiết kế đồ họa để tạo quảng cáo.\nCác chủ đề khác được đề cập rõ ràng:",
+       "explanation": "Đáp án đúng là C vì trong danh sách các chủ đề được đề cập trong lớp học, không có thông tin nào về việc chọn nhà thiết kế đồ họa để tạo quảng cáo.\nCác chủ đề khác được đề cập rõ ràng:\nA. \"Determine your target customers\" (Xác định khách hàng mục tiêu)\nB. \"Identify your competitors and stand out from them\" (Xác định đối thủ cạnh tranh và nổi bật hơn họ)\nD. \"Get the most out of your limited marketing budget\" (Tận dụng tối đa ngân sách tiếp thị hạn chế của bạn)",
        "tags": [],
        "questionVi": "Chủ đề nào sẽ KHÔNG được đề cập trong lớp học Marketing Cơ bản?",
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Determine your target customers\" (Xác định khách hàng mục tiêu)"
+         "meaning": "xác định khách hàng tiềm năng"
         },
         "B": {
          "pos": [],
-         "meaning": "Identify your competitors and stand out from them\" (Xác định đối thủ cạnh tranh và nổi bật hơn họ)"
-        },
-        "D": {
-         "pos": [],
-         "meaning": "Get the most out of your limited marketing budget\" (Tận dụng tối đa ngân sách tiếp thị hạn chế của bạn)"
+         "meaning": "Chỉ ra cách một doanh nghiệp khác biệt so với đối thủ cạnh tranh"
         },
         "C": {
          "pos": [],
          "meaning": "Chọn nhà thiết kế đồ họa để tạo quảng cáo"
+        },
+        "D": {
+         "pos": [],
+         "meaning": "Chi tiêu tiền marketing một cách hiệu quả"
         }
-       }
+       },
+       "evidence": [
+        "Determine your target customers",
+        "Identify your competitors and stand out from them",
+        "Get the most out of your limited marketing budget"
+       ]
       },
       {
        "number": 158,

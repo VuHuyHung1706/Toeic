@@ -1680,14 +1680,14 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "figure",
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       }
      ],
      "audioStart": 849.55,
@@ -1845,7 +1845,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -1853,7 +1855,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "tập hợp"
+       "meaning": "tập hợp; tụ họp"
       },
       {
        "term": "item",
@@ -2241,7 +2243,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đối thủ cạnh tranh"
+       "meaning": "đối thủ cạnh tranh; đối thủ"
       },
       {
        "term": "charge",
@@ -2388,15 +2390,17 @@
      "vocab": [
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "transfer",
        "pos": [
         "n"
        ],
-       "meaning": "chuyển khoản"
+       "meaning": "chuyển khoản; chuyển (công tác, địa điểm)"
       },
       {
        "term": "convenient",
@@ -2568,7 +2572,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -2576,7 +2582,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "gạch, ngói"
+       "meaning": "gạch, ngói; gạch lát"
       },
       {
        "term": "available",
@@ -2604,7 +2610,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 1240.59,
@@ -3099,7 +3105,7 @@
       {
        "term": "scene",
        "pos": [],
-       "meaning": "cảnh )"
+       "meaning": "cảnh (phim, kịch)"
       },
       {
        "term": "require",
@@ -3461,8 +3467,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "develop",
@@ -3526,7 +3534,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "potential",
@@ -3999,11 +4007,13 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "ingredient",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "nguyên liệu"
       },
       {
@@ -4192,7 +4202,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "booth",
@@ -4227,7 +4237,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       },
       {
        "term": "remind",
@@ -4758,7 +4768,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đồ giải khát"
+       "meaning": "đồ giải khát; đồ ăn nhẹ"
       },
       {
        "term": "serve",
@@ -4916,7 +4926,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -5106,7 +5118,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "style",
@@ -5318,8 +5330,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "therefore",
@@ -5341,7 +5355,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "giá"
+       "meaning": "giá; đánh giá"
       },
       {
        "term": "additional",
@@ -5709,7 +5723,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "remaining",
@@ -5737,7 +5751,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "chuyển khoản"
+       "meaning": "chuyển khoản; chuyển (công tác, địa điểm)"
       }
      ],
      "audioStart": 2682.38,

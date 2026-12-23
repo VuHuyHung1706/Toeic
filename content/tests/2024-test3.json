@@ -1748,7 +1748,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "organizer",
@@ -1958,7 +1958,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "cụ thể"
+       "meaning": "cụ thể; chi tiết cụ thể"
       },
       {
        "term": "update",
@@ -2470,7 +2470,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "concern",
@@ -3159,7 +3159,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "cancel",
@@ -3232,7 +3232,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "quá khứ đơn, không đi sau \"promised; đã trở thành"
+       "meaning": "đã trở thành"
       },
       {
        "term": "software",
@@ -3367,7 +3367,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "recommend",
@@ -3393,7 +3393,7 @@
       {
        "term": "scene",
        "pos": [],
-       "meaning": "cảnh )"
+       "meaning": "cảnh (phim, kịch)"
       },
       {
        "term": "design",
@@ -3567,7 +3567,7 @@
       {
        "term": "scene",
        "pos": [],
-       "meaning": "cảnh )"
+       "meaning": "cảnh (phim, kịch)"
       },
       {
        "term": "actor",
@@ -3616,7 +3616,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "alert",
@@ -4165,7 +4165,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mục tiêu, được nhắm tới"
+       "meaning": "mục tiêu, được nhắm tới; mục tiêu"
       },
       {
        "term": "audience",
@@ -4720,8 +4720,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "update",
@@ -4784,7 +4786,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -5284,7 +5288,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "display",
@@ -5526,6 +5530,7 @@
        "term": "prompt",
        "pos": [
         "adj",
+        "n",
         "v"
        ],
        "meaning": "nhanh chóng; nhắc nhở; nhanh chóng"
@@ -5694,7 +5699,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "whether",
@@ -5737,7 +5742,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "xuất bản; được xuất bản, được công bố)"
+       "meaning": "xuất bản; v3) được xuất bản, được công bố"
       },
       {
        "term": "research",
@@ -5751,7 +5756,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       }
      ],
      "audioStart": 2614.93,

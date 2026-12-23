@@ -1643,7 +1643,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "paint",
@@ -2510,7 +2510,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "chuyển khoản"
+       "meaning": "chuyển khoản; chuyển (công tác, địa điểm)"
       },
       {
        "term": "bill",
@@ -2538,7 +2538,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sử dụng; sử dụng; các công dụng)"
+       "meaning": "sử dụng; sử dụng; các công dụng"
       },
       {
        "term": "unfortunately",
@@ -2580,7 +2580,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 1223.21,
@@ -2710,8 +2710,10 @@
      "vocab": [
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "issue",
@@ -2737,7 +2739,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "improvement",
@@ -2769,8 +2771,10 @@
       },
       {
        "term": "reception",
-       "pos": [],
-       "meaning": "tiệc chiêu đãi"
+       "pos": [
+        "n"
+       ],
+       "meaning": "tiệc chiêu đãi; tiệc chiêu đãi; quầy lễ tân"
       },
       {
        "term": "location",
@@ -2918,7 +2922,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "làm hài lòng"
+       "meaning": "làm hài lòng; thỏa mãn, ngon miệng"
       },
       {
        "term": "organize",
@@ -2940,7 +2944,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "trọng lượng"
+       "meaning": "trọng lượng; tạ"
       },
       {
        "term": "prototype",
@@ -3092,7 +3096,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "thích hợp"
+       "meaning": "thích hợp; phù hợp"
       },
       {
        "term": "educational",
@@ -3694,7 +3698,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       },
       {
        "term": "seat",
@@ -3708,7 +3712,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tiện nghi"
+       "meaning": "tiện nghi; sự tiện lợi"
       }
      ],
      "audioStart": 1719.4,
@@ -4215,7 +4219,9 @@
       },
       {
        "term": "consumer",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "người tiêu dùng"
       },
       {
@@ -4450,7 +4456,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mạng lưới"
+       "meaning": "mạng lưới; mạng (máy tính)"
       },
       {
        "term": "repair",
@@ -4604,8 +4610,10 @@
       },
       {
        "term": "virtually",
-       "pos": [],
-       "meaning": "hầu như; qua mạng"
+       "pos": [
+        "adv"
+       ],
+       "meaning": "hầu như; qua mạng; trực tuyến, ảo"
       },
       {
        "term": "consider",
@@ -5369,7 +5377,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -5795,7 +5805,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "sale",
@@ -8107,7 +8117,7 @@
        "optionNotes": {
         "B": {
          "pos": [],
-         "meaning": "Khách hàng mục tiêu của nó là quản lý cảng."
+         "meaning": "Khách hàng mục tiêu của nó là các nhà quản lý cảng."
         },
         "C": {
          "pos": [],
@@ -8115,7 +8125,7 @@
         },
         "D": {
          "pos": [],
-         "meaning": "Nó được sử dụng để lập kế hoạch tuyến đường vận chuyển hiệu quả."
+         "meaning": "Nó được sử dụng để lập kế hoạch các tuyến đường vận chuyển hiệu quả."
         },
         "A": {
          "pos": [],
@@ -8152,11 +8162,11 @@
         },
         "C": {
          "pos": [],
-         "meaning": "Hiển thị thông tin thời gian thực"
+         "meaning": "Hiển thị thông tin theo thời gian thực"
         },
         "D": {
          "pos": [],
-         "meaning": "Số hóa hồ sơ cũ"
+         "meaning": "Số hóa các hồ sơ cũ"
         },
         "B": {
          "pos": [],
@@ -8213,7 +8223,7 @@
         },
         "D": {
          "pos": [],
-         "meaning": "Cô ấy nhận được giảm giá nhóm cho kỳ nghỉ."
+         "meaning": "Cô ấy đã nhận được giảm giá theo nhóm cho kỳ nghỉ của mình."
         },
         "C": {
          "pos": [],
@@ -8246,7 +8256,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Thư giãn trong phòng xông hơi"
+         "meaning": "Thư giãn trong phòng xông hơi khô"
         },
         "C": {
          "pos": [],
@@ -8495,15 +8505,15 @@
        "optionNotes": {
         "B": {
          "pos": [],
-         "meaning": "Để kết nối nhà tuyển dụng với ứng viên có kỹ năng"
+         "meaning": "Để kết nối nhà tuyển dụng với các ứng viên có kỹ năng"
         },
         "C": {
          "pos": [],
-         "meaning": "Để tư vấn cho nhà tuyển dụng về quy định lao động mới"
+         "meaning": "Để tư vấn cho nhà tuyển dụng về các quy định lao động mới"
         },
         "D": {
          "pos": [],
-         "meaning": "Để khen thưởng nhà tuyển dụng đối xử tốt với nhân viên"
+         "meaning": "Để khen thưởng các nhà tuyển dụng đối xử tốt với nhân viên"
         },
         "A": {
          "pos": [],
@@ -8533,7 +8543,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Các công ty cung cấp phúc lợi việc làm nhất định"
+         "meaning": "Các công ty cung cấp một số phúc lợi việc làm"
         },
         "C": {
          "pos": [],
@@ -8653,11 +8663,11 @@
         },
         "B": {
          "pos": [],
-         "meaning": "mặc/đeo"
+         "meaning": "mặc"
         },
         "D": {
          "pos": [],
-         "meaning": "trình bày/giới thiệu"
+         "meaning": "trình bày"
         },
         "C": {
          "pos": [],
@@ -8949,7 +8959,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Nghỉ giải lao theo lịch trình"
+         "meaning": "Nghỉ giải lao theo lịch trình của họ"
         },
         "C": {
          "pos": [],
@@ -9030,11 +9040,11 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Anh ấy đang lập kế hoạch xuất bản sách công thức nấu ăn."
+         "meaning": "Anh ấy đang lập kế hoạch xuất bản một cuốn sách công thức nấu ăn."
         },
         "C": {
          "pos": [],
-         "meaning": "Anh ấy hy vọng mở rộng nhà hàng thành chuỗi."
+         "meaning": "Anh ấy hy vọng mở rộng nhà hàng của mình thành chuỗi."
         },
         "D": {
          "pos": [],
@@ -9109,7 +9119,7 @@
         },
         "D": {
          "pos": [],
-         "meaning": "Lớp học hàng tháng về kỹ thuật nấu ăn"
+         "meaning": "Các lớp học hàng tháng về kỹ thuật nấu ăn"
         },
         "A": {
          "pos": [],
@@ -9199,7 +9209,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "hướng dẫn viên du lịch"
+         "meaning": "một hướng dẫn viên du lịch"
         },
         "B": {
          "pos": [],
@@ -9516,7 +9526,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "Nó sẽ bao gồm một điều kiện bổ sung."
+         "meaning": "Nó sẽ bao gồm một điều kiện bổsung."
         },
         "C": {
          "pos": [],
@@ -9658,7 +9668,7 @@
        "optionNotes": {
         "B": {
          "pos": [],
-         "meaning": "Nhận ước tính chi phí dự án"
+         "meaning": "Nhận ước tính chi phí của dự án"
         },
         "C": {
          "pos": [],
@@ -9944,7 +9954,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "getting Started"
+         "meaning": "bắt đầu"
         },
         "C": {
          "pos": [],
@@ -9952,7 +9962,7 @@
         },
         "D": {
          "pos": [],
-         "meaning": "expenses"
+         "meaning": "chi phí"
         },
         "B": {
          "pos": [],
@@ -10006,7 +10016,7 @@
        "optionNotes": {
         "A": {
          "pos": [],
-         "meaning": "thanh tra viên tòa nhà"
+         "meaning": "một thanh tra viên tòa nhà"
         },
         "B": {
          "pos": [],
@@ -10123,7 +10133,7 @@
         },
         "B": {
          "pos": [],
-         "meaning": "Vào buổi chiều sau khi dọn dẹp nơi làm việc"
+         "meaning": "Vào buổi chiều sau khi dọn dẹp nơi làm việc của họ"
         },
         "D": {
          "pos": [],

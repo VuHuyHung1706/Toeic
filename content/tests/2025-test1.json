@@ -1661,7 +1661,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "appointment",
@@ -1682,7 +1682,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "conduct",
@@ -1696,7 +1696,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       }
      ],
      "audioStart": 802.69,
@@ -2461,14 +2461,14 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "figure",
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "planted",
@@ -2610,7 +2610,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "replace",
@@ -2653,7 +2653,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 1190.28,
@@ -2793,7 +2793,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người chiến thắng"
+       "meaning": "người chiến thắng; người/đơn vị thắng giải"
       },
       {
        "term": "support",
@@ -2808,7 +2808,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "improvement",
@@ -2843,7 +2843,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "aside",
@@ -2851,14 +2851,14 @@
         "adv",
         "prep"
        ],
-       "meaning": "ngoài ra; sang một bên"
+       "meaning": "sang một bên, ngoài; sang một bên"
       },
       {
        "term": "payment",
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       }
      ],
      "audioStart": 1272.76,
@@ -3420,7 +3420,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "urgent",
@@ -4437,7 +4437,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "di động"
+       "meaning": "di động; xách tay, di động"
       },
       {
        "term": "display",
@@ -4472,7 +4472,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "hiện tại"
+       "meaning": "hiện tại; bắt kịp xu hướng"
       },
       {
        "term": "operator",
@@ -4852,7 +4852,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "xuất bản; được xuất bản, được công bố)"
+       "meaning": "xuất bản; v3) được xuất bản, được công bố"
       },
       {
        "term": "rapidly",
@@ -5109,7 +5109,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "tự tin"
+       "meaning": "tự tin; tin chắc"
       },
       {
        "term": "schedule",
@@ -5313,7 +5313,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký; dịch vụ định kỳ"
+       "meaning": "đăng ký; đăng ký (dịch vụ định kỳ)"
       },
       {
        "term": "goal",
@@ -5327,7 +5327,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "concern",
@@ -5482,7 +5482,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "perform",
@@ -5524,7 +5524,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tổng quan"
+       "meaning": "tổng quan; bản tổng quan"
       },
       {
        "term": "insurance",
@@ -5538,7 +5538,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "phạm vi bảo hiểm; sự bao quát, phạm vi"
+       "meaning": "phạm vi bảo hiểm; sự bao quát, phạm vi đưa tin"
       },
       {
        "term": "throughout",
@@ -5701,7 +5701,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -5880,7 +5882,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {

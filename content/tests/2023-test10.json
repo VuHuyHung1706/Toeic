@@ -1637,7 +1637,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "có thể dùng nhưng số nhiều tự nhiên hơn"
+       "meaning": "buổi thử vai"
       },
       {
        "term": "replace",
@@ -2182,7 +2182,9 @@
      "vocab": [
       {
        "term": "coach",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "huấn luyện viên"
       },
       {
@@ -2527,7 +2529,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "giá"
+       "meaning": "giá; đánh giá"
       },
       {
        "term": "motivate",
@@ -2689,7 +2691,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hiệu quả"
+       "meaning": "hiệu quả; hiệu suất"
       },
       {
        "term": "leading",
@@ -2902,7 +2904,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "cụ thể"
+       "meaning": "cụ thể; chi tiết cụ thể"
       },
       {
        "term": "location",
@@ -3072,7 +3074,9 @@
       },
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {
@@ -3460,7 +3464,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "du lịch"
+       "meaning": "du lịch; ngành du lịch"
       },
       {
        "term": "increase",
@@ -3501,7 +3505,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -3515,7 +3521,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "error",
@@ -3832,7 +3838,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "gain",
@@ -4016,7 +4022,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       }
      ],
      "audioStart": 2079.17,
@@ -4196,7 +4202,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       },
       {
        "term": "reduce",
@@ -4805,14 +4811,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "hiệu quả"
+       "meaning": "hiệu quả; hiệu suất"
       },
       {
        "term": "share",
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "internally",
@@ -5001,7 +5007,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "award",
@@ -5183,7 +5189,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lựa chọn"
+       "meaning": "lựa chọn; sự lựa chọn"
       },
       {
        "term": "offering",
@@ -5211,7 +5217,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký; dịch vụ định kỳ"
+       "meaning": "đăng ký; đăng ký (dịch vụ định kỳ)"
       }
      ],
      "audioStart": 2577.47,
@@ -5374,7 +5380,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -5389,7 +5397,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đăng ký; dịch vụ định kỳ"
+       "meaning": "đăng ký; đăng ký (dịch vụ định kỳ)"
       },
       {
        "term": "release",

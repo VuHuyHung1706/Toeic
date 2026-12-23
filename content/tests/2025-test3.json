@@ -1827,7 +1827,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "pass",
@@ -2281,7 +2281,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "campaign",
@@ -2592,7 +2592,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "option",
@@ -2603,8 +2603,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "delivery",
@@ -2797,7 +2799,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       }
      ],
      "audioStart": 1272.38,
@@ -3183,7 +3185,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hấp dẫn"
+       "meaning": "hấp dẫn; hấp dẫn, lôi cuốn"
       },
       {
        "term": "professional",
@@ -3553,7 +3555,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đồ giải khát"
+       "meaning": "đồ giải khát; đồ ăn nhẹ"
       },
       {
        "term": "miss",
@@ -3567,7 +3569,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "presentation",
@@ -3738,7 +3740,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "center",
@@ -3887,7 +3889,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự ưa thích"
+       "meaning": "sự ưa thích; sở thích, mong muốn"
       },
       {
        "term": "effective",
@@ -4329,7 +4331,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "hire",
@@ -4343,7 +4345,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       }
      ],
      "audioStart": 1982.65,
@@ -4476,7 +4478,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "expertise",
@@ -4496,8 +4498,10 @@
       },
       {
        "term": "agency",
-       "pos": [],
-       "meaning": "cơ quan, đại lý"
+       "pos": [
+        "n"
+       ],
+       "meaning": "cơ quan, đại lý; đại lý, công ty dịch vụ"
       },
       {
        "term": "certain",
@@ -4508,7 +4512,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4695,7 +4701,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       },
       {
        "term": "seat",
@@ -5269,7 +5275,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "danh mục"
+       "meaning": "danh mục; hạng mục"
       },
       {
        "term": "last",
@@ -5694,7 +5700,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "display",
@@ -5726,7 +5732,9 @@
       },
       {
        "term": "lecture",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "bài giảng"
       },
       {
@@ -5920,7 +5928,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "award",

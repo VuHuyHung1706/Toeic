@@ -1990,7 +1990,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "standard",
@@ -2354,7 +2354,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -2848,7 +2850,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "discuss",
@@ -3008,7 +3010,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -3016,7 +3020,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "document",
@@ -3571,7 +3575,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "donate",
@@ -3589,8 +3593,10 @@
       },
       {
        "term": "block",
-       "pos": [],
-       "meaning": "ngăn chặn"
+       "pos": [
+        "v"
+       ],
+       "meaning": "ngăn chặn; chặn, che"
       },
       {
        "term": "condition",
@@ -3766,14 +3772,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "tiện nghi"
+       "meaning": "tiện nghi; sự tiện lợi"
       },
       {
        "term": "interview",
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "afterward",
@@ -3933,7 +3939,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người điều phối"
+       "meaning": "người điều phối; điều phối viên"
       },
       {
        "term": "general",
@@ -3948,7 +3954,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "cụ thể"
+       "meaning": "cụ thể; chi tiết cụ thể"
       },
       {
        "term": "expect",
@@ -3984,7 +3990,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "tổng quan"
+       "meaning": "tổng quan; bản tổng quan"
       }
      ],
      "audioStart": 1878.15,
@@ -4154,7 +4160,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "expect",
@@ -4176,7 +4182,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "giao phó"
+       "meaning": "giao phó; giao, phân công"
       },
       {
        "term": "enter",
@@ -4340,7 +4346,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4517,7 +4525,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "currently",
@@ -4552,7 +4560,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "schedule",
@@ -4705,7 +4713,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "display",
@@ -4921,7 +4929,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "hướng dẫn"
+       "meaning": "hướng dẫn; hướng dẫn, quy định"
       }
      ],
      "audioStart": 2277.67,
@@ -5096,7 +5104,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 2359.7,
@@ -5485,7 +5493,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "transportation",

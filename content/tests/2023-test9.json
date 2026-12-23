@@ -1489,7 +1489,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -1655,8 +1657,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "prefer",
@@ -2027,7 +2031,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "đối thủ cạnh tranh"
+       "meaning": "đối thủ cạnh tranh; đối thủ"
       }
      ],
      "audioStart": 1153.09,
@@ -2209,14 +2213,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "bản ghi âm/đang ghi; bản ghi âm"
+       "meaning": "bản ghi âm, đang ghi; bản ghi âm"
       },
       {
        "term": "server",
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "remind",
@@ -2357,7 +2361,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "construction",
@@ -2385,7 +2389,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "máy chủ"
+       "meaning": "máy chủ; người phục vụ bàn"
       },
       {
        "term": "schedule",
@@ -2532,14 +2536,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "patient",
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "access",
@@ -2723,7 +2727,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -2736,7 +2742,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "điều tra"
+       "meaning": "điều tra; điều tra, xem xét kỹ"
       },
       {
        "term": "concern",
@@ -2887,7 +2893,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "thanh toán"
+       "meaning": "thanh toán; khoản thanh toán"
       },
       {
        "term": "system",
@@ -2922,7 +2928,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "mạng lưới"
+       "meaning": "mạng lưới; mạng (máy tính)"
       },
       {
        "term": "guarantee",
@@ -3610,7 +3616,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "provide",
@@ -3786,7 +3792,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "nền tảng"
+       "meaning": "nền tảng; thông tin nền"
       },
       {
        "term": "beginning",
@@ -4030,7 +4036,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "normally",
@@ -4205,7 +4211,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "fortunately",
@@ -4399,7 +4405,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "expect",
@@ -4428,7 +4434,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "delivery",
@@ -4803,7 +4809,9 @@
       },
       {
        "term": "consumer",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "người tiêu dùng"
       },
       {
@@ -4832,7 +4840,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       }
      ],
      "audioStart": 2401.85,
@@ -4986,7 +4994,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "những người sáng lập"
+       "meaning": "những người sáng lập; người sáng lập"
       },
       {
        "term": "passionate",
@@ -5015,7 +5023,7 @@
        "pos": [
         "conj"
        ],
-       "meaning": "trong khi, mặc dù; vì chỉ hai việc diễn ra cùng lúc"
+       "meaning": "trong khi, mặc dù"
       },
       {
        "term": "remain",
@@ -5197,7 +5205,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản phẩm được sản xuất; sản xuất"
+       "meaning": "được sản xuất; sản xuất"
       },
       {
        "term": "assemble",
@@ -5218,7 +5226,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "trọng lượng"
+       "meaning": "trọng lượng; tạ"
       },
       {
        "term": "lift",

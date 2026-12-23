@@ -1693,7 +1693,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "trọng lượng"
+       "meaning": "trọng lượng; tạ"
       },
       {
        "term": "strength",
@@ -1891,7 +1891,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "điều tra"
+       "meaning": "điều tra; điều tra, xem xét kỹ"
       },
       {
        "term": "style",
@@ -1909,7 +1909,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -2617,7 +2619,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sản xuất/nông sản; sản xuất"
+       "meaning": "sản xuất, nông sản; sản xuất"
       },
       {
        "term": "forward",
@@ -3030,8 +3032,10 @@
       },
       {
        "term": "warehouse",
-       "pos": [],
-       "meaning": "kho hàng"
+       "pos": [
+        "n"
+       ],
+       "meaning": "kho hàng; nhà kho"
       },
       {
        "term": "inventory",
@@ -3218,7 +3222,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hình dung, tính toán"
+       "meaning": "hình dung, tính toán; số liệu"
       },
       {
        "term": "material",
@@ -3554,7 +3558,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "người chiến thắng"
+       "meaning": "người chiến thắng; người/đơn vị thắng giải"
       },
       {
        "term": "participant",
@@ -3579,7 +3583,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       }
      ],
@@ -4045,7 +4051,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       }
      ],
@@ -4172,7 +4180,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "series",
@@ -4204,7 +4212,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -4567,7 +4577,9 @@
       },
       {
        "term": "feature",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "giới thiệu; đặc điểm, tính năng"
       },
       {
@@ -4582,7 +4594,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "giám đốc"
+       "meaning": "giám đốc; điều hành"
       },
       {
        "term": "chef",
@@ -4603,14 +4615,14 @@
        "pos": [
         "n"
        ],
-       "meaning": "bộ"
+       "meaning": "bộ; phim trường, bối cảnh"
       },
       {
        "term": "reminder",
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "festival",
@@ -4759,7 +4771,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "hứa"
+       "meaning": "hứa; đầy hứa hẹn"
       },
       {
        "term": "directly",
@@ -4784,7 +4796,9 @@
       },
       {
        "term": "resident",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "cư dân"
       },
       {
@@ -5355,7 +5369,9 @@
       },
       {
        "term": "inconvenience",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự bất tiện"
       },
       {

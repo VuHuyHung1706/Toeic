@@ -1345,7 +1345,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "duy trì"
+       "meaning": "duy trì; bảo dưỡng, duy trì"
       },
       {
        "term": "balance",
@@ -1670,7 +1670,9 @@
       },
       {
        "term": "inconvenience",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "sự bất tiện"
       }
      ],
@@ -2020,7 +2022,9 @@
       },
       {
        "term": "damage",
-       "pos": [],
+       "pos": [
+        "v"
+       ],
        "meaning": "thiệt hại; bị hư hỏng"
       },
       {
@@ -2161,7 +2165,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "bệnh nhân"
+       "meaning": "bệnh nhân; kiên nhẫn"
       },
       {
        "term": "miss",
@@ -2204,7 +2208,7 @@
         "n",
         "v"
        ],
-       "meaning": "thông báo; thông báo/chú ý"
+       "meaning": "thông báo; thông báo, chú ý"
       },
       {
        "term": "seriously",
@@ -2232,7 +2236,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "lời nhắc nhở"
+       "meaning": "lời nhắc nhở; lời nhắc"
       },
       {
        "term": "software",
@@ -2393,7 +2397,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "hoàn toàn; vì là trạng từ"
+       "meaning": "hoàn toàn"
       },
       {
        "term": "pull",
@@ -2621,8 +2625,10 @@
       },
       {
        "term": "reimburse",
-       "pos": [],
-       "meaning": "hoàn trả tiền"
+       "pos": [
+        "v"
+       ],
+       "meaning": "hoàn trả tiền; hoàn trả (chi phí)"
       }
      ],
      "audioStart": 1386.69,
@@ -2773,8 +2779,10 @@
       },
       {
        "term": "correct",
-       "pos": [],
-       "meaning": "sửa cho đúng"
+       "pos": [
+        "v"
+       ],
+       "meaning": "sửa cho đúng; sửa"
       },
       {
        "term": "capture",
@@ -2955,7 +2963,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "phỏng vấn"
+       "meaning": "phỏng vấn; buổi phỏng vấn"
       },
       {
        "term": "budget",
@@ -2969,14 +2977,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "đánh giá cao"
+       "meaning": "đánh giá cao; đánh giá cao, cảm kích"
       },
       {
        "term": "recording",
        "pos": [
         "n"
        ],
-       "meaning": "bản ghi âm/đang ghi; bản ghi âm"
+       "meaning": "bản ghi âm, đang ghi; bản ghi âm"
       },
       {
        "term": "last",
@@ -3013,7 +3021,7 @@
        "pos": [
         "adv"
        ],
-       "meaning": "hoàn toàn; vì là trạng từ"
+       "meaning": "hoàn toàn"
       }
      ],
      "audioStart": 1552.06,
@@ -3184,7 +3192,9 @@
       },
       {
        "term": "consumer",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "người tiêu dùng"
       },
       {
@@ -3351,7 +3361,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "được trang trí; trang trí, trao huân chương"
+       "meaning": "được trang trí; được trang trí, được trao huân chương"
       },
       {
        "term": "design",
@@ -3779,7 +3789,7 @@
        "pos": [
         "v"
        ],
-       "meaning": "sử dụng; sử dụng; các công dụng)"
+       "meaning": "sử dụng; sử dụng; các công dụng"
       },
       {
        "term": "proud",
@@ -3977,7 +3987,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       }
      ],
      "audioStart": 2008.64,
@@ -4110,14 +4120,14 @@
        "pos": [
         "v"
        ],
-       "meaning": "chia sẻ; chia sẻ )"
+       "meaning": "chia sẻ; chia sẻ (nguyên mẫu)"
       },
       {
        "term": "promotional",
        "pos": [
         "adj"
        ],
-       "meaning": "khuyến mãi"
+       "meaning": "khuyến mãi; quảng bá"
       },
       {
        "term": "campaign",
@@ -4166,7 +4176,9 @@
       },
       {
        "term": "consumer",
-       "pos": [],
+       "pos": [
+        "n"
+       ],
        "meaning": "người tiêu dùng"
       },
       {
@@ -4342,7 +4354,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "cụ thể"
+       "meaning": "cụ thể; chi tiết cụ thể"
       },
       {
        "term": "protect",
@@ -4763,7 +4775,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "sự nghiệp"
+       "meaning": "sự nghiệp; sự nghiệp, nghề nghiệp"
       },
       {
        "term": "education",
@@ -4903,7 +4915,7 @@
        "pos": [
         "prep"
        ],
-       "meaning": "trên"
+       "meaning": "trên; trên (tàu, xe)"
       },
       {
        "term": "express",
@@ -4917,7 +4929,7 @@
        "pos": [
         "adj"
        ],
-       "meaning": "đẹp, phong cảnh"
+       "meaning": "đẹp, phong cảnh; đẹp, nhiều cảnh quan"
       },
       {
        "term": "route",
@@ -5128,7 +5140,7 @@
        "pos": [
         "n"
        ],
-       "meaning": "quy trình"
+       "meaning": "quy trình; xử lý"
       },
       {
        "term": "whenever",
